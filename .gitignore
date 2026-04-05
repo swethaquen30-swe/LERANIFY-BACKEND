@@ -1,0 +1,5 @@
+config.php
+db_check.php
+*.log
+debug_archive/
+uploads/
