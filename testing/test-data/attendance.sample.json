@@ -1,0 +1,16 @@
+{
+  "_note": "Synthetic attendance test payloads aligned to submit_attendance.php.",
+  "valid_submission": {
+    "staff_id": 9101,
+    "class_name": "10-A",
+    "attendance_date": "2026-01-15",
+    "attendance": [
+      { "student_id": 9201, "status": "P" },
+      { "student_id": 9202, "status": "A" }
+    ]
+  },
+  "legacy_android_default_date": "2024-05-21",
+  "normalized_statuses": ["P", "p", "present", "Present", "A", "a", "absent", "Absent"],
+  "invalid_statuses": ["L", "late", "excused", "", "1", "UNKNOWN"],
+  "classes": ["10-A", "10-B", "11-A", "Grade 10 - Section A"]
+}

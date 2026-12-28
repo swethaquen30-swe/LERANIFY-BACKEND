@@ -1,0 +1,354 @@
+{
+  "source": "live-readonly-perf-baseline-and-mysql-explain-batch10b",
+  "generated_at": "2026-12-28T08:15:06.817967+00:00",
+  "db_row_counts_before": {
+    "users": 15,
+    "attendance": 14,
+    "fees": 3,
+    "events_holidays": 6,
+    "announcements": 8,
+    "study_materials": 5,
+    "community_messages": 19,
+    "quiz_question": 1501,
+    "quiz_quiz": 18,
+    "quiz_quizresult": 11
+  },
+  "db_row_counts_after": {
+    "users": 15,
+    "attendance": 14,
+    "fees": 3,
+    "events_holidays": 6,
+    "announcements": 8,
+    "study_materials": 5,
+    "community_messages": 19,
+    "quiz_question": 1501,
+    "quiz_quiz": 18,
+    "quiz_quizresult": 11
+  },
+  "db_unchanged": true,
+  "metrics": {
+    "PERF-001": {
+      "n": 5,
+      "p50_ms": 17.44,
+      "p95_ms": 67.49,
+      "max_ms": 67.49,
+      "mean_ms": 24.53,
+      "avg_bytes": 74,
+      "errors": 0
+    },
+    "PERF-009": {
+      "n": 5,
+      "p50_ms": 32.24,
+      "p95_ms": 44.07,
+      "max_ms": 44.07,
+      "mean_ms": 31.99,
+      "avg_bytes": 44,
+      "errors": 0
+    },
+    "PERF-013": {
+      "n": 5,
+      "p50_ms": 5.34,
+      "p95_ms": 38.24,
+      "max_ms": 38.24,
+      "mean_ms": 11.68,
+      "avg_bytes": 45,
+      "errors": 0
+    },
+    "PERF-017": {
+      "n": 5,
+      "p50_ms": 33.51,
+      "p95_ms": 35.16,
+      "max_ms": 35.16,
+      "mean_ms": 24.7,
+      "avg_bytes": 26,
+      "errors": 0
+    },
+    "PERF-021": {
+      "n": 5,
+      "p50_ms": 18.67,
+      "p95_ms": 33.09,
+      "max_ms": 33.09,
+      "mean_ms": 22.85,
+      "avg_bytes": 26,
+      "errors": 0
+    },
+    "PERF-025": {
+      "n": 5,
+      "p50_ms": 29.73,
+      "p95_ms": 81.42,
+      "max_ms": 81.42,
+      "mean_ms": 36.1,
+      "avg_bytes": 26,
+      "errors": 0
+    },
+    "PERF-029": {
+      "n": 5,
+      "p50_ms": 27.54,
+      "p95_ms": 34.6,
+      "max_ms": 34.6,
+      "mean_ms": 24.34,
+      "avg_bytes": 63,
+      "errors": 0
+    },
+    "PERF-033": {
+      "single_stats_p50_ms": 48.52,
+      "seven_call_seq_ms": 330.68
+    },
+    "PERF-245": {
+      "n": 5,
+      "p50_ms": 18.51,
+      "p95_ms": 42.79,
+      "max_ms": 42.79,
+      "mean_ms": 23.04,
+      "avg_bytes": 517,
+      "errors": 0
+    }
+  },
+  "explains": {
+    "PERF-287": [
+      {
+        "table": "None",
+        "type": "None",
+        "possible_keys": "None",
+        "key": "None",
+        "rows": 0,
+        "Extra": "no matching row in const table"
+      }
+    ],
+    "PERF-288": [
+      {
+        "table": "users",
+        "type": "ALL",
+        "possible_keys": "None",
+        "key": "None",
+        "rows": 15,
+        "Extra": "Using where"
+      }
+    ],
+    "PERF-289": [
+      {
+        "table": "users",
+        "type": "ALL",
+        "possible_keys": "None",
+        "key": "None",
+        "rows": 15,
+        "Extra": "Using where"
+      }
+    ],
+    "PERF-290": [
+      {
+        "table": "attendance",
+        "type": "ALL",
+        "possible_keys": "None",
+        "key": "None",
+        "rows": 14,
+        "Extra": "Using where"
+      }
+    ],
+    "PERF-291": [
+      {
+        "table": "attendance",
+        "type": "ref",
+        "possible_keys": "student_id",
+        "key": "student_id",
+        "rows": 1,
+        "Extra": "None"
+      }
+    ],
+    "PERF-292": [
+      {
+        "table": "community_messages",
+        "type": "ALL",
+        "possible_keys": "None",
+        "key": "None",
+        "rows": 19,
+        "Extra": "Using where"
+      }
+    ],
+    "PERF-293": [
+      {
+        "table": "study_materials",
+        "type": "ALL",
+        "possible_keys": "None",
+        "key": "None",
+        "rows": 5,
+        "Extra": "Using where"
+      }
+    ],
+    "PERF-294": [
+      {
+        "table": "announcements",
+        "type": "ALL",
+        "possible_keys": "None",
+        "key": "None",
+        "rows": 7,
+        "Extra": "Using where; Using filesort"
+      }
+    ],
+    "PERF-295": {
+      "error": "(1146, \"Table 'learnify_db.quiz_attempts' doesn't exist\")"
+    },
+    "PERF-296": [
+      {
+        "table": "fees",
+        "type": "ALL",
+        "possible_keys": "None",
+        "key": "None",
+        "rows": 1,
+        "Extra": "Using where"
+      }
+    ],
+    "PERF-297": [
+      {
+        "table": "subjects",
+        "type": "ALL",
+        "possible_keys": "None",
+        "key": "None",
+        "rows": 6,
+        "Extra": "Using where"
+      }
+    ]
+  },
+  "results": [
+    {
+      "test_case_id": "PERF-001",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE SINGLE-USER BASELINE] GET /ping.php (n=5): p50=17.44ms, p95=67.49ms, max=67.49ms, avg=74B, errors=0.",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Single-user read-only live measurement on 127.0.0.1 (no load/writes)."
+    },
+    {
+      "test_case_id": "PERF-009",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE SINGLE-USER BASELINE] GET /get_user_profile.php?user_id=999999 (n=5): p50=32.24ms, p95=44.07ms, max=44.07ms, avg=44B, errors=0.",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Single-user read-only live measurement on 127.0.0.1 (no load/writes)."
+    },
+    {
+      "test_case_id": "PERF-013",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE SINGLE-USER BASELINE] GET /get_staff_profile.php?user_id=999999 (n=5): p50=5.34ms, p95=38.24ms, max=38.24ms, avg=45B, errors=0.",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Single-user read-only live measurement on 127.0.0.1 (no load/writes)."
+    },
+    {
+      "test_case_id": "PERF-017",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE SINGLE-USER BASELINE] GET /get_total_students.php (n=5): p50=33.51ms, p95=35.16ms, max=35.16ms, avg=26B, errors=0.",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Single-user read-only live measurement on 127.0.0.1 (no load/writes)."
+    },
+    {
+      "test_case_id": "PERF-021",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE SINGLE-USER BASELINE] GET /get_total_staff.php (n=5): p50=18.67ms, p95=33.09ms, max=33.09ms, avg=26B, errors=0.",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Single-user read-only live measurement on 127.0.0.1 (no load/writes)."
+    },
+    {
+      "test_case_id": "PERF-025",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE SINGLE-USER BASELINE] GET /get_total_events.php (n=5): p50=29.73ms, p95=81.42ms, max=81.42ms, avg=26B, errors=0.",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Single-user read-only live measurement on 127.0.0.1 (no load/writes)."
+    },
+    {
+      "test_case_id": "PERF-029",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE SINGLE-USER BASELINE] GET /get_overall_attendance.php (n=5): p50=27.54ms, p95=34.6ms, max=34.6ms, avg=63B, errors=0.",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Single-user read-only live measurement on 127.0.0.1 (no load/writes)."
+    },
+    {
+      "test_case_id": "PERF-033",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE SINGLE-USER BASELINE] get_admin_dashboard_stats.php p50=48.52ms vs 7-call sequential burst=330.68ms.",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Single-user read-only live measurement on 127.0.0.1 (no load/writes)."
+    },
+    {
+      "test_case_id": "PERF-245",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE LOCAL TTFB] GET /learnify-web/dist/index.html (n=5): p50=18.51ms, p95=42.79ms, avg=517B.",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Single-user read-only live measurement on 127.0.0.1 (no load/writes)."
+    },
+    {
+      "test_case_id": "PERF-287",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE READ-ONLY EXPLAIN] table=None type=None key=None rows=0 (index used (None)).",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Read-only MySQL EXPLAIN SELECT on learnify_db (zero writes, zero PII)."
+    },
+    {
+      "test_case_id": "PERF-288",
+      "execution_status": "Failed",
+      "actual_result": "[LIVE READ-ONLY EXPLAIN] table=users type=ALL key=None rows=15 (full table scan \u2014 add index).",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Read-only MySQL EXPLAIN SELECT on learnify_db (zero writes, zero PII)."
+    },
+    {
+      "test_case_id": "PERF-289",
+      "execution_status": "Failed",
+      "actual_result": "[LIVE READ-ONLY EXPLAIN] table=users type=ALL key=None rows=15 (full table scan \u2014 add index).",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Read-only MySQL EXPLAIN SELECT on learnify_db (zero writes, zero PII)."
+    },
+    {
+      "test_case_id": "PERF-290",
+      "execution_status": "Failed",
+      "actual_result": "[LIVE READ-ONLY EXPLAIN] table=attendance type=ALL key=None rows=14 (full table scan \u2014 add index).",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Read-only MySQL EXPLAIN SELECT on learnify_db (zero writes, zero PII)."
+    },
+    {
+      "test_case_id": "PERF-291",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE READ-ONLY EXPLAIN] table=attendance type=ref key=student_id rows=1 (index used (student_id)).",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Read-only MySQL EXPLAIN SELECT on learnify_db (zero writes, zero PII)."
+    },
+    {
+      "test_case_id": "PERF-292",
+      "execution_status": "Failed",
+      "actual_result": "[LIVE READ-ONLY EXPLAIN] table=community_messages type=ALL key=None rows=19 (full table scan \u2014 add index).",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Read-only MySQL EXPLAIN SELECT on learnify_db (zero writes, zero PII)."
+    },
+    {
+      "test_case_id": "PERF-293",
+      "execution_status": "Failed",
+      "actual_result": "[LIVE READ-ONLY EXPLAIN] table=study_materials type=ALL key=None rows=5 (full table scan \u2014 add index).",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Read-only MySQL EXPLAIN SELECT on learnify_db (zero writes, zero PII)."
+    },
+    {
+      "test_case_id": "PERF-294",
+      "execution_status": "Failed",
+      "actual_result": "[LIVE READ-ONLY EXPLAIN] table=announcements type=ALL key=None rows=7 (full table scan \u2014 add index).",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Read-only MySQL EXPLAIN SELECT on learnify_db (zero writes, zero PII)."
+    },
+    {
+      "test_case_id": "PERF-295",
+      "execution_status": "Blocked",
+      "actual_result": "EXPLAIN failed (table/schema difference): ProgrammingError.",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Single-user read-only live measurement on 127.0.0.1 (no load/writes)."
+    },
+    {
+      "test_case_id": "PERF-296",
+      "execution_status": "Failed",
+      "actual_result": "[LIVE READ-ONLY EXPLAIN] table=fees type=ALL key=None rows=1 (full table scan \u2014 add index).",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Read-only MySQL EXPLAIN SELECT on learnify_db (zero writes, zero PII)."
+    },
+    {
+      "test_case_id": "PERF-297",
+      "execution_status": "Failed",
+      "actual_result": "[LIVE READ-ONLY EXPLAIN] table=subjects type=ALL key=None rows=6 (full table scan \u2014 add index).",
+      "evidence_reference": "testing/performance/reports/batch10_ro_perf_and_explain.json",
+      "remarks": "Read-only MySQL EXPLAIN SELECT on learnify_db (zero writes, zero PII)."
+    }
+  ]
+}

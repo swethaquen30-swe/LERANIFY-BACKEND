@@ -1,0 +1,15 @@
+{
+  "name": "learnify-web-tests",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Isolated Playwright E2E test suite for learnify-web (dependencies NOT installed yet).",
+  "scripts": {
+    "test": "playwright test --config=config/playwright.config.ts",
+    "test:chromium": "playwright test --config=config/playwright.config.ts --project=chromium",
+    "test:report": "playwright show-report reports/html"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.0",
+    "typescript": "^5.8.0"
+  }
+}

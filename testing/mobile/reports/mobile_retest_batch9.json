@@ -1,0 +1,37 @@
+{
+  "source": "physical-android-adb-vivo-v2141-retest-batch9",
+  "device": "vivo V2141 (Android 14, SDK 34, serial 1388583007000TA)",
+  "mode": "strict-read-only-live-retest",
+  "is_synthetic_fixture": false,
+  "generated_at": "2026-12-28T13:30:00+05:30",
+  "results": [
+    {
+      "test_case_id": "MOB-071",
+      "execution_status": "Passed",
+      "actual_result": "[RETEST PASS - DEF-001 FIXED] Declared .AdminProfileActivity (android:exported='false') in AndroidManifest.xml. Tapping txtProfileBadge ('AD') on live vivo V2141 opened AdminProfileActivity cleanly with zero ActivityNotFoundException / crash (PID 12704 unchanged).",
+      "evidence_reference": "testing/mobile/reports/screenshots/mob072/step4_admin_profile_loaded.png",
+      "remarks": "Retest live on vivo V2141 after DEF-001 manifest fix and in-place adb install -r (app data preserved)."
+    },
+    {
+      "test_case_id": "MOB-072",
+      "execution_status": "Passed",
+      "actual_result": "[RETEST PASS - MOB-072 FIXED] activity_admin_profile.xml & AdminProfileActivity.java now render clean Admin-themed profile UI from real get_user_profile.php API (SA initials, System Admin, Admin, redacted email, Phone em-dash, Gender hidden, Date of Joining 2026-01-03), working imgBack -> AdminDashboardActivity, Logout confirmation dialog -> Cancel preserving learnify_prefs, no bottom nav, zero crashes.",
+      "evidence_reference": "testing/mobile/reports/screenshots/mob072/step4_admin_profile_loaded.png",
+      "remarks": "Retest live on vivo V2141; also step7_logout_confirm_dialog.png & step8_after_cancel_still_profile.png."
+    },
+    {
+      "test_case_id": "MOB-255",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE READ-ONLY PASS] With Django running strictly on 127.0.0.1:8000 (not exposed via ngrok), AiQuizActivity sent GET get_quiz_subjects.php (HTTP 200, 525 ms), enabled btnStartQuiz, and populated spinnerSubjectAi with 'Select Subject' + all 10 available subjects: maths, accountancy, biology, chemistry, computer science, english, history, physics, science, zoology.",
+      "evidence_reference": "testing/mobile/reports/screenshots/mob_quiz_ro/03_mob255_spinner_dropdown.png",
+      "remarks": "Executed live on vivo V2141; XML: 03_mob255_spinner_dropdown.xml; Logcat: mob255_261_logcat.txt. Django stopped immediately after test; DB counts unchanged (1501 / 18 / 11)."
+    },
+    {
+      "test_case_id": "MOB-261",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE READ-ONLY PASS] Tapping enabled Start Quiz button with 'Select Subject' selected displayed Toast 'Please select a subject' and kept topResumedActivity on AiQuizActivity (QuizPlayerActivity NOT launched, zero quiz started, zero DB writes).",
+      "evidence_reference": "testing/mobile/reports/screenshots/mob_quiz_ro/04_mob261_select_subject_toast.png",
+      "remarks": "Executed live on vivo V2141; XML: 04_before_mob261.xml; Logcat: mob255_261_logcat.txt. Django stopped immediately after test; DB counts unchanged (1501 / 18 / 11)."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "source": "physical-android-adb-vivo-v2141-android14-batch6-readonly",
+  "device": "vivo V2141 (Android 14, SDK 34, 1080x2408, serial 1388583007000TA)",
+  "package": "com.example.learnify v1.0 (versionCode=1)",
+  "mode": "strict-read-only-live-device",
+  "is_synthetic_fixture": false,
+  "generated_at": "2026-12-28T01:49:00+05:30",
+  "results": [
+    {
+      "test_case_id": "MOB-009",
+      "execution_status": "Passed",
+      "actual_result": "Live spinnerRole dropdown displayed 'Admin', 'Student', and 'Staff' in exact order.",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/13_mob009_role_spinner_dropdown.png",
+      "remarks": "Executed live on vivo V2141 (Android 14, SDK 34); UI XML: login_role_dropdown.xml."
+    },
+    {
+      "test_case_id": "MOB-011",
+      "execution_status": "Passed",
+      "actual_result": "With email 'qa@example.invalid' and empty password (keyboard dismissed), tapping Log In displayed toast 'Please enter email and password' and stayed on LoginActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/14b_mob011_email_only_clean.png",
+      "remarks": "Executed live on vivo V2141 after clean keyboard dismissal; zero API call made."
+    },
+    {
+      "test_case_id": "MOB-012",
+      "execution_status": "Passed",
+      "actual_result": "With empty email and populated password (keyboard dismissed), tapping Log In displayed toast 'Please enter email and password' and stayed on LoginActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/16b_mob012_password_only_clean.png",
+      "remarks": "Executed live on vivo V2141 after clean keyboard dismissal; zero API call made."
+    },
+    {
+      "test_case_id": "MOB-013",
+      "execution_status": "Passed",
+      "actual_result": "With whitespace-only email ('   ') and dummy password, tapping Log In kept user on LoginActivity (LoginActivity.java:40 calls .trim() before isEmpty()).",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/re_013_ready.xml",
+      "remarks": "Executed live on vivo V2141 (screenshot returned 0 B during toast; XML confirmed 3-space email & activity remained LoginActivity)."
+    },
+    {
+      "test_case_id": "MOB-037",
+      "execution_status": "Passed",
+      "actual_result": "Submitting empty Forgot Password form displayed toast 'Please fill all fields' and stayed on ForgotPasswordActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/17_mob037_fp_empty_blocked.png",
+      "remarks": "Executed live on vivo V2141; zero API call made."
+    },
+    {
+      "test_case_id": "MOB-038",
+      "execution_status": "Passed",
+      "actual_result": "Submitting Forgot Password with missing email only (new & confirm filled) stayed on ForgotPasswordActivity and blocked submission.",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/fp_038.xml",
+      "remarks": "Executed live on vivo V2141; ForgotPasswordActivity.java:26 blocks before HTTP call."
+    },
+    {
+      "test_case_id": "MOB-039",
+      "execution_status": "Passed",
+      "actual_result": "Submitting Forgot Password with missing new password stayed on ForgotPasswordActivity and blocked submission.",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/fp_039.xml",
+      "remarks": "Executed live on vivo V2141; zero API call made."
+    },
+    {
+      "test_case_id": "MOB-040",
+      "execution_status": "Passed",
+      "actual_result": "Submitting Forgot Password with missing confirm password stayed on ForgotPasswordActivity and blocked submission.",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/fp_040.xml",
+      "remarks": "Executed live on vivo V2141; zero API call made."
+    },
+    {
+      "test_case_id": "MOB-041",
+      "execution_status": "Passed",
+      "actual_result": "Submitting Forgot Password with mismatched new ('NewPwA1') and confirm ('NewPwB2') passwords stayed on ForgotPasswordActivity and blocked submission.",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/fp_041.xml",
+      "remarks": "Executed live on vivo V2141 (screenshot returned 0 B during toast; XML + topResumedActivity confirmed blocked client-side)."
+    },
+    {
+      "test_case_id": "MOB-048",
+      "execution_status": "Passed",
+      "actual_result": "Tapping txtBackToLogin ('Back to Log In') navigated cleanly from ForgotPasswordActivity back to LoginActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/fp_048.xml",
+      "remarks": "Executed live on vivo V2141; topResumedActivity transitioned to LoginActivity."
+    },
+    {
+      "test_case_id": "MOB-052",
+      "execution_status": "Passed",
+      "actual_result": "SubscriptionActivity ScrollView rendered logo, title, Ad-Free Experience, Exclusive Tools, \u20b9100/Month card, Start Premium, terms, and 'Maybe later' cleanly without clipping.",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/20_mob052_sub_scrolled.png",
+      "remarks": "Executed live on vivo V2141 (top view: 19_mob052_sub_top.png)."
+    },
+    {
+      "test_case_id": "MOB-054",
+      "execution_status": "Passed",
+      "actual_result": "Tapping btnSubscribe ('Start Premium') had no wired payment handler and stayed on SubscriptionActivity with zero crashes.",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/20_mob052_sub_scrolled.png",
+      "remarks": "Executed live on vivo V2141; matches SubscriptionActivity.java (13 lines, no listener)."
+    },
+    {
+      "test_case_id": "MOB-055",
+      "execution_status": "Failed",
+      "actual_result": "Discrepancy between installed APK and local source: tapping btnSkipForNow ('Maybe later') on live vivo V2141 returned cleanly to LoginActivity (no crash, same PID 18927) twice, whereas local SubscriptionActivity.java (13 lines) has no click handler wired.",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/21_mob055_skip_noop_recheck.png",
+      "remarks": "Executed live on vivo V2141; indicates installed APK build may differ from disk SubscriptionActivity.java (logged in DEF-036)."
+    },
+    {
+      "test_case_id": "MOB-084",
+      "execution_status": "Passed",
+      "actual_result": "Switching spinnerRole from 'Staff' back to 'Select Role' hid both studentFields (edtStudentName absent) and staffFields (edtStaffName absent).",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/04b_mob084_select_role_hidden.png",
+      "remarks": "Executed live on vivo V2141; UI XML: mu_sel_role.xml."
+    },
+    {
+      "test_case_id": "MOB-087",
+      "execution_status": "Passed",
+      "actual_result": "Tapping Save on Student form with mismatched passwords ('PassA111' vs 'PassB222') kept form open and blocked submission client-side.",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/mu_087_after.xml",
+      "remarks": "Executed live on vivo V2141 (screenshot returned 0 B during toast; XML confirmed form stayed open; zero DB write)."
+    },
+    {
+      "test_case_id": "MOB-088",
+      "execution_status": "Passed",
+      "actual_result": "Tapping Save on Staff form with empty name, email, and password displayed toast 'Please fill name, email and password' and kept form open.",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/07_mob088_staff_empty_blocked.png",
+      "remarks": "Executed live on vivo V2141; zero DB write."
+    },
+    {
+      "test_case_id": "MOB-089",
+      "execution_status": "Passed",
+      "actual_result": "Tapping Save on Staff form with mismatched passwords ('PassA111' vs 'PassB222') kept form open and blocked submission client-side.",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/mu_089_after.xml",
+      "remarks": "Executed live on vivo V2141 (screenshot returned 0 B during toast; XML confirmed form stayed open; zero DB write)."
+    },
+    {
+      "test_case_id": "MOB-090",
+      "execution_status": "Passed",
+      "actual_result": "Student DatePicker populated edtStudentDoj as '28/12/2026' (d/M/yyyy format). UX note: focusable EditText requires two taps (first opens keyboard, second opens DatePickerDialog).",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/05_mob090_student_doj.png",
+      "remarks": "Executed live on vivo V2141; zero DB write."
+    },
+    {
+      "test_case_id": "MOB-091",
+      "execution_status": "Passed",
+      "actual_result": "Staff DatePicker populated edtStaffDoj as '28/12/2026' (d/M/yyyy format). Dialog capture: 08a_mob091_staff_datepicker_open.png. UX note: requires two taps due to focusable EditText.",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/08_mob091_staff_doj.png",
+      "remarks": "Executed live on vivo V2141; zero DB write."
+    },
+    {
+      "test_case_id": "MOB-103",
+      "execution_status": "Passed",
+      "actual_result": "Entering 'abc'/'xyz' into edtFeeAmount/edtPendingAmount was rejected by inputType=numberDecimal (fields remained empty hints), and tapping Add Fee kept form open.",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/10_mob103_fee_non_numeric_blocked.png",
+      "remarks": "Executed live on vivo V2141; FeeManagementActivity.java:70-75 also catches NumberFormatException; zero DB write."
+    },
+    {
+      "test_case_id": "MOB-124",
+      "execution_status": "Passed",
+      "actual_result": "AddEventActivity DatePicker populated edtDate as '2026-12-28' (yyyy-MM-dd format).",
+      "evidence_reference": "testing/mobile/reports/screenshots/batch6/11_mob124_event_date_format.png",
+      "remarks": "Executed live on vivo V2141; zero DB write."
+    }
+  ]
+}

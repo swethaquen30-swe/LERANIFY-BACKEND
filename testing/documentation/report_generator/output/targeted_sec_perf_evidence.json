@@ -1,0 +1,334 @@
+{
+  "webroot": {
+    "root_htaccess_exists": false,
+    "testing_htaccess_exists": true,
+    "uploads_htaccess_exists": false,
+    "debug_archive_php_count": 14,
+    "php_errors_log_bytes": 200441,
+    "payload_json_exists": true,
+    "code_workspace_exists": true,
+    "pre_migration_zip_exists": false,
+    "git_dir_exists": true,
+    "old_backup_dirs": []
+  },
+  "android": {
+    "local_properties_in_gitignore": true,
+    "exported_activities": [
+      ".SplashActivity"
+    ],
+    "all_exported_false_activities_count": 24,
+    "has_admin_profile_in_manifest": false,
+    "exported_receivers_services_providers": [],
+    "flag_secure_count": 0,
+    "filter_touches_obscured": false,
+    "gradle_has_firestore": true,
+    "gradle_minify_enabled": false,
+    "retrofit_version": "2.9.0",
+    "okhttp_version": "4.11.0",
+    "signing_config_defined": false,
+    "debug_logging_body": true,
+    "debug_logging_none_release": true,
+    "encrypted_prefs": false,
+    "cert_pinning": false,
+    "okhttp_retry_on_conn_fail": true,
+    "quiz_clears_answers_after_submit": true,
+    "score_bounds_check": false,
+    "upload_to_byte_array": true,
+    "upload_checks_mime_and_ext": true,
+    "study_material_adapter_has_delete": true,
+    "student_dash_dummy_role": true,
+    "add_event_created_by_1": true,
+    "announcement_created_by_1": true,
+    "staff_notif_id_0": true,
+    "login_debug_true": true,
+    "signup_java_bytes": 0
+  },
+  "php": {
+    "config_uses_root_user": false,
+    "login_method_post_check": false,
+    "login_debug_param_active": true,
+    "login_get_debug_query": true,
+    "login_has_rate_limit": false,
+    "login_has_jwt_or_session": false,
+    "login_checks_is_string_pw": false,
+    "login_returns_hash_or_pw": true,
+    "login_validates_role_match": true,
+    "rp_checks_otp_or_token": false,
+    "rp_method_post_check": false,
+    "rp_has_rate_limit": false,
+    "rp_has_pw_length_check": false,
+    "rp_invalidates_sessions": false,
+    "rp_checks_email_not_registered_msg": true,
+    "rp_checks_confirm_password": true,
+    "rp_checks_is_string": false,
+    "rp_checks_reuse": false,
+    "rp_sends_mail": false,
+    "rp_logs_plaintext_pw": false,
+    "au_pw_strength_check": false,
+    "au_blocks_admin_role": false,
+    "uu_role_in_update": false,
+    "du_method_post_check": false,
+    "du_prevents_last_admin_delete": false,
+    "um_checks_finfo_magic": false,
+    "um_checks_size": false,
+    "um_checks_upload_err_ok": false,
+    "um_uses_time_filename": true,
+    "um_uses_basename": true,
+    "um_cleans_orphan_unlink": false,
+    "um_checks_ext_pdf": true,
+    "dm_checks_realpath": false,
+    "dm_method_post_check": false,
+    "dm_has_unlink": true,
+    "sa_delete_all_risk": true,
+    "sa_validates_staff_role": true,
+    "sa_rejects_future_date": false,
+    "sa_dedups_student_ids": false,
+    "af_rejects_negative": false,
+    "af_rejects_pending_gt_total": false,
+    "ae_validates_type_enum": false,
+    "aa_validates_sendto_enum": false,
+    "sm_has_max_length": false,
+    "sm_has_alter_table": true,
+    "gm_has_alter_table": true,
+    "gm_has_show_columns": true,
+    "sm_has_show_columns": true,
+    "gm_has_unconditional_error_log": true,
+    "sm_has_unconditional_error_log": true,
+    "gq_uses_escapeshellarg": true,
+    "gq_uses_shell_exec": true,
+    "gq_echoes_raw_output": true,
+    "qpy_has_subject_map": false,
+    "qpy_has_csv_formula_sanitize": false,
+    "sq_connect_timeout": "5",
+    "sq_timeout": "10",
+    "sq_hardcoded_django_url": true,
+    "subq_timeout": "",
+    "subq_relative_curl": true,
+    "subq_closes_curl": true,
+    "sq_closes_curl": true,
+    "sqr_validates_score_range": false,
+    "gmc_inserts_on_get": true,
+    "ascm_inserts_on_get": true,
+    "gms_uses_like": true,
+    "gmc_uses_like": true,
+    "glqr_content_type_json": true,
+    "php_files_missing_json_ct_count": 15
+  },
+  "web": {
+    "login_sends_debug_true": false,
+    "reset_pw_calls_api": false,
+    "axios_timeout_ms": "30000",
+    "has_csp_meta": false,
+    "strict_mode_enabled": true
+  },
+  "secrets_scan": {
+    "git_recent30_secret_hits": [],
+    "lockfiles_readme_secret_hits": []
+  },
+  "sqli_prepared_map": {
+    "login.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "reset_password.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "add_user.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "update_user.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "delete_user.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "get_users.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "get_user_profile.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "get_staff_profile.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "add_fee.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "get_fees.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "add_event.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "get_announcements.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "add_announcement.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "get_attendance_by_date.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "get_attendance_summary.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "get_class_attendance.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "get_students_for_attendance.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "submit_attendance.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "get_study_materials.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "upload_study_material.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "delete_study_material.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "get_staff_notifications.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": false,
+      "raw_var_in_query": false
+    },
+    "get_student_notifications.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "get_student_attendance.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "get_student_subject_count.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "get_my_class.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "get_my_subjects.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "get_messages.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": false,
+      "raw_var_in_query": false
+    },
+    "send_message.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "add_student_class_mapping.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "save_quiz_result.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    },
+    "save_quiz_answers.php": {
+      "exists": true,
+      "uses_prepare": true,
+      "uses_bind_param": true,
+      "raw_var_in_query": false
+    }
+  },
+  "cors_wildcard_map": {
+    "config.php": true,
+    "get_my_subjects.php": true,
+    "get_messages.php": true,
+    "send_message.php": true,
+    "get_staff_notifications.php": true,
+    "get_student_subject_count.php": true,
+    "start_quiz.php": true,
+    "submit_quiz.php": true
+  },
+  "dist_js_kb": 515.96,
+  "dist_js_has_lucide": true
+}

@@ -1,0 +1,101 @@
+{
+  "phase": "Phase 1 Critical Backend Security Fixes",
+  "results": [
+    {
+      "check": "update_admin_password.php",
+      "status": "PASS",
+      "lint": true,
+      "cli_only_guard": true,
+      "no_hardcoded_credentials": true,
+      "no_raw_db_error": true,
+      "no_select_star_users": true
+    },
+    {
+      "check": "list_users.php",
+      "status": "PASS",
+      "lint": true,
+      "cli_only_guard": true,
+      "no_hardcoded_credentials": true,
+      "no_raw_db_error": true,
+      "no_select_star_users": true
+    },
+    {
+      "check": "db_check.php",
+      "status": "PASS",
+      "lint": true,
+      "cli_only_guard": true,
+      "no_hardcoded_credentials": true,
+      "no_raw_db_error": true,
+      "no_select_star_users": true
+    },
+    {
+      "check": "test_add_user.php",
+      "status": "PASS",
+      "lint": true,
+      "cli_only_guard": true,
+      "no_hardcoded_credentials": true,
+      "no_raw_db_error": true,
+      "no_select_star_users": true
+    },
+    {
+      "check": "delete_study_material.php",
+      "status": "PASS",
+      "lint": true,
+      "post_only_enforced": true,
+      "realpath_confinement": {
+        "evil_config_blocked": true,
+        "evil_htaccess_blocked": true,
+        "legit_pdf_allowed": true
+      }
+    },
+    {
+      "check": "update_admin_password_cli_no_env",
+      "status": "PASS",
+      "exit_code": 1
+    },
+    {
+      "check": "root_.htaccess",
+      "status": "PASS",
+      "note": "Static directive check passed; Apache HTTP runtime check BLOCKED (httpd not running)."
+    },
+    {
+      "check": "uploads_.htaccess",
+      "status": "PASS",
+      "note": "Static directive check passed; Apache HTTP runtime check BLOCKED (httpd not running)."
+    },
+    {
+      "check": "static_php_audit_phase1_delta",
+      "status": "PARTIAL",
+      "total_before": 47,
+      "total_after": 44,
+      "p1_rule_findings_before": 4,
+      "p1_rule_findings_after": 3,
+      "note": "SEC-RULE-001/014/015 are filename-based rules (files retained on disk as CLI-only per non-destructive policy, denied by .htaccess + php_sapi_name() guard).",
+      "remaining_p1_rules": [
+        "SEC-RULE-015:db_check.php",
+        "SEC-RULE-014:test_add_user.php",
+        "SEC-RULE-001:update_admin_password.php"
+      ]
+    },
+    {
+      "check": "apache_live_http_verification",
+      "status": "BLOCKED",
+      "reason": "Apache httpd.exe is not running and live HTTP/DB exploitation tests are prohibited without approval. Start Apache locally and test HTTP 403 on update_admin_password.php, list_users.php, db_check.php, test_add_user.php, .git/, debug_archive/, php_errors.log, and GET delete_study_material.php -> HTTP 405."
+    },
+    {
+      "check": "DEF-006_auth_rbac_csrf",
+      "status": "BLOCKED",
+      "reason": "Awaiting explicit approval \u2014 requires coordinated Android + React client updates; applying server-side auth alone would break both clients."
+    },
+    {
+      "check": "DEF-007_reset_password",
+      "status": "BLOCKED",
+      "reason": "Awaiting explicit approval \u2014 disabling reset_password.php stops Android ForgotPasswordActivity; full OTP/token flow requires DB schema table + delivery provider."
+    },
+    {
+      "check": "DEF-021_django_hardening",
+      "status": "BLOCKED",
+      "reason": "Out of scope for Phase 1 per explicit instruction ('Do not modify Django code in this phase')."
+    }
+  ]
+}

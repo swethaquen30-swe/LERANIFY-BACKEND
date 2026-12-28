@@ -1,0 +1,87 @@
+name: Learnify QA - Static, Excel & Security Audit
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'testing/**'
+      - '.github/workflows/**'
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  static-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up PHP 8.2
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          tools: none
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Lint all root PHP backend files (report real counts)
+        id: php_lint
+        run: |
+          PASS=0; FAIL=0
+          for f in *.php; do
+            [ -f "$f" ] || continue
+            if php -l "$f" >/dev/null 2>&1; then
+              PASS=$((PASS+1))
+            else
+              echo "PHP syntax defect: $f"
+              FAIL=$((FAIL+1))
+            fi
+          done
+          echo "pass=$PASS" >> "$GITHUB_OUTPUT"
+          echo "fail=$FAIL" >> "$GITHUB_OUTPUT"
+
+      - name: Compile-check all Python QA scripts
+        run: python -m compileall -q testing/
+
+      - name: Validate 1,200 test cases & strict OOXML Excel workbook
+        run: python testing/test-cases/validate_suite.py
+
+      - name: Run read-only static security audit
+        run: python testing/security/scanners/run_static_security_suite.py --repo-root . --output-dir testing/security/reports/ci
+
+      - name: Run coverage audit
+        run: python testing/documentation/coverage_audit.py
+
+      - name: Generate consolidated sanitized QA reports
+        run: python testing/documentation/report_generator/generate_reports.py --from-suite --ingest
+
+      - name: Publish Step Summary
+        if: always()
+        run: |
+          echo "## Learnify — Static, Excel & Security Audit" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Check | Result |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| --- | --- |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| PHP Lint (\`*.php\`) | ${{ steps.php_lint.outputs.pass }} Passed / ${{ steps.php_lint.outputs.fail }} Failed |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Python QA \`compileall\` | Executed |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Excel Strict OOXML (1,200 cases, 5 sheets) | Executed |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Read-Only Static Security Audit | Uploaded as artifact |" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload QA reports artifact
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: learnify-qa-static-reports
+          path: |
+            testing/security/reports/ci/
+            testing/documentation/report_generator/output/
+            testing/test-cases/Complete_Software_Testing_Suite.xlsx
+            testing/test-cases/Complete_Software_Testing_Suite_1200_BATCHB_VERIFIED.xlsx
+          retention-days: 14

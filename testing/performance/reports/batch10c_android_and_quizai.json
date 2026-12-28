@@ -1,0 +1,157 @@
+{
+  "source": "batch10c-android-meminfo-apk-anr-and-quizai-timing",
+  "generated_at": "2026-12-28T08:17:37.031366+00:00",
+  "apk_bytes": 10873709,
+  "apk_mb": 10.37,
+  "meminfo_pid_12704": {
+    "total_pss_kb": 122268,
+    "total_rss_kb": 197136,
+    "java_heap_kb": 14048,
+    "native_heap_kb": 12860,
+    "graphics_kb": 44492,
+    "code_kb": 16900,
+    "swap_pss_kb": 16085,
+    "views": 419,
+    "activities": 4
+  },
+  "exit_info_summary": {
+    "total_exits": 16,
+    "anr_count": 0,
+    "user_requested_count": 11,
+    "crash_count": 5
+  },
+  "csv_timings": {
+    "accountancy_mcq_10_11_12.csv": {
+      "rows": 150,
+      "parse_ms": 9.54,
+      "bytes": 21201
+    },
+    "biology_mcq_10_11_12.csv": {
+      "rows": 150,
+      "parse_ms": 6.19,
+      "bytes": 16743
+    },
+    "chemistry_mcq_10_11_12.csv": {
+      "rows": 150,
+      "parse_ms": 7.01,
+      "bytes": 14781
+    },
+    "computer_science_mcq_10_11_12.csv": {
+      "rows": 150,
+      "parse_ms": 7.83,
+      "bytes": 16461
+    },
+    "english_mcq_10_11_12.csv": {
+      "rows": 150,
+      "parse_ms": 7.84,
+      "bytes": 14436
+    },
+    "history_mcq_10_11_12.csv": {
+      "rows": 150,
+      "parse_ms": 6.85,
+      "bytes": 17451
+    },
+    "maths_mcq_10_11_12.csv": {
+      "rows": 150,
+      "parse_ms": 7.59,
+      "bytes": 10461
+    },
+    "physics_mcq_10_11_12.csv": {
+      "rows": 150,
+      "parse_ms": 0.5,
+      "bytes": 17676
+    },
+    "science_mcq_10_11_12.csv": {
+      "rows": 150,
+      "parse_ms": 6.82,
+      "bytes": 14976
+    },
+    "zoology_mcq_10_11_12.csv": {
+      "rows": 150,
+      "parse_ms": 7.18,
+      "bytes": 13791
+    }
+  },
+  "quiz_ai_subprocess_timings": {
+    "english": {
+      "exit": 0,
+      "ms": 51.66,
+      "ok": true
+    },
+    "maths": {
+      "exit": 0,
+      "ms": 53.51,
+      "ok": true
+    },
+    "science": {
+      "exit": 0,
+      "ms": 60.94,
+      "ok": true
+    },
+    "computer science": {
+      "exit": 0,
+      "ms": 52.13,
+      "ok": true
+    },
+    "history": {
+      "exit": 0,
+      "ms": 73.15,
+      "ok": true
+    },
+    "chemistry": {
+      "exit": 0,
+      "ms": 52.0,
+      "ok": true
+    },
+    "physics": {
+      "exit": 0,
+      "ms": 56.76,
+      "ok": true
+    },
+    "zoology": {
+      "exit": 0,
+      "ms": 59.03,
+      "ok": true
+    },
+    "biology": {
+      "exit": 0,
+      "ms": 57.4,
+      "ok": true
+    },
+    "accountancy": {
+      "exit": 0,
+      "ms": 54.12,
+      "ok": true
+    }
+  },
+  "results": [
+    {
+      "test_case_id": "PERF-185",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE READ-ONLY TIMING] Parsed all 10 CSV datasets (total_csv_parse=67.35ms) and invoked quiz_ai.py across 10 subjects (10/10 class-10 easy matched; max_subprocess=73.15ms, min=51.66ms).",
+      "evidence_reference": "testing/performance/reports/batch10c_android_and_quizai.json",
+      "remarks": "Read-only local timing (no Django server / no DB writes). Subprocess latency well under 2s."
+    },
+    {
+      "test_case_id": "PERF-282",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE DEVICE ADB] vivo V2141 PID 12704 dumpsys meminfo: TOTAL PSS=122,268 KB (119.4 MB), TOTAL RSS=197,136 KB (192.5 MB), Java Heap=14.0 MB, Native Heap=12.9 MB, Graphics=44.5 MB. Exit-info across 16 exits shows normal PSS 62-165 MB (188 MB peak only on crash PID 9637).",
+      "evidence_reference": "testing/performance/reports/batch10c_android_and_quizai.json",
+      "remarks": "Real-device memory snapshot on vivo V2141 (Android 14); Android Profiler trace not run."
+    },
+    {
+      "test_case_id": "PERF-283",
+      "execution_status": "Passed",
+      "actual_result": "[MEASURED DEBUG APK] app-debug.apk size = 10,873,709 bytes (10.37 MB, built 2026-12-28 13:07:08). Release APK not built (no release signing key/approval).",
+      "evidence_reference": "testing/performance/reports/batch10c_android_and_quizai.json",
+      "remarks": "Debug APK measured directly on disk; release/minified size comparison remains pending release build."
+    },
+    {
+      "test_case_id": "PERF-285",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE DEVICE ADB] dumpsys activity exit-info for com.example.learnify inspected across 16 recorded exits (2026-12-26 to 2026-12-28): 0 ANR exits (11 USER REQUESTED force-stop/remove-task, 5 prior APP CRASH exceptions tracked under DEF-001/DEF-023).",
+      "evidence_reference": "testing/performance/reports/batch10c_android_and_quizai.json",
+      "remarks": "Verified zero ANR events on physical vivo V2141."
+    }
+  ]
+}

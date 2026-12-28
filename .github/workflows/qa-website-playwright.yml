@@ -1,0 +1,54 @@
+name: Learnify QA - Website Playwright (Safe Mock Mode)
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'learnify-web/**'
+      - 'testing/website/**'
+
+permissions:
+  contents: read
+
+jobs:
+  playwright-web:
+    runs-on: ubuntu-latest
+    env:
+      WEB_BASE_URL: http://127.0.0.1:4173
+      API_MOCK_MODE: 'true'
+      ALLOW_STAGING_WRITES: 'false'
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run Playwright Chromium tests if learnify-web is tracked
+        run: |
+          mkdir -p testing/website/reports
+          if [ ! -f "learnify-web/package.json" ]; then
+            echo "learnify-web/ not tracked in this repo; skipping browser run honestly."
+            echo "## Learnify Website Playwright Summary" >> "$GITHUB_STEP_SUMMARY"
+            echo "Skipped: \`learnify-web/\` is not tracked in \`LERANIFY-BACKEND\`." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          cd testing/website
+          npm install --no-audit --no-fund && npx playwright install --with-deps chromium
+          cd ../../learnify-web && npm ci && npm run build && cd ../testing/website
+          npm --prefix ../../learnify-web run preview -- --port 4173 --host 127.0.0.1 --strictPort &
+          SERVER_PID=$!
+          sleep 3
+          npx playwright test --config=config/playwright.config.ts --project=chromium || STATUS=$?
+          kill $SERVER_PID || true
+          exit ${STATUS:-0}
+
+      - name: Upload Playwright reports & failure screenshots
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: learnify-playwright-reports
+          path: testing/website/reports/
+          retention-days: 14

@@ -1,0 +1,101 @@
+{
+  "source": "physical-android-adb-vivo-v2141-android14-admin-batch3-readonly",
+  "device": "vivo V2141 (Android 14, SDK 34, 1080x2408, serial 1388583007000TA)",
+  "package": "com.example.learnify v1.0 (versionCode=1)",
+  "mode": "strict-read-only-live-device",
+  "is_synthetic_fixture": false,
+  "generated_at": "2026-12-28T00:51:00+05:30",
+  "results": [
+    {
+      "test_case_id": "MOB-081",
+      "execution_status": "Passed",
+      "actual_result": "Tapping btnCancel ('CANCEL') hid ManageUsersActivity formContainer cleanly without submitting.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/32_mu_btn_cancel_closed.png",
+      "remarks": "Verified live on vivo V2141."
+    },
+    {
+      "test_case_id": "MOB-082",
+      "execution_status": "Passed",
+      "actual_result": "Selecting 'Student' in spinnerRole displayed studentFields (Name, Email, Phone, Class, Gender, Date of Joining, Create/Confirm Password) and hid staffFields.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/21_mu_role_spinner_options.png",
+      "remarks": "Verified visually and via UI XML."
+    },
+    {
+      "test_case_id": "MOB-083",
+      "execution_status": "Passed",
+      "actual_result": "Selecting 'Staff' in spinnerRole displayed staffFields (Name, Email, Phone, Subject, Gender, Date of Joining, Create/Confirm Password) and hid studentFields.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/33_mu_staff_fields.png",
+      "remarks": "Verified visually and via UI XML."
+    },
+    {
+      "test_case_id": "MOB-085",
+      "execution_status": "Passed",
+      "actual_result": "Tapping Save with 'Select Role' selected displayed toast 'Please select a role' and blocked submission.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/20_mu_save_select_role_blocked.png",
+      "remarks": "Zero DB write performed by QA script."
+    },
+    {
+      "test_case_id": "MOB-086",
+      "execution_status": "Passed",
+      "actual_result": "Tapping Save on Student form with missing password displayed toast 'Please fill name, email and password' and blocked submission.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/22_mu_student_empty_blocked.png",
+      "remarks": "Zero DB write performed by QA script."
+    },
+    {
+      "test_case_id": "MOB-098",
+      "execution_status": "Passed",
+      "actual_result": "Tapping chipAll after chipPaid restored all 3 fee records (swetha Pending, priya Paid, Arun Kumar Pending).",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/25_fees_chip_all_reset.png",
+      "remarks": "Verified live on vivo V2141."
+    },
+    {
+      "test_case_id": "MOB-102",
+      "execution_status": "Passed",
+      "actual_result": "Tapping Add Fee with empty inputs displayed toast 'Please fill all fields' and blocked submission.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/26_fees_empty_blocked.png",
+      "remarks": "Zero DB write performed."
+    },
+    {
+      "test_case_id": "MOB-121",
+      "execution_status": "Passed",
+      "actual_result": "AddEventActivity blocked save when title empty with toast 'Please fill title, date and type'.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/27_add_event_empty_blocked.png",
+      "remarks": "Zero DB write performed."
+    },
+    {
+      "test_case_id": "MOB-122",
+      "execution_status": "Passed",
+      "actual_result": "AddEventActivity blocked save when date empty with toast 'Please fill title, date and type'.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/27_add_event_empty_blocked.png",
+      "remarks": "Zero DB write performed."
+    },
+    {
+      "test_case_id": "MOB-123",
+      "execution_status": "Passed",
+      "actual_result": "AddEventActivity blocked save when neither Holiday nor Event radio button selected with toast 'Please fill title, date and type'.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/27_add_event_empty_blocked.png",
+      "remarks": "Zero DB write performed."
+    },
+    {
+      "test_case_id": "MOB-137",
+      "execution_status": "Passed",
+      "actual_result": "spinnerSendTo dropdown listed 'Student', 'Staff', and 'Both' in order.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/30_ann_sendto_dropdown.png",
+      "remarks": "Verified live on vivo V2141."
+    },
+    {
+      "test_case_id": "MOB-139",
+      "execution_status": "Passed",
+      "actual_result": "AnnouncementsActivity blocked sending with empty title with toast 'Please enter title and message'.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/31_ann_empty_send_blocked.png",
+      "remarks": "Zero DB write performed."
+    },
+    {
+      "test_case_id": "MOB-140",
+      "execution_status": "Passed",
+      "actual_result": "AnnouncementsActivity blocked sending with empty message with toast 'Please enter title and message'.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/31_ann_empty_send_blocked.png",
+      "remarks": "Zero DB write performed."
+    }
+  ]
+}

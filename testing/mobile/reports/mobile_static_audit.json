@@ -1,0 +1,187 @@
+{
+  "scanner": "mobile_static_audit.py",
+  "mode": "read-only-static",
+  "status": "Executed",
+  "blocked_reason": null,
+  "generated_at": "2026-12-27T18:40:21.118901+00:00",
+  "layout_ids_indexed": 332,
+  "existing_android_test_files": [
+    "ExampleInstrumentedTest.java",
+    "ForgotPasswordUiTest.java",
+    "LoginScreenUiTest.java",
+    "LoginServerUiTest.java",
+    "SplashScreenUiTest.java",
+    "UiTestUtils.java"
+  ],
+  "pom_id_alignment": {
+    "templates_checked": 13,
+    "missing_total": 0,
+    "details": [
+      {
+        "template": "AdminDashboardPageObject.template.java",
+        "referenced_ids": 5,
+        "missing_ids": [],
+        "status": "PASS"
+      },
+      {
+        "template": "AnnouncementsPageObject.template.java",
+        "referenced_ids": 3,
+        "missing_ids": [],
+        "status": "PASS"
+      },
+      {
+        "template": "CommunityChatPageObject.template.java",
+        "referenced_ids": 4,
+        "missing_ids": [],
+        "status": "PASS"
+      },
+      {
+        "template": "EventsPageObject.template.java",
+        "referenced_ids": 2,
+        "missing_ids": [],
+        "status": "PASS"
+      },
+      {
+        "template": "FeeManagementPageObject.template.java",
+        "referenced_ids": 5,
+        "missing_ids": [],
+        "status": "PASS"
+      },
+      {
+        "template": "ForgotPasswordPageObject.template.java",
+        "referenced_ids": 5,
+        "missing_ids": [],
+        "status": "PASS"
+      },
+      {
+        "template": "LoginPageObject.template.java",
+        "referenced_ids": 6,
+        "missing_ids": [],
+        "status": "PASS"
+      },
+      {
+        "template": "ManageUsersPageObject.template.java",
+        "referenced_ids": 4,
+        "missing_ids": [],
+        "status": "PASS"
+      },
+      {
+        "template": "StaffAttendancePageObject.template.java",
+        "referenced_ids": 5,
+        "missing_ids": [],
+        "status": "PASS"
+      },
+      {
+        "template": "StaffMaterialsPageObject.template.java",
+        "referenced_ids": 5,
+        "missing_ids": [],
+        "status": "PASS"
+      },
+      {
+        "template": "StaffProfilePageObject.template.java",
+        "referenced_ids": 3,
+        "missing_ids": [],
+        "status": "PASS"
+      },
+      {
+        "template": "StudentQuizPageObject.template.java",
+        "referenced_ids": 7,
+        "missing_ids": [],
+        "status": "PASS"
+      },
+      {
+        "template": "StudentScreensPageObject.template.java",
+        "referenced_ids": 7,
+        "missing_ids": [],
+        "status": "PASS"
+      }
+    ]
+  },
+  "total_findings": 12,
+  "findings": [
+    {
+      "rule_id": "MOB-MAN-001",
+      "severity": "High",
+      "file": "AndroidManifest.xml",
+      "line": 1,
+      "title": "allowBackup=true enabled"
+    },
+    {
+      "rule_id": "MOB-MAN-002",
+      "severity": "High",
+      "file": "AndroidManifest.xml",
+      "line": 1,
+      "title": "usesCleartextTraffic=true enabled"
+    },
+    {
+      "rule_id": "MOB-MAN-003",
+      "severity": "Critical",
+      "file": "AndroidManifest.xml",
+      "line": 1,
+      "title": "AdminProfileActivity missing from manifest (crash defect)"
+    },
+    {
+      "rule_id": "MOB-NET-001",
+      "severity": "High",
+      "file": "network_security_config.xml",
+      "line": 1,
+      "title": "cleartextTrafficPermitted=true in base-config"
+    },
+    {
+      "rule_id": "MOB-STAT-001",
+      "severity": "Critical",
+      "file": "ApiClient.java",
+      "line": 20,
+      "title": "Leading whitespace in BASE_URL"
+    },
+    {
+      "rule_id": "MOB-STAT-002",
+      "severity": "High",
+      "file": "LoginActivity.java",
+      "line": 53,
+      "title": "Debug flag enabled in LoginRequest"
+    },
+    {
+      "rule_id": "MOB-STAT-003",
+      "severity": "High",
+      "file": "StudentDashboardActivity.java",
+      "line": 26,
+      "title": "Hardcoded dummy role check"
+    },
+    {
+      "rule_id": "MOB-STAT-004",
+      "severity": "High",
+      "file": "StaffAttendanceActivity.java",
+      "line": 39,
+      "title": "Hardcoded attendance default date"
+    },
+    {
+      "rule_id": "MOB-STAT-005",
+      "severity": "Medium",
+      "file": "AddEventActivity.java",
+      "line": 84,
+      "title": "Hardcoded created_by=1"
+    },
+    {
+      "rule_id": "MOB-STAT-006",
+      "severity": "Medium",
+      "file": "AnnouncementsActivity.java",
+      "line": 167,
+      "title": "Hardcoded created_by=1"
+    },
+    {
+      "rule_id": "MOB-STAT-007",
+      "severity": "Medium",
+      "file": "StaffNotificationActivity.java",
+      "line": 75,
+      "title": "Hardcoded staff_id=0"
+    },
+    {
+      "rule_id": "MOB-STAT-008",
+      "severity": "Low",
+      "file": "SignUpActivity.java",
+      "line": 1,
+      "title": "Empty source file (0 bytes)"
+    }
+  ]
+}

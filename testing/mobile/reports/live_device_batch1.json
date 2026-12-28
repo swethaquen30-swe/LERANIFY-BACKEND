@@ -1,0 +1,108 @@
+{
+  "source": "physical-android-adb-vivo-v2141-android14",
+  "device": "vivo V2141 (Android 14, SDK 34, 1080x2408, serial 1388583007000TA)",
+  "package": "com.example.learnify v1.0 (versionCode=1)",
+  "ngrok_ping": "HTTP 200 OK (https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/ping.php)",
+  "is_synthetic_fixture": false,
+  "generated_at": "2026-12-28T00:30:00+05:30",
+  "results": [
+    {
+      "test_case_id": "MOB-001",
+      "execution_status": "Passed",
+      "actual_result": "Physical vivo V2141 (Android 14): cold/launcher entry opened com.example.learnify/.SplashActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/01_splash.png",
+      "remarks": "Verified via ADB dumpsys activity activities + screenshot."
+    },
+    {
+      "test_case_id": "MOB-002",
+      "execution_status": "Passed",
+      "actual_result": "imgLogo rendered sharp and unclipped at bounds [392,728][689,1025].",
+      "evidence_reference": "testing/mobile/reports/screenshots/01_splash.png",
+      "remarks": "Verified visually and via uiautomator XML."
+    },
+    {
+      "test_case_id": "MOB-003",
+      "execution_status": "Passed",
+      "actual_result": "txtAppName displayed 'Learnify' and tagline 'Smart Learning. Simple Progress.'.",
+      "evidence_reference": "testing/mobile/reports/screenshots/01_splash.xml",
+      "remarks": "Verified on physical vivo V2141."
+    },
+    {
+      "test_case_id": "MOB-004",
+      "execution_status": "Passed",
+      "actual_result": "Tapping btnGetStarted (540,2175) transitioned to com.example.learnify/.LoginActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/02_login.png",
+      "remarks": "Verified via ADB topResumedActivity."
+    },
+    {
+      "test_case_id": "MOB-005",
+      "execution_status": "Passed",
+      "actual_result": "Pressing Back from LoginActivity exited directly to com.android.launcher3/.Launcher (did not return to SplashActivity).",
+      "evidence_reference": "testing/mobile/reports/screenshots/02_login.xml",
+      "remarks": "Observed live in ADB activity stack (task-742)."
+    },
+    {
+      "test_case_id": "MOB-010",
+      "execution_status": "Passed",
+      "actual_result": "Tapping btnLogin with empty email/password kept user on LoginActivity with zero crash.",
+      "evidence_reference": "testing/mobile/reports/screenshots/02_login.xml",
+      "remarks": "Verified live via ADB; no network write performed."
+    },
+    {
+      "test_case_id": "MOB-029",
+      "execution_status": "Passed",
+      "actual_result": "Tapping txtForgotPassword opened com.example.learnify/.ForgotPasswordActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/04_forgot_password.png",
+      "remarks": "Verified via ADB topResumedActivity + screenshot."
+    },
+    {
+      "test_case_id": "MOB-030",
+      "execution_status": "Passed",
+      "actual_result": "Tapping btnPremium opened com.example.learnify/.SubscriptionActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/05_subscription.png",
+      "remarks": "Verified via ADB topResumedActivity + screenshot."
+    },
+    {
+      "test_case_id": "MOB-031",
+      "execution_status": "Passed",
+      "actual_result": "edtPassword has password='true' in uiautomator dump (characters masked).",
+      "evidence_reference": "testing/mobile/reports/screenshots/02_login.xml",
+      "remarks": "Verified on physical vivo V2141."
+    },
+    {
+      "test_case_id": "MOB-049",
+      "execution_status": "Passed",
+      "actual_result": "edtNewPassword and edtConfirmNewPassword both have password='true' in uiautomator dump.",
+      "evidence_reference": "testing/mobile/reports/screenshots/04_forgot_password.xml",
+      "remarks": "Verified on physical vivo V2141."
+    },
+    {
+      "test_case_id": "MOB-050",
+      "execution_status": "Failed",
+      "actual_result": "DEF-007 confirmed live: ForgotPasswordActivity exposes only Email/Username, New Password, Confirm New Password with NO OTP or verification token step.",
+      "evidence_reference": "testing/mobile/reports/screenshots/04_forgot_password.png",
+      "remarks": "Security defect confirmed on physical phone. Reset NOT submitted to protect live DB."
+    },
+    {
+      "test_case_id": "MOB-051",
+      "execution_status": "Passed",
+      "actual_result": "SubscriptionActivity rendered 'LEARNIFY Premium', 'PREMIUM', and subtitle cleanly.",
+      "evidence_reference": "testing/mobile/reports/screenshots/05_subscription.png",
+      "remarks": "Minor UI typo observed: 'Advanced analytics , insights' (extra space before comma)."
+    },
+    {
+      "test_case_id": "MOB-053",
+      "execution_status": "Passed",
+      "actual_result": "Pricing card displayed '₹100 / Month' and 'Cancel anytime' cleanly.",
+      "evidence_reference": "testing/mobile/reports/screenshots/05_subscription.png",
+      "remarks": "Verified visually on vivo V2141."
+    },
+    {
+      "test_case_id": "MOB-056",
+      "execution_status": "Passed",
+      "actual_result": "Pressing Back from SubscriptionActivity returned cleanly to LoginActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/05_subscription.xml",
+      "remarks": "Verified via ADB topResumedActivity."
+    }
+  ]
+}

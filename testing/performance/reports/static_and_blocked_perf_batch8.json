@@ -1,0 +1,2093 @@
+{
+  "source": "static-performance-audit-and-blocked-batch8",
+  "mode": "read-only-static-verification-and-blocked",
+  "is_synthetic_fixture": false,
+  "generated_at": "2026-12-28T06:05:06.582732+00:00",
+  "count": 297,
+  "status_counts": {
+    "Blocked": 287,
+    "Failed": 5,
+    "Passed": 5
+  },
+  "results": [
+    {
+      "test_case_id": "PERF-001",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-002",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-003",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-004",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-005",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-006",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-007",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-008",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-009",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-010",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-011",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-012",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-013",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-014",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-015",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-016",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-017",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-018",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-019",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-020",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-021",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-022",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-023",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-024",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-025",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-026",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-027",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-028",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-029",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-030",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-031",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-032",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-033",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-034",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-035",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-036",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-037",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-038",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-039",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-040",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-041",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-042",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-043",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-044",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-045",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-046",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-047",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-048",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-049",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-050",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-051",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-052",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-053",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-054",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-055",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-056",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-057",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-058",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-059",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-060",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-061",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-062",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-063",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-064",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-065",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-066",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-067",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-068",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-069",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-070",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-071",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-072",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-073",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-074",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-075",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-076",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-077",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-078",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-079",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-080",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-081",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-082",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-083",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-084",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-085",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-086",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-087",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-088",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-089",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-090",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-091",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-092",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-093",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-094",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-095",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-096",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-097",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-098",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-099",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-100",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-101",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-102",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-103",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-104",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-105",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-106",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-107",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-108",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-109",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-110",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-111",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-112",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-113",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-114",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-115",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging environment and profiling tooling (not installed/authorized).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-116",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging environment and profiling tooling (not installed/authorized).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-117",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging environment and profiling tooling (not installed/authorized).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-118",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging environment and profiling tooling (not installed/authorized).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-119",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-120",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-121",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-122",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-123",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-124",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-125",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-126",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-127",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-128",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-129",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-130",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-131",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-132",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-133",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-134",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-135",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-136",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-137",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-138",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-139",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-140",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-141",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-142",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-143",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-144",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-145",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-146",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-147",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-148",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-149",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-150",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-151",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-152",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-153",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-154",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-155",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-156",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-157",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-158",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-159",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-160",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-161",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-162",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-163",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-164",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-165",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-166",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-167",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-168",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-169",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-170",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-171",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-172",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-173",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-174",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-175",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-176",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging environment and profiling tooling (not installed/authorized).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-177",
+      "execution_status": "Failed",
+      "actual_result": "[Static Performance Risk/Defect] Static source risk confirmed: UploadMaterialActivity.java:149 uses toByteArray(InputStream), buffering the entire PDF in JVM heap (high OOM risk for large 50 MB PDFs \u2014 DEF-040).",
+      "evidence_reference": "UploadMaterialActivity.java",
+      "remarks": "Read-only static code/bundle/log verification (not live load test)."
+    },
+    {
+      "test_case_id": "PERF-178",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging environment and profiling tooling (not installed/authorized).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-179",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-180",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-181",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-182",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-183",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-184",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-185",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-186",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-187",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-188",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-189",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-190",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-191",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-192",
+      "execution_status": "Passed",
+      "actual_result": "[Static Config Verified] Static config verified: start_quiz.php:37-38 sets CURLOPT_CONNECTTIMEOUT=5 and CURLOPT_TIMEOUT=10 (live timing still requires Django mock).",
+      "evidence_reference": "start_quiz.php",
+      "remarks": "Read-only static code/config verification (not live load/runtime measurement)."
+    },
+    {
+      "test_case_id": "PERF-193",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-194",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-195",
+      "execution_status": "Failed",
+      "actual_result": "[Static Performance Risk/Defect] Static defect confirmed: submit_quiz.php:112,143 issues relative curl_init('save_quiz_result.php') and curl_init('save_quiz_answers.php') calls with no scheme/host, causing silent failure/overhead (DEF-009).",
+      "evidence_reference": "submit_quiz.php",
+      "remarks": "Read-only static code/bundle/log verification (not live load test)."
+    },
+    {
+      "test_case_id": "PERF-196",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-197",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-198",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-199",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-200",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-201",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-202",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-203",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-204",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-205",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-206",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-207",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-208",
+      "execution_status": "Passed",
+      "actual_result": "[Static Config Verified] Static check verified: both start_quiz.php (lines 47,57,66) and submit_quiz.php (lines 65,71,123,149) call curl_close() on every exit path.",
+      "evidence_reference": "start_quiz.php; submit_quiz.php",
+      "remarks": "Read-only static code/config verification (not live load/runtime measurement)."
+    },
+    {
+      "test_case_id": "PERF-209",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-210",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires running Django Quiz server (intentionally stopped) and k6 (not installed) against isolated staging environment.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-211",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-212",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-213",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-214",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-215",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-216",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-217",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-218",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-219",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-220",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-221",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-222",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-223",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-224",
+      "execution_status": "Failed",
+      "actual_result": "[Static Performance Risk/Defect] Static observation confirmed: php_errors.log in webroot has already grown to 200,441 B (~195.7 KB) with zero rotation config (DEF-018 / DEF-040).",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static code/bundle/log verification (not live load test)."
+    },
+    {
+      "test_case_id": "PERF-225",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-226",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-227",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-228",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-229",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-230",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-231",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-232",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-233",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-234",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-235",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-236",
+      "execution_status": "Failed",
+      "actual_result": "[Static Performance Risk/Defect] Static check confirmed: no Apache/PHP log-rotation rule configured in project webroot; php_errors.log already at 200,441 B.",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static code/bundle/log verification (not live load test)."
+    },
+    {
+      "test_case_id": "PERF-237",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-238",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: k6 / JMeter / Locust not installed and load/stress/spike/soak tests against live Apache/MySQL/ngrok are strictly prohibited. Prepared k6 scripts exist in testing/performance/scenarios/.",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-241",
+      "execution_status": "Failed",
+      "actual_result": "[Static Performance Risk/Defect] Static dist/ audit confirmed: lucide-react is bundled into single unsplit 515.96 KB JS chunk (assets/index-BfFvbgnf.js); tree-shaking/chunk split not configured (DEF-018).",
+      "evidence_reference": "testing/performance/reports/web_bundle_audit.json",
+      "remarks": "Read-only static code/bundle/log verification (not live load test)."
+    },
+    {
+      "test_case_id": "PERF-242",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-243",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-244",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-245",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-246",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-247",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-248",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-249",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-250",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-251",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-252",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-253",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-254",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-255",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-256",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-257",
+      "execution_status": "Passed",
+      "actual_result": "[Static Config Verified] Static check verified: 20 React page components implement AbortController cancellation for in-flight requests.",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static code/config verification (not live load/runtime measurement)."
+    },
+    {
+      "test_case_id": "PERF-258",
+      "execution_status": "Passed",
+      "actual_result": "[Static Config Verified] Static check verified: learnify-web/src/services/apiClient.ts configures Axios timeout = 30000 ms (30s).",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static code/config verification (not live load/runtime measurement)."
+    },
+    {
+      "test_case_id": "PERF-259",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-260",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-261",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-262",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-264",
+      "execution_status": "Passed",
+      "actual_result": "[Static Config Verified] Static check verified: learnify-web/src/main.tsx wraps app in React StrictMode (dev-only double effects; prod builds disable it).",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static code/config verification (not live load/runtime measurement)."
+    },
+    {
+      "test_case_id": "PERF-265",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-266",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Lighthouse / Chrome Web Vitals runtime benchmark (not installed; static bundle audit already recorded for PERF-239/240/241/263).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-267",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-268",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-269",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-270",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-271",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-272",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-273",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-274",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-275",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-276",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-277",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-278",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-279",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-280",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-281",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-282",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-283",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-284",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-285",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-286",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires Android Profiler / Macrobenchmark / Battery Historian / release APK build (zero heavy profiling or installs authorized on user's phone).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-287",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: MySQL EXPLAIN plans and failure-recovery drills require approved isolated staging DB with synthetic dataset (zero queries executed on production learnify_db).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-288",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: MySQL EXPLAIN plans and failure-recovery drills require approved isolated staging DB with synthetic dataset (zero queries executed on production learnify_db).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-289",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: MySQL EXPLAIN plans and failure-recovery drills require approved isolated staging DB with synthetic dataset (zero queries executed on production learnify_db).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-290",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: MySQL EXPLAIN plans and failure-recovery drills require approved isolated staging DB with synthetic dataset (zero queries executed on production learnify_db).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-291",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: MySQL EXPLAIN plans and failure-recovery drills require approved isolated staging DB with synthetic dataset (zero queries executed on production learnify_db).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-292",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: MySQL EXPLAIN plans and failure-recovery drills require approved isolated staging DB with synthetic dataset (zero queries executed on production learnify_db).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-293",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: MySQL EXPLAIN plans and failure-recovery drills require approved isolated staging DB with synthetic dataset (zero queries executed on production learnify_db).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-294",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: MySQL EXPLAIN plans and failure-recovery drills require approved isolated staging DB with synthetic dataset (zero queries executed on production learnify_db).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-295",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: MySQL EXPLAIN plans and failure-recovery drills require approved isolated staging DB with synthetic dataset (zero queries executed on production learnify_db).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-296",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: MySQL EXPLAIN plans and failure-recovery drills require approved isolated staging DB with synthetic dataset (zero queries executed on production learnify_db).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-297",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: MySQL EXPLAIN plans and failure-recovery drills require approved isolated staging DB with synthetic dataset (zero queries executed on production learnify_db).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-298",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: MySQL EXPLAIN plans and failure-recovery drills require approved isolated staging DB with synthetic dataset (zero queries executed on production learnify_db).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-299",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: MySQL EXPLAIN plans and failure-recovery drills require approved isolated staging DB with synthetic dataset (zero queries executed on production learnify_db).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    },
+    {
+      "test_case_id": "PERF-300",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: MySQL EXPLAIN plans and failure-recovery drills require approved isolated staging DB with synthetic dataset (zero queries executed on production learnify_db).",
+      "evidence_reference": "testing/performance/reports/static_and_blocked_perf_batch8.json",
+      "remarks": "Genuinely blocked: k6/JMeter/Locust/Lighthouse/Profiler absent & live load prohibited."
+    }
+  ]
+}

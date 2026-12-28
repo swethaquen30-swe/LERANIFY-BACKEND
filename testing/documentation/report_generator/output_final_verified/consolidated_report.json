@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-12-28T09:04:17.983440+00:00",
+  "workbook": "test-cases\\Complete_Software_Testing_Suite_1200_FINAL_VERIFIED.xlsx",
+  "prod_db_diffs": 0,
+  "batchB_disk_state": "PENDING REVIEW (CHANGED=0 UNCHANGED=19)",
+  "summary": {
+    "total": 1200,
+    "passed": 556,
+    "failed": 185,
+    "blocked": 457,
+    "skipped": 2,
+    "not_executed": 0,
+    "pass_pct_of_1200": 46.33
+  },
+  "suites": [
+    {
+      "suite": "Mobile Application Testing",
+      "total": 300,
+      "passed": 145,
+      "failed": 23,
+      "blocked": 132,
+      "skipped": 0,
+      "not_executed": 0,
+      "pass_pct_of_300": 48.33
+    },
+    {
+      "suite": "Website Testing",
+      "total": 300,
+      "passed": 298,
+      "failed": 0,
+      "blocked": 0,
+      "skipped": 2,
+      "not_executed": 0,
+      "pass_pct_of_300": 99.33
+    },
+    {
+      "suite": "Security Testing",
+      "total": 300,
+      "passed": 83,
+      "failed": 147,
+      "blocked": 70,
+      "skipped": 0,
+      "not_executed": 0,
+      "pass_pct_of_300": 27.67
+    },
+    {
+      "suite": "Load and Performance Testing",
+      "total": 300,
+      "passed": 30,
+      "failed": 15,
+      "blocked": 255,
+      "skipped": 0,
+      "not_executed": 0,
+      "pass_pct_of_300": 10.0
+    }
+  ]
+}

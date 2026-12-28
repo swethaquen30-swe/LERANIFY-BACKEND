@@ -1,0 +1,79 @@
+{
+  "_note": "Synthetic placeholder fixtures only. Never use production credentials or personal data.",
+  "roles": ["Admin", "Staff", "Student"],
+  "users": [
+    {
+      "fixture_key": "admin_primary",
+      "id": 9001,
+      "role": "Admin",
+      "full_name": "QA Admin Placeholder",
+      "email": "qa.admin@example.test",
+      "phone": "5550100001",
+      "gender": "Female",
+      "date_of_joining": "2024-01-15",
+      "class_name": "",
+      "subject": "",
+      "password_env": "LEARNIFY_TEST_ADMIN_PASSWORD"
+    },
+    {
+      "fixture_key": "staff_science",
+      "id": 9101,
+      "role": "Staff",
+      "full_name": "QA Staff Science",
+      "email": "qa.staff.science@example.test",
+      "phone": "5550100101",
+      "gender": "Male",
+      "date_of_joining": "2024-02-01",
+      "class_name": "",
+      "subject": "Science",
+      "password_env": "LEARNIFY_TEST_STAFF_PASSWORD"
+    },
+    {
+      "fixture_key": "student_10a_01",
+      "id": 9201,
+      "role": "Student",
+      "full_name": "QA Student Alpha",
+      "email": "qa.student.alpha@example.test",
+      "phone": "5550100201",
+      "gender": "Female",
+      "date_of_joining": "2025-06-10",
+      "class_name": "10-A",
+      "subject": "",
+      "password_env": "LEARNIFY_TEST_STUDENT_PASSWORD"
+    },
+    {
+      "fixture_key": "student_10a_02",
+      "id": 9202,
+      "role": "Student",
+      "full_name": "QA Student Beta",
+      "email": "qa.student.beta@example.test",
+      "phone": "5550100202",
+      "gender": "Male",
+      "date_of_joining": "2025-06-10",
+      "class_name": "10-A",
+      "subject": "",
+      "password_env": "LEARNIFY_TEST_STUDENT_PASSWORD"
+    },
+    {
+      "fixture_key": "student_11a_01",
+      "id": 9203,
+      "role": "Student",
+      "full_name": "QA Student Gamma",
+      "email": "qa.student.gamma@example.test",
+      "phone": "5550100203",
+      "gender": "Female",
+      "date_of_joining": "2025-06-12",
+      "class_name": "11-A",
+      "subject": "",
+      "password_env": "LEARNIFY_TEST_STUDENT_PASSWORD"
+    }
+  ],
+  "negative_inputs": {
+    "missing_email": "",
+    "malformed_email": "not-an-email",
+    "unknown_email": "nobody.qa@example.test",
+    "whitespace_padded_email": "  qa.student.alpha@example.test  ",
+    "invalid_role": "SuperUser",
+    "invalid_doj_format": "31-99-2025"
+  }
+}

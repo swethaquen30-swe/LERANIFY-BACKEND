@@ -1,0 +1,8 @@
+{
+  "_note": "Non-destructive security scanning policy for Learnify QA.",
+  "allowLiveScanning": false,
+  "allowDestructivePayloads": false,
+  "allowedMethods": ["HEAD", "OPTIONS", "GET"],
+  "severityOrder": ["Critical", "High", "Medium", "Low", "Info"],
+  "redactKeys": ["password", "password_hash", "db_pw_preview", "token", "authorization", "cookie", "secret"]
+}

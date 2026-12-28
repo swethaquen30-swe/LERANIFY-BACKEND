@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-12-28T08:19:06.478324+00:00",
+  "execution_mode": "mixed-genuine-evidence (live-device + live-HTTP + live-EXPLAIN + Playwright-Chromium-mock + static-audit)",
+  "workbook": "test-cases\\Complete_Software_Testing_Suite_FINAL_RETEST_WORKING.xlsx",
+  "summary": {
+    "total": 1200,
+    "executed": 1200,
+    "passed": 526,
+    "failed": 197,
+    "blocked": 475,
+    "skipped": 2,
+    "not_executed": 0,
+    "pass_pct_of_total": 43.83,
+    "pass_pct_of_executed": 43.83
+  },
+  "suites": [
+    {
+      "suite": "Mobile Application Testing",
+      "total": 300,
+      "executed": 300,
+      "passed": 144,
+      "failed": 24,
+      "blocked": 132,
+      "skipped": 0,
+      "not_executed": 0,
+      "pass_pct_of_total": 48.0,
+      "pass_pct_of_executed": 48.0
+    },
+    {
+      "suite": "Website Testing",
+      "total": 300,
+      "executed": 300,
+      "passed": 297,
+      "failed": 1,
+      "blocked": 0,
+      "skipped": 2,
+      "not_executed": 0,
+      "pass_pct_of_total": 99.0,
+      "pass_pct_of_executed": 99.0
+    },
+    {
+      "suite": "Security Testing",
+      "total": 300,
+      "executed": 300,
+      "passed": 64,
+      "failed": 157,
+      "blocked": 79,
+      "skipped": 0,
+      "not_executed": 0,
+      "pass_pct_of_total": 21.33,
+      "pass_pct_of_executed": 21.33
+    },
+    {
+      "suite": "Load and Performance Testing",
+      "total": 300,
+      "executed": 300,
+      "passed": 21,
+      "failed": 15,
+      "blocked": 264,
+      "skipped": 0,
+      "not_executed": 0,
+      "pass_pct_of_total": 7.0,
+      "pass_pct_of_executed": 7.0
+    }
+  ],
+  "evidence_sources": [
+    "Mobile Batches 1-6 + Batch 9 live retests (vivo V2141, Android 14) + Batch 7 static audit",
+    "Website Playwright Chromium mock suite (300 cases: 297 P, 1 F, 2 Skipped)",
+    "Security static audit + Phase 1 fixes + Batch 10A live Apache HTTP (20 probes) + Batch 10C quiz_ai.py CLI & DEF-001 retest",
+    "Performance static audit + Batch 10B live single-user GET baselines & MySQL EXPLAIN (DB_UNCHANGED=True) + Batch 10C Android meminfo/APK/ANR & quiz_ai.py timing"
+  ]
+}

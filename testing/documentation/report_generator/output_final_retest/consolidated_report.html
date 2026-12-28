@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Learnify Final Retest Consolidated Report (1,200 Cases)</title>
+<style>
+  body{font-family:Segoe UI,Arial,sans-serif;margin:24px;color:#0f172a;background:#f8fafc}
+  h1{background:#0f172a;color:#fff;padding:16px 20px;border-radius:8px;margin-bottom:8px}
+  .note{background:#eff6ff;border:1px solid #93c5fd;padding:10px 14px;border-radius:6px;margin-bottom:18px;font-size:13px}
+  .kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:20px}
+  .card{background:#fff;border:1px solid #cbd5e1;border-radius:8px;padding:14px;text-align:center}
+  .card strong{display:block;font-size:24px;margin-top:4px}
+  .pass strong{color:#15803d} .fail strong{color:#b91c1c} .blk strong{color:#b45309}
+  table{width:100%;border-collapse:collapse;background:#fff;margin-bottom:20px}
+  th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:center;font-size:13px}
+  th{background:#3730a3;color:#fff} td:first-child{text-align:left;font-weight:600}
+  section{background:#fff;border:1px solid #cbd5e1;border-radius:8px;padding:14px 18px;margin-bottom:16px;font-size:13px}
+</style></head><body>
+<h1>Learnify 1,200-Case Final Retest Consolidated Report</h1>
+<div class="note"><strong>Mode:</strong> mixed-genuine-evidence (live-device + live-HTTP + live-EXPLAIN + Playwright-Chromium-mock + static-audit) | <strong>Generated:</strong> 2026-12-28T08:19:06.478324+00:00 | <strong>Workbook:</strong> <code>test-cases\Complete_Software_Testing_Suite_FINAL_RETEST_WORKING.xlsx</code></div>
+<div class="kpis">
+  <div class="card">Total Cases<strong>1200</strong></div>
+  <div class="card pass">Passed<strong>526</strong></div>
+  <div class="card fail">Failed<strong>197</strong></div>
+  <div class="card blk">Blocked<strong>475</strong></div>
+  <div class="card">Skipped / NE<strong>2 / 0</strong></div>
+</div>
+<table><thead><tr><th>Suite</th><th>Total</th><th>Passed</th><th>Failed</th><th>Blocked</th><th>Skipped</th><th>Not Executed</th><th>Pass % (of 300)</th></tr></thead><tbody><tr><td>Mobile Application Testing</td><td>300</td><td>144</td><td>24</td><td>132</td><td>0</td><td>0</td><td>48.0%</td></tr><tr><td>Website Testing</td><td>300</td><td>297</td><td>1</td><td>0</td><td>2</td><td>0</td><td>99.0%</td></tr><tr><td>Security Testing</td><td>300</td><td>64</td><td>157</td><td>79</td><td>0</td><td>0</td><td>21.33%</td></tr><tr><td>Load and Performance Testing</td><td>300</td><td>21</td><td>15</td><td>264</td><td>0</td><td>0</td><td>7.0%</td></tr></tbody></table>
+<section><h2>Evidence Sources (Read-Only &amp; Non-Destructive)</h2><ul><li>Mobile Batches 1-6 + Batch 9 live retests (vivo V2141, Android 14) + Batch 7 static audit</li><li>Website Playwright Chromium mock suite (300 cases: 297 P, 1 F, 2 Skipped)</li><li>Security static audit + Phase 1 fixes + Batch 10A live Apache HTTP (20 probes) + Batch 10C quiz_ai.py CLI &amp; DEF-001 retest</li><li>Performance static audit + Batch 10B live single-user GET baselines &amp; MySQL EXPLAIN (DB_UNCHANGED=True) + Batch 10C Android meminfo/APK/ANR &amp; quiz_ai.py timing</li></ul></section>
+<section><h2>Important Honesty Notice</h2><p>Website results (297 Passed, 1 Failed, 2 Skipped) were executed in Playwright Chromium <strong>mock mode</strong>, not against live MySQL. Android includes live-device execution on vivo V2141 (Android 14) plus static checks. Security &amp; Performance mix live read-only HTTP/CLI/EXPLAIN/ADB measurements with static source audits. Remaining 475 Blocked and 2 Skipped cases require isolated test DB, MockWebServer, k6, Lighthouse, Firefox/WebKit, API 24/36 emulators, or explicit write approvals.</p></section>
+</body></html>

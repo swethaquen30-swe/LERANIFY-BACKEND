@@ -1,0 +1,89 @@
+{
+  "auditor": "web_bundle_audit.py",
+  "mode": "read-only-static",
+  "generated_at": "2026-12-28T13:18:23.513783+00:00",
+  "status": "Executed",
+  "asset_count": 42,
+  "total_kb": 578.25,
+  "largest_js_kb": 336.16,
+  "large_chunk_threshold_kb": 500.0,
+  "large_chunks": [],
+  "secret_hits_redacted": [],
+  "top_assets": [
+    {
+      "file": "assets\\index-Dh7YaWXQ.js",
+      "ext": ".js",
+      "kb": 336.16
+    },
+    {
+      "file": "assets\\index-DdEud5PI.css",
+      "ext": ".css",
+      "kb": 49.53
+    },
+    {
+      "file": "assets\\DashboardPage-C1jLUvoE.js",
+      "ext": ".js",
+      "kb": 21.76
+    },
+    {
+      "file": "assets\\StudentAiQuizPage-BEbh81on.js",
+      "ext": ".js",
+      "kb": 21.56
+    },
+    {
+      "file": "assets\\AdminUsersPage-BptTf5Q4.js",
+      "ext": ".js",
+      "kb": 16.54
+    },
+    {
+      "file": "assets\\StaffMaterialsPage-Di1r-wDR.js",
+      "ext": ".js",
+      "kb": 12.31
+    },
+    {
+      "file": "assets\\AdminEventsPage-cbONfgXr.js",
+      "ext": ".js",
+      "kb": 12.04
+    },
+    {
+      "file": "assets\\StaffAttendancePage-D65iEfy2.js",
+      "ext": ".js",
+      "kb": 11.86
+    },
+    {
+      "file": "assets\\AdminFeesPage-DFpWaiov.js",
+      "ext": ".js",
+      "kb": 10.93
+    },
+    {
+      "file": "assets\\CommunityChatPage-CnalJkrG.js",
+      "ext": ".js",
+      "kb": 9.21
+    },
+    {
+      "file": "assets\\AdminAnnouncementsPage-DiTNmLx-.js",
+      "ext": ".js",
+      "kb": 8.75
+    },
+    {
+      "file": "assets\\StudentClassesPage-uxLZfQ3y.js",
+      "ext": ".js",
+      "kb": 7.77
+    },
+    {
+      "file": "assets\\StudentMaterialsPage-Dbby56_o.js",
+      "ext": ".js",
+      "kb": 7.19
+    },
+    {
+      "file": "assets\\StudentAnnouncementsPage-DWMZZhwC.js",
+      "ext": ".js",
+      "kb": 5.91
+    },
+    {
+      "file": "assets\\StaffNotificationsPage-D5F6YNzq.js",
+      "ext": ".js",
+      "kb": 5.61
+    }
+  ]
+}

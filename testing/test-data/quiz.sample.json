@@ -1,0 +1,29 @@
+{
+  "_note": "Synthetic AI Quiz fixtures aligned to start_quiz.php, submit_quiz.php, and quiz_ai.py.",
+  "subjects_from_csv": [
+    "English",
+    "Maths",
+    "Science",
+    "Computer Science",
+    "History",
+    "Chemistry",
+    "Physics",
+    "Zoology",
+    "Biology",
+    "Accountancy"
+  ],
+  "difficulties": ["Easy", "Medium", "Hard"],
+  "expected_questions_per_quiz": 5,
+  "mock_quiz_start_response": {
+    "success": true,
+    "quiz_id": "qa-quiz-0001",
+    "questions": [
+      { "id": 1, "question": "Sample Q1?", "option_a": "A1", "option_b": "B1", "option_c": "C1", "option_d": "D1" },
+      { "id": 2, "question": "Sample Q2?", "option_a": "A2", "option_b": "B2", "option_c": "C2", "option_d": "D2" },
+      { "id": 3, "question": "Sample Q3?", "option_a": "A3", "option_b": "B3", "option_c": "C3", "option_d": "D3" },
+      { "id": 4, "question": "Sample Q4?", "option_a": "A4", "option_b": "B4", "option_c": "C4", "option_d": "D4" },
+      { "id": 5, "question": "Sample Q5?", "option_a": "A5", "option_b": "B5", "option_c": "C5", "option_d": "D5" }
+    ]
+  },
+  "sample_answers": { "1": "A", "2": "B", "3": "C", "4": "D", "5": "A" }
+}

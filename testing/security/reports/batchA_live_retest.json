@@ -1,0 +1,45 @@
+{
+  "source": "batchA-live-http-retest",
+  "generated_at": "2026-12-28T08:27:42.886958+00:00",
+  "all_passed": true,
+  "checks": {
+    "DEF-003_MOB-225_SEC-225": {
+      "status": 200,
+      "valid_json_success": true,
+      "has_php_error": false,
+      "subject_count": 6,
+      "passed": true
+    },
+    "SEC-191": {
+      "status": 200,
+      "content_disposition": "attachment",
+      "x_content_type_options": "nosniff",
+      "passed": true
+    },
+    "SEC-206_untrusted": {
+      "status": 204,
+      "acao": "",
+      "passed": true
+    },
+    "SEC-206_allowed": {
+      "status": 204,
+      "acao": "http://localhost:5173",
+      "vary": "Origin",
+      "passed": true
+    },
+    "regression_200": {
+      "endpoints": {
+        "ping.php": 200,
+        "get_total_students.php": 200,
+        "get_total_staff.php": 200,
+        "get_events.php": 200,
+        "get_announcements.php?role=": 200
+      },
+      "passed": true
+    },
+    "zero_wildcard_cors_source": {
+      "files": [],
+      "passed": true
+    }
+  }
+}

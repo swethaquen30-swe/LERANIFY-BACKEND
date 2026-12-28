@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Learnify Consolidated QA Test Report",
+  "type": "object",
+  "required": ["generated_at", "execution_mode", "summary", "suites", "security_findings", "performance_metrics", "recommendations"],
+  "properties": {
+    "generated_at": { "type": "string" },
+    "execution_mode": { "type": "string", "enum": ["baseline-not-executed", "automated", "manual", "mixed"] },
+    "summary": {
+      "type": "object",
+      "required": ["total", "executed", "passed", "failed", "blocked", "not_executed", "pass_percentage", "duration_seconds"],
+      "properties": {
+        "total": { "type": "integer" },
+        "executed": { "type": "integer" },
+        "passed": { "type": "integer" },
+        "failed": { "type": "integer" },
+        "blocked": { "type": "integer" },
+        "not_executed": { "type": "integer" },
+        "automated_count": { "type": "integer" },
+        "manual_count": { "type": "integer" },
+        "pass_percentage": { "type": "number" },
+        "duration_seconds": { "type": "number" }
+      }
+    },
+    "suites": { "type": "array" },
+    "security_findings": { "type": "array" },
+    "performance_metrics": { "type": "array" },
+    "recommendations": { "type": "array", "items": { "type": "string" } }
+  }
+}

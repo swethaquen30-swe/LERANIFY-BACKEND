@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-12-28T08:22:40.641292+00:00",
+  "mysql": {
+    "current_db": "learnify_db",
+    "version": "8.0.44",
+    "databases": [
+      "ai_pattern_challenge",
+      "hospital_db",
+      "information_schema",
+      "learnify_db",
+      "mysql",
+      "performance_schema",
+      "semantic_ai",
+      "sys"
+    ],
+    "grants": [
+      "GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, RELOAD, SHUTDOWN, PROCESS, FILE, REFERENCES, INDEX, ALTER, SHOW DATABASES, SUPER, CREATE TEMPORARY TABLES, LOCK TABLES, EXECUTE, REPLICATION SLAVE, REPLICATION CLIENT, CREATE VIEW, SHOW VIEW, CREATE ROUTINE, ALTER ROUTINE, CREATE USER, EVENT, TRIGGER, CREATE TABLESPACE, CREATE ROLE, DROP ROLE ON *.* TO `root`@`localhost` WITH GRANT OPTION",
+      "GRANT APPLICATION_PASSWORD_ADMIN,AUDIT_ABORT_EXEMPT,AUDIT_ADMIN,AUTHENTICATION_POLICY_ADMIN,BACKUP_ADMIN,BINLOG_ADMIN,BINLOG_ENCRYPTION_ADMIN,CLONE_ADMIN,CONNECTION_ADMIN,ENCRYPTION_KEY_ADMIN,FIREWALL_EXEMPT,FLUSH_OPTIMIZER_COSTS,FLUSH_STATUS,FLUSH_TABLES,FLUSH_USER_RESOURCES,GROUP_REPLICATION_ADMIN,GROUP_REPLICATION_STREAM,INNODB_REDO_LOG_ARCHIVE,INNODB_REDO_LOG_ENABLE,PASSWORDLESS_USER_ADMIN,PERSIST_RO_VARIABLES_ADMIN,REPLICATION_APPLIER,REPLICATION_SLAVE_ADMIN,RESOURCE_GROUP_ADMIN,RESOURCE_GROUP_USER,ROLE_ADMIN,SENSITIVE_VARIABLES_OBSERVER,SERVICE_CONNECTION_ADMIN,SESSION_VARIABLES_ADMIN,SET_USER_ID,SHOW_ROUTINE,SYSTEM_USER,SYSTEM_VARIABLES_ADMIN,TABLE_ENCRYPTION_ADMIN,TELEMETRY_LOG_ADMIN,XA_RECOVER_ADMIN ON *.* TO `root`@`localhost` WITH GRANT OPTION",
+      "GRANT PROXY ON ``@`` TO `root`@`localhost` WITH GRANT OPTION"
+    ],
+    "table_count": 24,
+    "tables": {
+      "announcements": 8,
+      "attendance": 14,
+      "auth_group": 0,
+      "auth_group_permissions": 0,
+      "auth_permission": 40,
+      "auth_user": 0,
+      "auth_user_groups": 0,
+      "auth_user_user_permissions": 0,
+      "classes": 1,
+      "community_messages": 19,
+      "django_admin_log": 0,
+      "django_content_type": 10,
+      "django_migrations": 19,
+      "django_session": 0,
+      "events_holidays": 6,
+      "fees": 3,
+      "quiz_question": 1501,
+      "quiz_quiz": 18,
+      "quiz_quizquestion": 90,
+      "quiz_quizresult": 11,
+      "student_classes": 3,
+      "study_materials": 5,
+      "subjects": 6,
+      "users": 15
+    }
+  },
+  "sha256_hashes": {
+    "C:\\xampp\\htdocs\\Learnify\\get_my_subjects.php": {
+      "exists": true,
+      "bytes": 6514,
+      "sha256": "65A27289AA703145DD9238DCCFEE2DF9281FBAB0C0F54A39A9BD33BA8FCCC99C"
+    },
+    "C:\\xampp\\htdocs\\Learnify\\config.php": {
+      "exists": true,
+      "bytes": 1227,
+      "sha256": "4F61B7C5A1643F5CC20E651A91F2DAFD90B1F4738CC04FAB910D66684997D3C8"
+    },
+    "C:\\xampp\\htdocs\\Learnify\\get_latest_quiz_result.php": {
+      "exists": true,
+      "bytes": 1875,
+      "sha256": "898DC5DB844A2FFF97A6C1716334301AE97917714AB642624A871C05A0577087"
+    },
+    "C:\\xampp\\htdocs\\Learnify\\delete_study_material.php": {
+      "exists": true,
+      "bytes": 2278,
+      "sha256": "3407C41000A500C4BF9C898186473B0697E57580DDF821D6294084A3A47348D3"
+    },
+    "C:\\xampp\\htdocs\\Learnify\\.htaccess": {
+      "exists": true,
+      "bytes": 940,
+      "sha256": "CEC9F8E520A621A3E99C867A11555C60B31FDEBF14439A6CA4DDCC781D30C912"
+    },
+    "C:\\xampp\\htdocs\\Learnify\\uploads\\.htaccess": {
+      "exists": true,
+      "bytes": 598,
+      "sha256": "76828CC5B98D854AB3F4333911E36658E05DF643A094EBC08C8D9B9CBEA2EAC6"
+    },
+    "C:\\xampp\\htdocs\\Learnify\\learnify-web\\src\\App.tsx": {
+      "exists": true,
+      "bytes": 4720,
+      "sha256": "A05586372B6E07A7C9ADA854A32B93C39198D42A26056F1B071221CDB91347E2"
+    },
+    "C:\\xampp\\htdocs\\Learnify\\learnify-web\\src\\pages\\LoginPage.tsx": {
+      "exists": true,
+      "bytes": 6372,
+      "sha256": "D49C76439C12FB5C1E5652906E818E376D13D40DFCEA5E85C5ECF95D6FE77226"
+    },
+    "C:\\Users\\sweth\\AndroidStudioProjects\\Learnify2\\app\\src\\main\\AndroidManifest.xml": {
+      "exists": true,
+      "bytes": 4088,
+      "sha256": "3B19F49A9504DD3A3C94EC0366502CEC9609709084D605415777784CE80B3C50"
+    },
+    "C:\\Users\\sweth\\AndroidStudioProjects\\Learnify2\\app\\src\\main\\java\\com\\example\\learnify\\AiQuizActivity.java": {
+      "exists": true,
+      "bytes": 5723,
+      "sha256": "060CAB3B4FCA04848F61ED0E5C0E7828685C16889E441A1A743DA15B69897380"
+    },
+    "C:\\Users\\sweth\\AndroidStudioProjects\\Learnify2\\app\\src\\main\\java\\com\\example\\learnify\\ApiClient.java": {
+      "exists": true,
+      "bytes": 2874,
+      "sha256": "1C0B25B91000452EDFB007C6921A3F0844B9BBF7866931503828268298BA2D6D"
+    },
+    "C:\\learnify_ai\\quiz_ai.py": {
+      "exists": true,
+      "bytes": 2887,
+      "sha256": "19D06B38E79BC99057A44B296EE944CA0C64FEECFE64ED125B78B2C3F7C74D5B"
+    },
+    "C:\\xampp\\htdocs\\Learnify\\testing\\test-cases\\Complete_Software_Testing_Suite.xlsx": {
+      "exists": true,
+      "bytes": 149139,
+      "sha256": "86979B3DF282F77C0845C135673D401BF49A62E6E2D755C680CAA31218E9C69C"
+    },
+    "C:\\xampp\\htdocs\\Learnify\\testing\\test-cases\\Complete_Software_Testing_Suite_LIVE_ANDROID_WORKING.xlsx": {
+      "exists": true,
+      "bytes": 174884,
+      "sha256": "389F9BF8D8DCDD827BD080ACDEC3850FD49D883EBAC993693A35E14EC6DF8F05"
+    },
+    "C:\\xampp\\htdocs\\Learnify\\testing\\test-cases\\Complete_Software_Testing_Suite_MOBILE_RETEST_WORKING.xlsx": {
+      "exists": true,
+      "bytes": 175179,
+      "sha256": "3D6FBA4D416C7863694C317449BEC737B851A3F01F94A0629DDA4961DCCCBFF5"
+    },
+    "C:\\xampp\\htdocs\\Learnify\\testing\\test-cases\\Complete_Software_Testing_Suite_FINAL_RETEST_WORKING.xlsx": {
+      "exists": true,
+      "bytes": 177468,
+      "sha256": "BC7F672ECAFBA555988D875547ECE5BD5D4AC00C83FB1D8AEDBE05197ADC9F5A"
+    }
+  }
+}

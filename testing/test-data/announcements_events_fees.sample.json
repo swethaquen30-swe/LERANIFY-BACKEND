@@ -1,0 +1,42 @@
+{
+  "_note": "Synthetic announcements, events/holidays, and fee fixtures.",
+  "announcements": [
+    {
+      "title": "QA Immediate Notice",
+      "message": "Synthetic test announcement for all roles.",
+      "send_to": "Both",
+      "is_scheduled": 0,
+      "scheduled_at": null,
+      "created_by": 9001
+    },
+    {
+      "title": "QA Scheduled Staff Briefing",
+      "message": "Synthetic scheduled announcement targeting Staff.",
+      "send_to": "Staff",
+      "is_scheduled": 1,
+      "scheduled_at": "2027-01-10 09:30:00",
+      "created_by": 9001
+    }
+  ],
+  "events": [
+    {
+      "title": "QA Science Exhibition",
+      "description": "Synthetic school event fixture.",
+      "event_date": "2027-02-14",
+      "type": "Event",
+      "created_by": 9001
+    },
+    {
+      "title": "QA Founders Holiday",
+      "description": "Synthetic holiday fixture.",
+      "event_date": "2027-03-01",
+      "type": "Holiday",
+      "created_by": 9001
+    }
+  ],
+  "fees": [
+    { "student_name": "QA Student Alpha", "total_amount": 15000.0, "pending_amount": 5000.0, "expected_status": "Pending" },
+    { "student_name": "QA Student Beta", "total_amount": 15000.0, "pending_amount": 0.0, "expected_status": "Paid" }
+  ],
+  "invalid_fee_amounts": ["-100", "abc", "", "9999999999999999"]
+}

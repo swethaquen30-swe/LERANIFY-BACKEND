@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-28T09:01:54.265237+00:00",
+  "target": "http://127.0.0.1:8089 (isolated PHP built-in server -> learnify_test_db)",
+  "sqli_checks": [
+    {
+      "id": "SEC-125",
+      "ep": "login.php",
+      "status": "Passed",
+      "http": 200,
+      "detail": "SQLi login bypass rejected cleanly via prepared statement"
+    },
+    {
+      "id": "SEC-129",
+      "ep": "get_my_subjects.php",
+      "status": "Passed",
+      "http": 200,
+      "detail": "HTTP 200, sql_err=False"
+    },
+    {
+      "id": "SEC-130",
+      "ep": "get_my_class.php",
+      "status": "Passed",
+      "http": 200,
+      "detail": "HTTP 200, sql_err=False"
+    },
+    {
+      "id": "SEC-131",
+      "ep": "get_user_profile.php",
+      "status": "Passed",
+      "http": 200,
+      "detail": "HTTP 200, sql_err=False"
+    },
+    {
+      "id": "SEC-132",
+      "ep": "get_staff_profile.php",
+      "status": "Passed",
+      "http": 200,
+      "detail": "HTTP 200, sql_err=False"
+    },
+    {
+      "id": "SEC-133",
+      "ep": "get_announcements.php",
+      "status": "Passed",
+      "http": 200,
+      "detail": "HTTP 200, sql_err=False"
+    },
+    {
+      "id": "SEC-134",
+      "ep": "get_fees.php",
+      "status": "Passed",
+      "http": 200,
+      "detail": "HTTP 200, sql_err=False"
+    },
+    {
+      "id": "SEC-135",
+      "ep": "get_study_materials.php",
+      "status": "Passed",
+      "http": 200,
+      "detail": "HTTP 200, sql_err=False"
+    },
+    {
+      "id": "SEC-136",
+      "ep": "get_messages.php",
+      "status": "Passed",
+      "http": 200,
+      "detail": "HTTP 200, sql_err=False"
+    }
+  ],
+  "unpatched_bug_reproductions": [
+    {
+      "defect": "DEF-010",
+      "http": 200,
+      "body_preview": "{\"status\":false,\"message\":\"Email not found\",\"debug\":true}",
+      "confirmed_open": true
+    },
+    {
+      "defect": "DEF-034",
+      "http": 200,
+      "body_preview": "{\"success\":true,\"message\":\"Fee added successfully\"}",
+      "confirmed_open": true
+    },
+    {
+      "defect": "UNLOG-05/add_event",
+      "http": 200,
+      "body_preview": "<br />\n<b>Fatal error</b>:  Uncaught mysqli_sql_exception: Incorrect date value: 'not-a-date' for column 'event_date' at row 1 in C:\\xampp\\htdocs\\Learnify\\testing\\staging\\_tmp_eval",
+      "confirmed_open": false
+    }
+  ],
+  "controlled_concurrency_10vu": {
+    "PERF-CONC-STATS": {
+      "requests": 50,
+      "concurrency": 10,
+      "errors": 0,
+      "rps": 45.27,
+      "p50_ms": 205.26,
+      "p95_ms": 274.11,
+      "max_ms": 288.47,
+      "mean_ms": 198.55
+    },
+    "PERF-CONC-SUBJ": {
+      "requests": 50,
+      "concurrency": 10,
+      "errors": 0,
+      "rps": 43.64,
+      "p50_ms": 213.99,
+      "p95_ms": 273.49,
+      "max_ms": 291.48,
+      "mean_ms": 211.79
+    },
+    "PERF-CONC-EVENTS": {
+      "requests": 50,
+      "concurrency": 10,
+      "errors": 0,
+      "rps": 46.92,
+      "p50_ms": 203.73,
+      "p95_ms": 244.51,
+      "max_ms": 280.63,
+      "mean_ms": 196.78
+    }
+  }
+}

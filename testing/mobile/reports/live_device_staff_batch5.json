@@ -1,0 +1,213 @@
+{
+  "source": "physical-android-adb-vivo-v2141-android14-staff-readonly",
+  "device": "vivo V2141 (Android 14, SDK 34, 1080x2408, serial 1388583007000TA)",
+  "package": "com.example.learnify v1.0 (versionCode=1)",
+  "mode": "strict-read-only-live-device",
+  "is_synthetic_fixture": false,
+  "generated_at": "2026-12-28T01:19:00+05:30",
+  "results": [
+    {
+      "test_case_id": "MOB-034",
+      "execution_status": "Failed",
+      "actual_result": "imgLogout on StaffDashboardActivity navigated to LoginActivity, but StaffDashboardActivity.java:20-25 and StaffProfileActivity.java:162-171 do NOT clear learnify_prefs SharedPreferences (DEF-015).",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/10_staff_logout_to_login.png",
+      "remarks": "Logout return to LoginActivity verified live; prefs-clear bug confirmed in source."
+    },
+    {
+      "test_case_id": "MOB-151",
+      "execution_status": "Passed",
+      "actual_result": "StaffDashboardActivity rendered profile card, Total Students stat card, 3 Quick Action cards (Mark Attendance, Upload Material, Notifications), logout icon, and 4-tab bottom nav.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/01_staff_dashboard.png",
+      "remarks": "Verified live on vivo V2141 (Android 14)."
+    },
+    {
+      "test_case_id": "MOB-152",
+      "execution_status": "Passed",
+      "actual_result": "loadStaffProfile() called GET get_staff_profile.php?user_id=13 (HTTP 200, 87 ms) and populated name 'suba' and subject/department 'maths'.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/01_staff_dashboard.xml",
+      "remarks": "Verified live via OkHttp logcat + screenshot."
+    },
+    {
+      "test_case_id": "MOB-154",
+      "execution_status": "Passed",
+      "actual_result": "GET get_total_students.php (HTTP 200, 81 ms) populated value_total_students = '9'.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/01_staff_dashboard.xml",
+      "remarks": "Matches live student count."
+    },
+    {
+      "test_case_id": "MOB-157",
+      "execution_status": "Passed",
+      "actual_result": "Tapping card_mark_attendance opened com.example.learnify/.StaffAttendanceActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/02_staff_attendance.png",
+      "remarks": "Verified via ADB topResumedActivity."
+    },
+    {
+      "test_case_id": "MOB-158",
+      "execution_status": "Passed",
+      "actual_result": "Tapping card_upload_material opened com.example.learnify/.UploadMaterialActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/03_upload_material.png",
+      "remarks": "Verified via ADB topResumedActivity."
+    },
+    {
+      "test_case_id": "MOB-159",
+      "execution_status": "Passed",
+      "actual_result": "Tapping card_notifications opened com.example.learnify/.StaffNotificationActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/04_staff_notifications.png",
+      "remarks": "Verified via ADB topResumedActivity."
+    },
+    {
+      "test_case_id": "MOB-160",
+      "execution_status": "Passed",
+      "actual_result": "Tapping nav_staff_chat opened CommunityChatActivity in STAFF mode with Chat tab highlighted and staff bottom menu.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/05_staff_community_chat.png",
+      "remarks": "Read-only: no message sent."
+    },
+    {
+      "test_case_id": "MOB-161",
+      "execution_status": "Passed",
+      "actual_result": "StaffProfileActivity fetched GET get_staff_profile.php?user_id=13 (HTTP 200, 100 ms) and displayed name and email (phone empty for this account; avatar blank gray).",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/06_staff_profile.png",
+      "remarks": "PII omitted from report."
+    },
+    {
+      "test_case_id": "MOB-165",
+      "execution_status": "Failed",
+      "actual_result": "DEF-033 reproduced live: tapping nav_staff_chat bottom-nav tab inside StaffProfileActivity was ignored and stayed on StaffProfileActivity (confirmed missing branch in StaffProfileActivity.java:30-49).",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/06_staff_profile.xml",
+      "remarks": "Confirmed via ADB topResumedActivity in task-1006."
+    },
+    {
+      "test_case_id": "MOB-167",
+      "execution_status": "Passed",
+      "actual_result": "StaffAttendanceActivity loaded all 9 students via GET get_students_for_attendance.php?class_name= (HTTP 200, 147 ms).",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/02_staff_attendance.png",
+      "remarks": "UI defect DEF-031: initial Summary shows 0 Present / 0 Absent despite green P pills."
+    },
+    {
+      "test_case_id": "MOB-168",
+      "execution_status": "Passed",
+      "actual_result": "Header displayed dynamic count 'Student List (9)'.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/02_staff_attendance.xml",
+      "remarks": "Verified live on vivo V2141."
+    },
+    {
+      "test_case_id": "MOB-169",
+      "execution_status": "Passed",
+      "actual_result": "Toggling first student (Arun Kumar) from P to A updated Summary live to '8 Present' and '1 Absent'.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/07_attendance_toggle_a.png",
+      "remarks": "In-memory toggle only; Submit Attendance NOT tapped."
+    },
+    {
+      "test_case_id": "MOB-170",
+      "execution_status": "Passed",
+      "actual_result": "Toggling Arun Kumar back from A to P restored Summary to '9 Present' and '0 Absent'.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/08_attendance_toggle_p.png",
+      "remarks": "In-memory toggle only; Submit Attendance NOT tapped."
+    },
+    {
+      "test_case_id": "MOB-172",
+      "execution_status": "Failed",
+      "actual_result": "DEF-016 confirmed in StaffAttendanceActivity.java:39: hardcoded DEFAULT_DATE = \"2024-05-21\" and no date/class picker shown in blank header container (DEF-031).",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/02_staff_attendance.png",
+      "remarks": "Read-only source + live UI check."
+    },
+    {
+      "test_case_id": "MOB-176",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: submitAttendance writes to learnify_db.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/08_attendance_toggle_p.png",
+      "remarks": "Requires isolated learnify_test_db."
+    },
+    {
+      "test_case_id": "MOB-177",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: submitAttendance writes to learnify_db.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/08_attendance_toggle_p.png",
+      "remarks": "Requires isolated learnify_test_db."
+    },
+    {
+      "test_case_id": "MOB-182",
+      "execution_status": "Passed",
+      "actual_result": "StaffAttendanceActivity dynamically swapped bottom nav to staff_bottom_nav_menu (Home, Attendance highlighted, Chat, Profile).",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/02_staff_attendance.png",
+      "remarks": "Verified live."
+    },
+    {
+      "test_case_id": "MOB-183",
+      "execution_status": "Passed",
+      "actual_result": "Tapping image_back_arrow returned cleanly from StaffAttendanceActivity to StaffDashboardActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/02_staff_attendance.xml",
+      "remarks": "Verified in task-1023."
+    },
+    {
+      "test_case_id": "MOB-187",
+      "execution_status": "Passed",
+      "actual_result": "UploadMaterialActivity rendered Select PDF, Upload, 'No file selected', Title, Subject, and Class name fields cleanly.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/03_upload_material.png",
+      "remarks": "Read-only; no PDF uploaded."
+    },
+    {
+      "test_case_id": "MOB-190",
+      "execution_status": "Passed",
+      "actual_result": "Tapping Upload with empty Title, Subject, and Class displayed toast 'Please fill title, subject and class' and blocked upload.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/09_upload_empty_blocked.png",
+      "remarks": "Zero file uploaded / zero DB write."
+    },
+    {
+      "test_case_id": "MOB-193",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: PDF upload writes to uploads/ and learnify_db.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/03_upload_material.png",
+      "remarks": "Requires isolated learnify_test_db."
+    },
+    {
+      "test_case_id": "MOB-194",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: requires PDF upload write.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/03_upload_material.png",
+      "remarks": "Requires isolated learnify_test_db."
+    },
+    {
+      "test_case_id": "MOB-202",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: material delete not exercised against live DB.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/03_upload_material.png",
+      "remarks": "Requires isolated learnify_test_db."
+    },
+    {
+      "test_case_id": "MOB-203",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: material delete writes to learnify_db.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/03_upload_material.png",
+      "remarks": "Requires isolated learnify_test_db."
+    },
+    {
+      "test_case_id": "MOB-204",
+      "execution_status": "Passed",
+      "actual_result": "Tapping imgBack on UploadMaterialActivity returned cleanly to StaffDashboardActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/03_upload_material.xml",
+      "remarks": "Verified in task-1023."
+    },
+    {
+      "test_case_id": "MOB-205",
+      "execution_status": "Passed",
+      "actual_result": "StaffNotificationActivity loaded and rendered 7 live notification cards (HTTP 200, 151 ms).",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/04_staff_notifications.png",
+      "remarks": "UI defect DEF-032: all cards show hardcoded '10 mins ago' and duplicate 'Holiday Notice'."
+    },
+    {
+      "test_case_id": "MOB-206",
+      "execution_status": "Failed",
+      "actual_result": "DEF-016/DEF-032 confirmed live in OkHttp logcat: GET get_staff_notifications.php?staff_id=0 (hardcoded 0 instead of logged-in staff id 13).",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/04_staff_notifications.png",
+      "remarks": "Confirmed in StaffNotificationActivity.java:75 and live OkHttp logcat."
+    },
+    {
+      "test_case_id": "MOB-210",
+      "execution_status": "Passed",
+      "actual_result": "Hardware Back from StaffNotificationActivity returned cleanly to StaffDashboardActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/staff/04_staff_notifications.xml",
+      "remarks": "Verified in task-1006."
+    }
+  ]
+}

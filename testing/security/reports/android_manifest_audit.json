@@ -1,0 +1,25 @@
+{
+  "scanner": "android_manifest_audit.py",
+  "mode": "read-only-static",
+  "total_findings": 3,
+  "findings": [
+    {
+      "rule_id": "MASVS-BACKUP-001",
+      "severity": "High",
+      "file": "AndroidManifest.xml",
+      "title": "android:allowBackup='true' exposes SharedPreferences/app data to backups"
+    },
+    {
+      "rule_id": "MASVS-NET-001",
+      "severity": "High",
+      "file": "AndroidManifest.xml",
+      "title": "android:usesCleartextTraffic='true' allows unencrypted HTTP traffic"
+    },
+    {
+      "rule_id": "APP-CRASH-001",
+      "severity": "Critical",
+      "file": "AndroidManifest.xml",
+      "title": "AdminProfileActivity launched by AdminDashboardActivity is missing from AndroidManifest.xml"
+    }
+  ]
+}

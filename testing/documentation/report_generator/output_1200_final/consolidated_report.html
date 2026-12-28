@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Learnify 1,200 Final QA Dashboard</title>
+<style>
+  body{font-family:Segoe UI,Arial,sans-serif;margin:24px;color:#0f172a;background:#f8fafc}
+  h1{background:#0f172a;color:#fff;padding:16px 20px;border-radius:8px;margin-bottom:8px}
+  .note{background:#eff6ff;border:1px solid #93c5fd;padding:10px 14px;border-radius:6px;margin-bottom:18px;font-size:13px}
+  .kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:20px}
+  .card{background:#fff;border:1px solid #cbd5e1;border-radius:8px;padding:14px;text-align:center}
+  .card strong{display:block;font-size:24px;margin-top:4px}
+  .pass strong{color:#15803d} .fail strong{color:#b91c1c} .blk strong{color:#b45309}
+  table{width:100%;border-collapse:collapse;background:#fff;margin-bottom:20px}
+  th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:center;font-size:13px}
+  th{background:#3730a3;color:#fff} td:first-child{text-align:left;font-weight:600}
+</style></head><body>
+<h1>Learnify — Complete 1,200 Test Suite Final Dashboard</h1>
+<div class="note"><strong>Workbook:</strong> <code>test-cases\Complete_Software_Testing_Suite_1200_FINAL.xlsx</code> | <strong>Generated:</strong> 2026-12-28T08:30:27.818517+00:00 | <strong>DB Integrity:</strong> 24 tables / 0 diffs</div>
+<div class="kpis">
+  <div class="card">Total<strong>1200</strong></div>
+  <div class="card pass">Passed<strong>538</strong></div>
+  <div class="card fail">Failed<strong>185</strong></div>
+  <div class="card blk">Blocked<strong>475</strong></div>
+  <div class="card">Skipped / NE<strong>2 / 0</strong></div>
+</div>
+<table><thead><tr><th>Suite</th><th>Total</th><th>Passed</th><th>Failed</th><th>Blocked</th><th>Skipped</th><th>NE</th><th>Pass %</th></tr></thead><tbody><tr><td>Mobile Application Testing</td><td>300</td><td>145</td><td>23</td><td>132</td><td>0</td><td>0</td><td>48.33%</td></tr><tr><td>Website Testing</td><td>300</td><td>298</td><td>0</td><td>0</td><td>2</td><td>0</td><td>99.33%</td></tr><tr><td>Security Testing</td><td>300</td><td>74</td><td>147</td><td>79</td><td>0</td><td>0</td><td>24.67%</td></tr><tr><td>Load and Performance Testing</td><td>300</td><td>21</td><td>15</td><td>264</td><td>0</td><td>0</td><td>7.0%</td></tr></tbody></table>
+<p style="font-size:12px;color:#475569">Website results (298 P / 0 F / 2 Skipped) executed in Playwright Chromium mock mode. Django DEF-020 &amp; DEF-022 verified in isolated in-memory SQLite (9/9 Pass). Production MySQL learnify_db verified 100% unchanged.</p>
+</body></html>

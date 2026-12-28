@@ -1,0 +1,295 @@
+{
+  "source": "playwright-chromium-mock-mode",
+  "is_synthetic_fixture": false,
+  "api_mock_mode": true,
+  "note": "Mocked frontend execution only \u2014 NOT live backend/database verification.",
+  "results": [
+    {
+      "test_case_id": "WEB-049",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 1190ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-049: Admin overview renders KPI StatCards from API"
+    },
+    {
+      "test_case_id": "WEB-063",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 1121ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-063: Admin users directory renders mocked rows"
+    },
+    {
+      "test_case_id": "WEB-091",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 1308ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-091 & WEB-108: Announcements load and escape XSS probes"
+    },
+    {
+      "test_case_id": "WEB-108",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 1308ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-091 & WEB-108: Announcements load and escape XSS probes"
+    },
+    {
+      "test_case_id": "WEB-109",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 1202ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-109: AdminEventsPage displays mocked Event and Holiday records"
+    },
+    {
+      "test_case_id": "WEB-125",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 777ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-125: AdminFeesPage displays mocked fee rows without edit/delete actions"
+    },
+    {
+      "test_case_id": "WEB-142",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 696ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-142: AdminProfilePage rejects mismatched account payload"
+    },
+    {
+      "test_case_id": "WEB-001",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 694ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-001: unauthenticated root redirects to /login"
+    },
+    {
+      "test_case_id": "WEB-002",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 899ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-002: signed-in Admin root redirects to /admin/overview"
+    },
+    {
+      "test_case_id": "WEB-003",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 1016ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-003: signed-in Staff root redirects to /staff/overview"
+    },
+    {
+      "test_case_id": "WEB-004",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 958ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-004: signed-in Student root redirects to /student/overview"
+    },
+    {
+      "test_case_id": "WEB-005",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 1010ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-005: visiting /login while signed in redirects back to overview"
+    },
+    {
+      "test_case_id": "WEB-008",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 1236ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-008: Student cannot navigate to /admin/overview"
+    },
+    {
+      "test_case_id": "WEB-009",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 783ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-009: Staff cannot navigate to /student/quiz"
+    },
+    {
+      "test_case_id": "WEB-012",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 914ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-012: corrupted localStorage session displays recovery notice"
+    },
+    {
+      "test_case_id": "WEB-013",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 773ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-013: negative user_id in localStorage triggers invalid session notice"
+    },
+    {
+      "test_case_id": "WEB-016",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 843ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-016: Student role button defaults to aria-pressed=true"
+    },
+    {
+      "test_case_id": "WEB-018",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 956ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-018: password visibility toggle flips input type"
+    },
+    {
+      "test_case_id": "WEB-029",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 1003ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-029: mismatched login role response is rejected safely"
+    },
+    {
+      "test_case_id": "WEB-033",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 760ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-033: ResetPasswordPage refuses insecure email-only reset"
+    },
+    {
+      "test_case_id": "WEB-034",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 1228ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-034: Back to sign in returns to /login"
+    },
+    {
+      "test_case_id": "WEB-281",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 986ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-281 & WEB-291: deduplicates IDs and escapes XSS probes safely"
+    },
+    {
+      "test_case_id": "WEB-291",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 986ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-281 & WEB-291: deduplicates IDs and escapes XSS probes safely"
+    },
+    {
+      "test_case_id": "WEB-287",
+      "execution_status": "Failed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Failed in 896ms. Error: Error: locator.fill: Error: strict mode violation: getByLabel('Message') resolved to 2 elements: | 1) <ol aria-live=\"polite\" aria-label=\"Conversation messages\" class=\"flex min-h-72 max-h-[60vh] flex-col gap-3 overflow-y-auto bg-slate-50/60 ",
+      "evidence_reference": "testing/website/reports/results.json | test-failed-1.png",
+      "remarks": "Mocked API only (not live-system verification); WEB-287: whitespace-only draft keeps Send button disabled"
+    },
+    {
+      "test_case_id": "WEB-286",
+      "execution_status": "Failed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Failed in 964ms. Error: Error: expect(locator).toBeDisabled() failed | Locator: getByLabel('Message')",
+      "evidence_reference": "testing/website/reports/results.json | test-failed-1.png",
+      "remarks": "Mocked API only (not live-system verification); WEB-286: stale session (\"User not found\") disables composer"
+    },
+    {
+      "test_case_id": "WEB-035",
+      "execution_status": "Failed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Failed in 865ms. Error: Error: expect(locator).toBeVisible() failed | Locator: getByRole('link', { name: 'Users' })",
+      "evidence_reference": "testing/website/reports/results.json | test-failed-1.png",
+      "remarks": "Mocked API only (not live-system verification); WEB-035: Admin sidebar renders 6 navigation links"
+    },
+    {
+      "test_case_id": "WEB-036",
+      "execution_status": "Failed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Failed in 921ms. Error: Error: expect(locator).toBeVisible() failed | Locator: getByRole('link', { name: 'Study materials' })",
+      "evidence_reference": "testing/website/reports/results.json | test-failed-1.png",
+      "remarks": "Mocked API only (not live-system verification); WEB-036: Staff sidebar renders 6 navigation links"
+    },
+    {
+      "test_case_id": "WEB-037",
+      "execution_status": "Failed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Failed in 1006ms. Error: Error: expect(locator).toBeVisible() failed | Locator: getByRole('link', { name: 'My Classes' })",
+      "evidence_reference": "testing/website/reports/results.json | test-failed-1.png",
+      "remarks": "Mocked API only (not live-system verification); WEB-037: Student sidebar renders 8 navigation links"
+    },
+    {
+      "test_case_id": "WEB-041",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 1317ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-041: mobile viewport (390x844) renders without horizontal overflow"
+    },
+    {
+      "test_case_id": "WEB-044",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 893ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-044: login page has single h1 and accessible form labels"
+    },
+    {
+      "test_case_id": "WEB-048",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 977ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-048: zero uncaught pageerrors during login load"
+    },
+    {
+      "test_case_id": "WEB-149",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 688ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-149: Staff overview loads student count"
+    },
+    {
+      "test_case_id": "WEB-154",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 721ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-154: Staff profile loads read-only details"
+    },
+    {
+      "test_case_id": "WEB-161",
+      "execution_status": "Failed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Failed in 10930ms. Error: Error: expect(locator).toBeVisible() failed | Locator:  getByText(/10-A/)",
+      "evidence_reference": "testing/website/reports/results.json | test-failed-1.png",
+      "remarks": "Mocked API only (not live-system verification); WEB-161: Staff attendance loads class options from student roster"
+    },
+    {
+      "test_case_id": "WEB-202",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 668ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-202: Staff notifications deduplicate matching IDs across sources"
+    },
+    {
+      "test_case_id": "WEB-211",
+      "execution_status": "Failed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Failed in 10805ms. Error: Error: expect(locator).toBeVisible() failed | Locator: getByText('85.5%')",
+      "evidence_reference": "testing/website/reports/results.json | test-failed-1.png",
+      "remarks": "Mocked API only (not live-system verification); WEB-211: Student overview displays attendance percentage"
+    },
+    {
+      "test_case_id": "WEB-223",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 863ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-223: StudentClassesPage never invokes write-on-GET get_my_class.php"
+    },
+    {
+      "test_case_id": "WEB-235",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 590ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-235: StudentMaterialsPage exposes no delete button"
+    },
+    {
+      "test_case_id": "WEB-261",
+      "execution_status": "Failed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Failed in 811ms. Error: Error: expect(locator).toBeVisible() failed | Locator: getByText('Physics')",
+      "evidence_reference": "testing/website/reports/results.json | test-failed-1.png",
+      "remarks": "Mocked API only (not live-system verification); WEB-261: StudentAiQuiz treats \"No attempts found\" as empty state"
+    },
+    {
+      "test_case_id": "WEB-263",
+      "execution_status": "Passed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Passed in 456ms.",
+      "evidence_reference": "testing/website/reports/results.json",
+      "remarks": "Mocked API only (not live-system verification); WEB-263: StudentAiQuiz rejects mismatched student_id in latest result"
+    },
+    {
+      "test_case_id": "WEB-269",
+      "execution_status": "Failed",
+      "actual_result": "[MOCK-MODE CHROMIUM] Failed in 15882ms. Error: TimeoutError: locator.click: Timeout 15000ms exceeded. | Call log: | - waiting for getByRole('button', { name: /Start/i }).first()",
+      "evidence_reference": "testing/website/reports/results.json | test-failed-1.png",
+      "remarks": "Mocked API only (not live-system verification); WEB-269: StudentQuizPlayer rejects start_quiz returning fewer than 5 questions"
+    }
+  ]
+}

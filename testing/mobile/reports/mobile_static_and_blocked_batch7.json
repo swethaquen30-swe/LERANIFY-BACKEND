@@ -1,0 +1,967 @@
+{
+  "source": "android-static-source-audit-and-blocked-disposition-batch7",
+  "mode": "read-only-static-verification-and-blocked",
+  "is_synthetic_fixture": false,
+  "generated_at": "2026-12-28T01:49:00+05:30",
+  "results": [
+    {
+      "test_case_id": "MOB-006",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: device system night-mode toggle not performed. Note: res/values-night/themes.xml (328 B) is a default stub with no dark-mode color overrides.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-007",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: device orientation/rotation toggle not performed to preserve session state; requires instrumented test.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-008",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: toggling airplane mode / killing network on host-connected physical phone risks breaking active ADB/ngrok session.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-014",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: automated live credential login not run (no plaintext credentials stored; read-only session policy).",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-015",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: automated live credential login not run (no plaintext credentials stored; read-only session policy).",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-016",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: automated live credential login not run (no plaintext credentials stored; read-only session policy).",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-017",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: automated live credential login not run (no plaintext credentials stored; read-only session policy).",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-018",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: automated live credential login not run (no plaintext credentials stored; read-only session policy).",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-019",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: automated live credential login not run (no plaintext credentials stored; read-only session policy).",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-020",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-021",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-022",
+      "execution_status": "Failed",
+      "actual_result": "[Static Source Defect] ApiClient.java:20 hardcodes 9 leading spaces before 'https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/' (DEF-002).",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/ApiClient.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-023",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] LoginActivity.java:60-64 shows emulator warning Toast when !isEmulator and baseUrl contains '10.0.2.2' or '172.'.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/LoginActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-024",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] ApiClient.setBaseUrl (lines 60-76) trims whitespace, prepends 'http://' when scheme missing, appends trailing '/', and resets retrofit=null.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/ApiClient.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-025",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-026",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-027",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-028",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-032",
+      "execution_status": "Failed",
+      "actual_result": "[Static Source Defect] AdminDashboardActivity.java:43-47 (and sibling Admin screens) starts LoginActivity on logout without clearing learnify_prefs session data (DEF-015).",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/AdminDashboardActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-033",
+      "execution_status": "Failed",
+      "actual_result": "[Static Source Defect] StudentDashboardActivity.java:86-91 starts LoginActivity on logout without clearing learnify_prefs session data (DEF-015).",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/StudentDashboardActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-035",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: device orientation/rotation toggle not performed to preserve session state; requires instrumented test.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-036",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] SignUpActivity.java is 0 bytes (empty), omitted from AndroidManifest.xml, and never launched by LoginActivity.java.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/SignUpActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-042",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] ForgotPasswordActivity.java:22 calls .getText().toString().trim() on edtEmailUsername before building ResetPasswordRequest.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/ForgotPasswordActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-043",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: password reset POST against live learnify_db prohibited by strict read-only policy.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-044",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: password reset POST against live learnify_db prohibited by strict read-only policy.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-045",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] ForgotPasswordActivity.java:36 calls btnResetPassword.setEnabled(false) before dispatching api.resetPassword(req).",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/ForgotPasswordActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-046",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-047",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-062",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-063",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-064",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-065",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-076",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] ManageUserAdapter.java:32-37 falls back to displaying role name when Staff subject or Student class_name is blank.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/ManageUserAdapter.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-077",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-078",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-079",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-104",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires live DB write or fault injection on active learnify_db/server (strict read-only policy).",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-106",
+      "execution_status": "Failed",
+      "actual_result": "[Static Source Defect] Neither FeeManagementActivity.java:64-78 nor add_fee.php:6-22 rejects pending_amount > total_amount; backend accepts invalid fee amounts with status='Pending' (DEF-034).",
+      "evidence_reference": "add_fee.php; Learnify2/app/src/main/java/com/example/learnify/FeeManagementActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-109",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-110",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-111",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-112",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-113",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-116",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-117",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-118",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-128",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] AddEventActivity.java:24,41,72-73 uses isSaving guard and disables btnSaveEvent while addEvent request runs.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/AddEventActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-130",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-131",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-134",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-135",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-136",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-146",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-147",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-148",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-149",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] AnnouncementsActivity.java:96-102 uses TimePicker.getHour()/getMinute() with NoSuchMethodError fallback to getCurrentHour()/getCurrentMinute().",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/AnnouncementsActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-153",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-155",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires launching external system intents (ACTION_DIAL / GetContent file picker / DownloadManager download write) outside read-only QA scope.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-156",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires launching external system intents (ACTION_DIAL / GetContent file picker / DownloadManager download write) outside read-only QA scope.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-162",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-163",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-164",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-166",
+      "execution_status": "Failed",
+      "actual_result": "[Static Source Defect] StaffProfileActivity.java:162-171 defines showLogoutDialog(), but activity_staff_profile.xml and the 4-tab bottom nav expose zero Logout trigger\u2014dialog is unreachable (DEF-033).",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/StaffProfileActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-171",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires live DB write or fault injection on active learnify_db/server (strict read-only policy).",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-173",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] StaffAttendanceActivity.java:147 returns early when className or date is null/empty before calling getClassAttendance.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/StaffAttendanceActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-174",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-175",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-178",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-179",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-180",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-181",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-184",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] StaffAttendanceActivity.java:81-83 launches CommunityChatActivity with .putExtra(\"ROLE\", \"STAFF\").",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/StaffAttendanceActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-185",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] StaffAttendanceActivity.java:87-88 launches StaffProfileActivity from nav_staff_profile.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/StaffAttendanceActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-186",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] StudentAttendanceAdapter.java:39-51 binds pill state from student.getStatus() in onBindViewHolder and mutates model on tap, preserving state on recycle.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/StudentAttendanceAdapter.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-188",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires launching external system intents (ACTION_DIAL / GetContent file picker / DownloadManager download write) outside read-only QA scope.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-189",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires launching external system intents (ACTION_DIAL / GetContent file picker / DownloadManager download write) outside read-only QA scope.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-191",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] UploadMaterialActivity.java:128-131 blocks upload with Toast 'Please select a PDF file' when selectedFileUri is null.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/UploadMaterialActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-192",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-195",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-196",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-197",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires signed-in Staff session on UploadMaterialActivity; current device transitioned to LoginActivity.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-198",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires launching external system intents (ACTION_DIAL / GetContent file picker / DownloadManager download write) outside read-only QA scope.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-199",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires launching external system intents (ACTION_DIAL / GetContent file picker / DownloadManager download write) outside read-only QA scope.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-200",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires launching external system intents (ACTION_DIAL / GetContent file picker / DownloadManager download write) outside read-only QA scope.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-201",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires launching external system intents (ACTION_DIAL / GetContent file picker / DownloadManager download write) outside read-only QA scope.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-207",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-208",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-209",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] item_notification.xml:25-32 sets wrap_content with no maxLines/ellipsize on txtNotificationMessage.",
+      "evidence_reference": "Learnify2/app/src/main/res/layout/item_notification.xml",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-211",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] StaffNotificationActivity.java:53-54 launches CommunityChatActivity with .putExtra(\"ROLE\", \"STAFF\").",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/StaffNotificationActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-212",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] StaffNotificationActivity.java:42-61 routes Home->StaffDashboardActivity, Attendance->StaffAttendanceActivity, Profile->StaffProfileActivity.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/StaffNotificationActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-215",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-216",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-217",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-222",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-223",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-226",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-227",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-228",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-229",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-230",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] MyClassesActivity.java:155-157 opens CommunityChatActivity directly (no ROLE extra), whereas StudentDashboard/StudyMaterials/Notification route via StudentCommunityActivity wrapper.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/MyClassesActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-235",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-236",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-237",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-238",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires launching external system intents (ACTION_DIAL / GetContent file picker / DownloadManager download write) outside read-only QA scope.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-240",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: transient ProgressBar timing during live fetch requires instrumented/network-throttled test (static code sets VISIBLE before call and GONE in callbacks).",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-242",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] item_study_material.xml:26-37 uses 0dp constrained width, wrap_content height, no maxLines/ellipsize on text_file_name.",
+      "evidence_reference": "Learnify2/app/src/main/res/layout/item_study_material.xml",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-243",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-245",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-246",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-247",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-249",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-253",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated mock HTTP/error proxy (500/timeout/SSL/empty/malformed JSON) \u2014 live fault injection against active server is prohibited.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-258",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: Django AI Quiz server (port 8000) is intentionally stopped; do not auto-start per QA safety rules.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-259",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: Django AI Quiz server (port 8000) is intentionally stopped; do not auto-start per QA safety rules.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-264",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: Django AI Quiz server (port 8000) is intentionally stopped; do not auto-start per QA safety rules.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-265",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: Django AI Quiz server (port 8000) is intentionally stopped; do not auto-start per QA safety rules.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-274",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] QuizPlayerActivity.java defines durationMinutes=10 metadata (lines 403, 439) but implements zero CountDownTimer/timer UI.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/QuizPlayerActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-275",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] ScoreActivity.java:41-47 evaluates raw score>=4 / score>=2 instead of percentage thresholds.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/ScoreActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-276",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] AiQuizActivity.java:106 launches CommunityChatActivity without passing ROLE intent extra.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/AiQuizActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-278",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] CommunityChatActivity.java:56-57 reads ROLE intent extra and normalizes via normalizeRole().",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/CommunityChatActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-279",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] CommunityChatActivity.java:58-63 falls back to learnify_prefs 'role' when ROLE extra is null/empty.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/CommunityChatActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-280",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] CommunityChatActivity.java:157-160 skips api.getMessages() when userId <= 0.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/CommunityChatActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-282",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] CommunityChatActivity.java:181-196 deduplicates polled messages using Set<Integer> existingMessageIds keyed on message_id.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/CommunityChatActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-283",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] CommunityChatActivity.java:332-343 invokes startPolling() in onResume() and stopPolling() in onPause().",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/CommunityChatActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-284",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] CommunityChatActivity.java:39,80-84 halts 4s polling once pollFailureCount >= POLL_FAILURE_LIMIT (6).",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/CommunityChatActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-285",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] CommunityChatActivity.java:96-97 trims edtMessage text and returns early if empty before sendMessage().",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/CommunityChatActivity.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-289",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires live DB write or fault injection on active learnify_db/server (strict read-only policy).",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-291",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: only physical vivo V2141 (Android 14 / SDK 34) is available; no Android 7.0 (API 24) or Android 16 (API 36) device/emulator.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-292",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: only physical vivo V2141 (Android 14 / SDK 34) is available; no Android 7.0 (API 24) or Android 16 (API 36) device/emulator.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-293",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: toggling airplane mode / killing network on host-connected physical phone risks breaking active ADB/ngrok session.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-294",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: slow 3G/high-latency proxy throttling not configured. Static check confirms OkHttp connect/read/write timeouts = 30s (ApiClient.java:43-45).",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-295",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: force-killing app process during active logged-in session omitted; requires controlled test harness.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-296",
+      "execution_status": "Failed",
+      "actual_result": "[Static Source Defect] 59 of 71 (83.1%) ImageView/ImageButton/FloatingActionButton tags across app/src/main/res/layout/*.xml omit android:contentDescription, impairing TalkBack (DEF-035).",
+      "evidence_reference": "Learnify2/app/src/main/res/layout/*.xml",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-297",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: modifying OS font scaling (1.3x/1.5x) on user's physical device omitted to avoid altering device settings.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_and_blocked_batch7.json",
+      "remarks": "Genuinely blocked under strict read-only / stopped-Django / no-mock-proxy boundaries."
+    },
+    {
+      "test_case_id": "MOB-298",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] ApiClient.java:37-39 configures HttpLoggingInterceptor.Level.BODY for BuildConfig.DEBUG and Level.NONE for release.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/ApiClient.java",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-299",
+      "execution_status": "Failed",
+      "actual_result": "[Static Source Defect] AndroidManifest.xml:11,15 sets allowBackup='true' with empty backup_rules.xml and usesCleartextTraffic='true'; network_security_config.xml:3 permits cleartext traffic globally (DEF-036 / SEC-249,250).",
+      "evidence_reference": "Learnify2/app/src/main/AndroidManifest.xml",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    },
+    {
+      "test_case_id": "MOB-300",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] app/build.gradle.kts:3,24 confirms isMinifyEnabled=false and google-services plugin commented out.",
+      "evidence_reference": "Learnify2/app/build.gradle.kts",
+      "remarks": "Read-only static source verification (not live runtime execution on device)."
+    }
+  ]
+}

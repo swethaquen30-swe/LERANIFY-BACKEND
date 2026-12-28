@@ -1,0 +1,540 @@
+﻿12-28 00:21:35.879 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:22:20.411 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:22:52.554 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:23:56.129 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:24:11.723 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:24:37.907 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:27:14.918 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:27:46.633 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:28:29.545 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:28:31.529 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:28:34.826 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:28:39.705 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:28:41.041 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:28:45.678 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:29:26.762 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:29:51.132 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:31:11.313 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:31:12.956 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:31:22.448 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:31:23.214 I/okhttp.OkHttpClient(18285): --> POST https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/login.php
+12-28 00:31:23.215 I/okhttp.OkHttpClient(18285): Content-Type: application/json
+12-28 00:31:23.216 I/okhttp.OkHttpClient(18285): Content-Length: 67
+[REDACTED]
+12-28 00:31:23.221 I/okhttp.OkHttpClient(18285): --> END POST (67-byte body)
+12-28 00:31:24.131 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/login.php (909ms)
+[REDACTED]
+12-28 00:31:24.132 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:31:24.133 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:31:24.133 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:31:24.133 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:01:24 GMT
+12-28 00:31:24.134 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:31:24.134 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:31:24.134 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:31:24.135 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:31:24.135 I/okhttp.OkHttpClient(18285): content-length: 122
+[REDACTED]
+12-28 00:31:24.138 I/okhttp.OkHttpClient(18285): <-- END HTTP (122-byte body)
+12-28 00:31:24.195 E/BLASTBufferQueue(18285): [VRI[LoginActivity]#18](f:0,a:2) Applying pending transactions on dtor 1
+12-28 00:31:26.198 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:31:30.133 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:31:30.370 I/okhttp.OkHttpClient(18285): --> POST https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/login.php
+12-28 00:31:30.370 I/okhttp.OkHttpClient(18285): Content-Type: application/json
+12-28 00:31:30.371 I/okhttp.OkHttpClient(18285): Content-Length: 67
+[REDACTED]
+12-28 00:31:30.372 I/okhttp.OkHttpClient(18285): --> END POST (67-byte body)
+12-28 00:31:30.656 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/login.php (283ms)
+[REDACTED]
+12-28 00:31:30.657 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:31:30.658 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:31:30.658 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:31:30.659 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:01:30 GMT
+12-28 00:31:30.659 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:31:30.660 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:31:30.660 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:31:30.660 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:31:30.661 I/okhttp.OkHttpClient(18285): content-length: 99
+12-28 00:31:30.664 I/okhttp.OkHttpClient(18285): {"status":true,"message":"Login successful","role":"Admin","user_id":4,"debug":{"db_role":"Admin"}}
+12-28 00:31:30.664 I/okhttp.OkHttpClient(18285): <-- END HTTP (99-byte body)
+12-28 00:31:30.909 I/okhttp.OkHttpClient(18285): --> GET https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_total_students.php
+12-28 00:31:30.909 I/okhttp.OkHttpClient(18285): --> END GET
+12-28 00:31:30.913 I/okhttp.OkHttpClient(18285): --> GET https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_total_staff.php
+12-28 00:31:30.913 I/okhttp.OkHttpClient(18285): --> END GET
+12-28 00:31:30.914 I/okhttp.OkHttpClient(18285): --> GET https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_total_events.php
+12-28 00:31:30.915 I/okhttp.OkHttpClient(18285): --> END GET
+12-28 00:31:30.916 I/okhttp.OkHttpClient(18285): --> GET https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_overall_attendance.php
+12-28 00:31:30.916 I/okhttp.OkHttpClient(18285): --> END GET
+12-28 00:31:30.957 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:31:31.035 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_total_students.php (125ms)
+[REDACTED]
+12-28 00:31:31.036 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:31:31.036 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:31:31.036 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:31:31.036 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:01:31 GMT
+12-28 00:31:31.036 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:31:31.036 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:31:31.036 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:31:31.037 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:31:31.037 I/okhttp.OkHttpClient(18285): content-length: 26
+12-28 00:31:31.038 I/okhttp.OkHttpClient(18285): {"success":true,"count":8}
+12-28 00:31:31.038 I/okhttp.OkHttpClient(18285): <-- END HTTP (26-byte body)
+12-28 00:31:31.052 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_overall_attendance.php (135ms)
+[REDACTED]
+12-28 00:31:31.052 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:31:31.052 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:31:31.052 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:31:31.052 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:01:31 GMT
+12-28 00:31:31.052 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:31:31.052 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:31:31.052 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:31:31.053 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:31:31.053 I/okhttp.OkHttpClient(18285): content-length: 63
+12-28 00:31:31.054 I/okhttp.OkHttpClient(18285): {"success":true,"present":6,"absent":6,"total":12,"percent":50}
+12-28 00:31:31.054 I/okhttp.OkHttpClient(18285): <-- END HTTP (63-byte body)
+12-28 00:31:31.074 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_total_events.php (159ms)
+[REDACTED]
+12-28 00:31:31.074 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:31:31.074 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:31:31.074 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:31:31.074 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:01:31 GMT
+12-28 00:31:31.074 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:31:31.074 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:31:31.074 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:31:31.074 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:31:31.075 I/okhttp.OkHttpClient(18285): content-length: 26
+12-28 00:31:31.075 I/okhttp.OkHttpClient(18285): {"success":true,"count":5}
+12-28 00:31:31.075 I/okhttp.OkHttpClient(18285): <-- END HTTP (26-byte body)
+12-28 00:31:31.080 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_total_staff.php (166ms)
+[REDACTED]
+12-28 00:31:31.080 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:31:31.080 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:31:31.080 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:31:31.080 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:01:31 GMT
+12-28 00:31:31.080 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:31:31.080 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:31:31.080 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:31:31.081 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:31:31.081 I/okhttp.OkHttpClient(18285): content-length: 26
+12-28 00:31:31.081 I/okhttp.OkHttpClient(18285): {"success":true,"count":4}
+12-28 00:31:31.081 I/okhttp.OkHttpClient(18285): <-- END HTTP (26-byte body)
+12-28 00:32:39.062 I/okhttp.OkHttpClient(18285): --> POST https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_users.php
+12-28 00:32:39.062 I/okhttp.OkHttpClient(18285): Content-Type: application/json
+12-28 00:32:39.063 I/okhttp.OkHttpClient(18285): Content-Length: 0
+12-28 00:32:39.063 I/okhttp.OkHttpClient(18285): --> END POST (0-byte body)
+12-28 00:32:39.091 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:32:39.127 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:32:39.374 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_users.php (311ms)
+[REDACTED]
+12-28 00:32:39.375 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:32:39.375 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:32:39.375 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:32:39.375 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:02:39 GMT
+12-28 00:32:39.375 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:32:39.375 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:32:39.375 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:32:39.375 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:32:39.375 I/okhttp.OkHttpClient(18285): content-length: 2236
+12-28 00:32:39.376 I/okhttp.OkHttpClient(18285): {"success":true,"users":[{"id":13,"role":"Staff","full_name":"suba","email":"suba@com","phone":"","gender":"Female","date_of_joining":"2026-12-26","class_name":"","subject":"maths"},{"id":12,"role":"Student","full_name":"hdyj","email":"swer@com","phone":"","gender":"","date_of_joining":"2026-12-07","class_name":"10th","subject":""},{"id":11,"role":"Student","full_name":"Kiki","email":"kiki@com","phone":"7890765434","gender":"Female","date_of_joining":"2026-04-12","class_name":"10th","subject":""},{"id":10,"role":"Staff","full_name":"vidhula","email":"vidhu@gmail.com","phone":"1243567898","gender":"Female","date_of_joining":"2026-01-12","class_name":"","subject":"Maths"},{"id":9,"role":"Student","full_name":"swe","email":"swe@com","phone":"1234567896","gender":"Female","date_of_joining":"2023-12-12","class_name":"10A","subject":""},{"id":8,"role":"Student","full_name":"santhosh","email":"santhosh@com","phone":"3213468996","gender":"Male","date_of_joining":"2024-12-12","class_name":"10A","subject":""},{"id":7,"role":"Staff","full_name":"Saravana","email":"saravana@com","phone":"1234321234","gender":"Male","date_of_joining":"2023-12-15","class_name":"","subject":"Maths"},{"id":6,"role":"Student","full_name":"priya","email":"priya@com","phone":"234567891","gender":"Female","date_of_joining":"2024-11-11","class_name":"10 A","subject":""},{"id":5,"role":"Student","full_name":"swetha","email":"swetha@gmail.com","phone":"1234567898","gender":"Female","date_of_joining":"2024-12-12","class_name":"10 A","subject":""},{"id":4,"role":"Admin","full_name":"System Admin","email":"admin@com","phone":null,"gender":null,"date_of_joining":"2026-01-03","class_name":null,"subject":null},{"id":3,"role":"Student","full_name":"Test Student","email":"student@example.com","phone":null,"gender":"Male","date_of_joining":"2024-06-01","class_name":"Grade 10-A","subject":null},{"id":2,"role":"Staff","full_name":"Meena","email":"meena@staff.com","phone":"9876501234","gender":"Female","date_of_joining":"2024-06-01","class_name":null,"subject":"Maths"},{"id":1,"role":"Student","full_name":"Arun Kumar","email":"arun@student.com","phone":"9876543210","gender":"Male","date_of_joining":"2024-06-01","class_name":"10-A","subject":null}]}
+12-28 00:32:39.376 I/okhttp.OkHttpClient(18285): <-- END HTTP (2236-byte body)
+12-28 00:32:39.387 E/BLASTBufferQueue(18285): [VRI[ManageUsersActivity]#22](f:0,a:2) Applying pending transactions on dtor 1
+12-28 00:32:44.815 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:32:46.311 I/okhttp.OkHttpClient(18285): --> GET https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_fees.php?status=
+12-28 00:32:46.311 I/okhttp.OkHttpClient(18285): --> END GET
+12-28 00:32:46.333 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:32:46.358 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:32:46.456 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_fees.php?status= (145ms)
+[REDACTED]
+12-28 00:32:46.456 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:32:46.456 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:32:46.457 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:32:46.457 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:02:46 GMT
+12-28 00:32:46.457 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:32:46.457 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:32:46.457 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:32:46.457 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:32:46.457 I/okhttp.OkHttpClient(18285): content-length: 440
+12-28 00:32:46.458 I/okhttp.OkHttpClient(18285): {"success":true,"fees":[{"id":3,"student_name":"swetha","total_amount":"2500.00","pending_amount":"2000.00","status":"Pending","created_at":"2026-12-08 17:27:25"},{"id":2,"student_name":"priya","total_amount":"5000.00","pending_amount":"0.00","status":"Paid","created_at":"2026-01-05 09:12:20"},{"id":1,"student_name":"Arun Kumar","total_amount":"25000.00","pending_amount":"5000.00","status":"Pending","created_at":"2025-12-19 19:51:15"}]}
+12-28 00:32:46.458 I/okhttp.OkHttpClient(18285): <-- END HTTP (440-byte body)
+12-28 00:32:46.471 E/BLASTBufferQueue(18285): [VRI[FeeManagementActivity]#25](f:0,a:2) Applying pending transactions on dtor 1
+12-28 00:32:51.844 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:32:53.331 I/okhttp.OkHttpClient(18285): --> GET https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_events.php
+12-28 00:32:53.331 I/okhttp.OkHttpClient(18285): --> END GET
+12-28 00:32:53.427 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:32:53.441 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_events.php (110ms)
+[REDACTED]
+12-28 00:32:53.441 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:32:53.441 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:32:53.441 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:32:53.442 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:02:53 GMT
+12-28 00:32:53.442 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:32:53.442 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:32:53.442 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:32:53.442 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:32:53.442 I/okhttp.OkHttpClient(18285): content-length: 170
+12-28 00:32:53.443 I/okhttp.OkHttpClient(18285): {"success":true,"events":[{"id":5,"title":"tution farewell","description":"","event_date":"2026-12-31","type":"Event","created_by":1,"created_at":"2026-12-27 14:07:43"}]}
+12-28 00:32:53.443 I/okhttp.OkHttpClient(18285): <-- END HTTP (170-byte body)
+12-28 00:32:58.834 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:33:00.378 I/okhttp.OkHttpClient(18285): --> GET https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_announcements.php?role=
+12-28 00:33:00.378 I/okhttp.OkHttpClient(18285): --> END GET
+12-28 00:33:00.424 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:33:00.486 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_announcements.php?role= (107ms)
+[REDACTED]
+12-28 00:33:00.486 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:33:00.486 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:33:00.486 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:33:00.486 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:03:00 GMT
+12-28 00:33:00.486 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:33:00.486 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:33:00.486 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:33:00.486 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:33:00.486 I/okhttp.OkHttpClient(18285): content-length: 1760
+12-28 00:33:00.488 I/okhttp.OkHttpClient(18285): {"success":true,"announcements":[{"id":8,"title":"Easter","message":"Happy Easter","send_to":"Student","is_scheduled":0,"scheduled_at":null,"created_by":1,"created_at":"2026-04-05 11:13:16","target_role":"all","class_name":null},{"id":7,"title":"leaves","message":"see","send_to":"Student","is_scheduled":0,"scheduled_at":null,"created_by":1,"created_at":"2026-01-07 15:49:45","target_role":"all","class_name":null},{"id":6,"title":"holiday","message":"leave","send_to":"Both","is_scheduled":0,"scheduled_at":null,"created_by":1,"created_at":"2026-01-07 14:22:39","target_role":"all","class_name":null},{"id":5,"title":"waring","message":"dont eat snack in class","send_to":"Student","is_scheduled":0,"scheduled_at":null,"created_by":1,"created_at":"2026-01-03 19:12:42","target_role":"all","class_name":null},{"id":4,"title":"Staff Meeting","message":"Staff meeting scheduled today at 2:00 PM in Conference Hall.","send_to":"Student","is_scheduled":0,"scheduled_at":null,"created_by":0,"created_at":"2025-12-24 08:48:10","target_role":"staff","class_name":null},{"id":3,"title":"Test Notification","message":"This is a test notification for Grade 10-A students","send_to":"Student","is_scheduled":0,"scheduled_at":null,"created_by":0,"created_at":"2025-12-24 08:31:38","target_role":"student","class_name":"Grade 10-A"},{"id":2,"title":"Holiday Notice","message":"School will be closed tomorrow","send_to":"Both","is_scheduled":0,"scheduled_at":null,"created_by":1,"created_at":"2025-12-19 19:48:24","target_role":"all","class_name":null},{"id":1,"title":"Holiday Notice","message":"School will be closed tomorrow","send_to":"Both","is_scheduled":0,"scheduled_at":null,"created_by":1,"created_at":"2025-12-19 19:28:10","target_role":"all","class_name":null}]}
+12-28 00:33:00.488 I/okhttp.OkHttpClient(18285): <-- END HTTP (1760-byte body)
+12-28 00:33:05.887 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:33:07.544 I/okhttp.OkHttpClient(18285): --> GET https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_announcements.php?role=
+12-28 00:33:07.544 I/okhttp.OkHttpClient(18285): --> END GET
+12-28 00:33:07.576 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:33:07.625 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_announcements.php?role= (81ms)
+[REDACTED]
+12-28 00:33:07.625 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:33:07.625 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:33:07.625 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:33:07.625 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:03:08 GMT
+12-28 00:33:07.625 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:33:07.625 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:33:07.625 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:33:07.625 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:33:07.626 I/okhttp.OkHttpClient(18285): content-length: 1760
+12-28 00:33:07.626 I/okhttp.OkHttpClient(18285): {"success":true,"announcements":[{"id":8,"title":"Easter","message":"Happy Easter","send_to":"Student","is_scheduled":0,"scheduled_at":null,"created_by":1,"created_at":"2026-04-05 11:13:16","target_role":"all","class_name":null},{"id":7,"title":"leaves","message":"see","send_to":"Student","is_scheduled":0,"scheduled_at":null,"created_by":1,"created_at":"2026-01-07 15:49:45","target_role":"all","class_name":null},{"id":6,"title":"holiday","message":"leave","send_to":"Both","is_scheduled":0,"scheduled_at":null,"created_by":1,"created_at":"2026-01-07 14:22:39","target_role":"all","class_name":null},{"id":5,"title":"waring","message":"dont eat snack in class","send_to":"Student","is_scheduled":0,"scheduled_at":null,"created_by":1,"created_at":"2026-01-03 19:12:42","target_role":"all","class_name":null},{"id":4,"title":"Staff Meeting","message":"Staff meeting scheduled today at 2:00 PM in Conference Hall.","send_to":"Student","is_scheduled":0,"scheduled_at":null,"created_by":0,"created_at":"2025-12-24 08:48:10","target_role":"staff","class_name":null},{"id":3,"title":"Test Notification","message":"This is a test notification for Grade 10-A students","send_to":"Student","is_scheduled":0,"scheduled_at":null,"created_by":0,"created_at":"2025-12-24 08:31:38","target_role":"student","class_name":"Grade 10-A"},{"id":2,"title":"Holiday Notice","message":"School will be closed tomorrow","send_to":"Both","is_scheduled":0,"scheduled_at":null,"created_by":1,"created_at":"2025-12-19 19:48:24","target_role":"all","class_name":null},{"id":1,"title":"Holiday Notice","message":"School will be closed tomorrow","send_to":"Both","is_scheduled":0,"scheduled_at":null,"created_by":1,"created_at":"2025-12-19 19:28:10","target_role":"all","class_name":null}]}
+12-28 00:33:07.626 I/okhttp.OkHttpClient(18285): <-- END HTTP (1760-byte body)
+12-28 00:33:12.736 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:33:43.956 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:33:59.232 I/okhttp.OkHttpClient(18285): --> POST https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_users.php
+12-28 00:33:59.233 I/okhttp.OkHttpClient(18285): Content-Type: application/json
+12-28 00:33:59.233 I/okhttp.OkHttpClient(18285): Content-Length: 0
+12-28 00:33:59.233 I/okhttp.OkHttpClient(18285): --> END POST (0-byte body)
+12-28 00:33:59.252 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:33:59.274 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:33:59.367 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_users.php (133ms)
+[REDACTED]
+12-28 00:33:59.367 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:33:59.367 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:33:59.367 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:33:59.367 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:03:59 GMT
+12-28 00:33:59.368 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:33:59.368 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:33:59.368 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:33:59.368 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:33:59.368 I/okhttp.OkHttpClient(18285): content-length: 2236
+12-28 00:33:59.369 I/okhttp.OkHttpClient(18285): {"success":true,"users":[{"id":13,"role":"Staff","full_name":"suba","email":"suba@com","phone":"","gender":"Female","date_of_joining":"2026-12-26","class_name":"","subject":"maths"},{"id":12,"role":"Student","full_name":"hdyj","email":"swer@com","phone":"","gender":"","date_of_joining":"2026-12-07","class_name":"10th","subject":""},{"id":11,"role":"Student","full_name":"Kiki","email":"kiki@com","phone":"7890765434","gender":"Female","date_of_joining":"2026-04-12","class_name":"10th","subject":""},{"id":10,"role":"Staff","full_name":"vidhula","email":"vidhu@gmail.com","phone":"1243567898","gender":"Female","date_of_joining":"2026-01-12","class_name":"","subject":"Maths"},{"id":9,"role":"Student","full_name":"swe","email":"swe@com","phone":"1234567896","gender":"Female","date_of_joining":"2023-12-12","class_name":"10A","subject":""},{"id":8,"role":"Student","full_name":"santhosh","email":"santhosh@com","phone":"3213468996","gender":"Male","date_of_joining":"2024-12-12","class_name":"10A","subject":""},{"id":7,"role":"Staff","full_name":"Saravana","email":"saravana@com","phone":"1234321234","gender":"Male","date_of_joining":"2023-12-15","class_name":"","subject":"Maths"},{"id":6,"role":"Student","full_name":"priya","email":"priya@com","phone":"234567891","gender":"Female","date_of_joining":"2024-11-11","class_name":"10 A","subject":""},{"id":5,"role":"Student","full_name":"swetha","email":"swetha@gmail.com","phone":"1234567898","gender":"Female","date_of_joining":"2024-12-12","class_name":"10 A","subject":""},{"id":4,"role":"Admin","full_name":"System Admin","email":"admin@com","phone":null,"gender":null,"date_of_joining":"2026-01-03","class_name":null,"subject":null},{"id":3,"role":"Student","full_name":"Test Student","email":"student@example.com","phone":null,"gender":"Male","date_of_joining":"2024-06-01","class_name":"Grade 10-A","subject":null},{"id":2,"role":"Staff","full_name":"Meena","email":"meena@staff.com","phone":"9876501234","gender":"Female","date_of_joining":"2024-06-01","class_name":null,"subject":"Maths"},{"id":1,"role":"Student","full_name":"Arun Kumar","email":"arun@student.com","phone":"9876543210","gender":"Male","date_of_joining":"2024-06-01","class_name":"10-A","subject":null}]}
+12-28 00:33:59.369 I/okhttp.OkHttpClient(18285): <-- END HTTP (2236-byte body)
+12-28 00:33:59.381 E/BLASTBufferQueue(18285): [VRI[ManageUsersActivity]#35](f:0,a:2) Applying pending transactions on dtor 1
+12-28 00:34:06.855 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:34:08.363 I/okhttp.OkHttpClient(18285): --> GET https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_fees.php?status=
+12-28 00:34:08.363 I/okhttp.OkHttpClient(18285): --> END GET
+12-28 00:34:08.382 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:34:08.404 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:34:08.455 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_fees.php?status= (91ms)
+[REDACTED]
+12-28 00:34:08.455 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:34:08.455 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:34:08.455 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:34:08.455 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:04:08 GMT
+12-28 00:34:08.455 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:34:08.456 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:34:08.456 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:34:08.456 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:34:08.456 I/okhttp.OkHttpClient(18285): content-length: 440
+12-28 00:34:08.458 I/okhttp.OkHttpClient(18285): {"success":true,"fees":[{"id":3,"student_name":"swetha","total_amount":"2500.00","pending_amount":"2000.00","status":"Pending","created_at":"2026-12-08 17:27:25"},{"id":2,"student_name":"priya","total_amount":"5000.00","pending_amount":"0.00","status":"Paid","created_at":"2026-01-05 09:12:20"},{"id":1,"student_name":"Arun Kumar","total_amount":"25000.00","pending_amount":"5000.00","status":"Pending","created_at":"2025-12-19 19:51:15"}]}
+12-28 00:34:08.458 I/okhttp.OkHttpClient(18285): <-- END HTTP (440-byte body)
+12-28 00:34:08.480 E/BLASTBufferQueue(18285): [VRI[FeeManagementActivity]#38](f:0,a:2) Applying pending transactions on dtor 1
+12-28 00:34:10.301 I/okhttp.OkHttpClient(18285): --> GET https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_fees.php?status=Paid
+12-28 00:34:10.301 I/okhttp.OkHttpClient(18285): --> END GET
+12-28 00:34:10.321 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:34:10.393 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_fees.php?status=Paid (91ms)
+[REDACTED]
+12-28 00:34:10.394 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:34:10.394 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:34:10.394 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:34:10.394 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:04:10 GMT
+12-28 00:34:10.394 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:34:10.394 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:34:10.394 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:34:10.395 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:34:10.395 I/okhttp.OkHttpClient(18285): content-length: 157
+12-28 00:34:10.396 I/okhttp.OkHttpClient(18285): {"success":true,"fees":[{"id":2,"student_name":"priya","total_amount":"5000.00","pending_amount":"0.00","status":"Paid","created_at":"2026-01-05 09:12:20"}]}
+12-28 00:34:10.401 I/okhttp.OkHttpClient(18285): <-- END HTTP (157-byte body)
+12-28 00:34:10.420 E/BLASTBufferQueue(18285): [VRI[FeeManagementActivity]#40](f:0,a:2) Applying pending transactions on dtor 1
+12-28 00:34:15.649 I/okhttp.OkHttpClient(18285): --> GET https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_fees.php?status=Pending
+12-28 00:34:15.649 I/okhttp.OkHttpClient(18285): --> END GET
+12-28 00:34:15.670 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:34:15.756 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_fees.php?status=Pending (106ms)
+[REDACTED]
+12-28 00:34:15.756 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:34:15.756 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:34:15.756 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:34:15.756 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:04:16 GMT
+12-28 00:34:15.757 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:34:15.757 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:34:15.757 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:34:15.757 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:34:15.757 I/okhttp.OkHttpClient(18285): content-length: 308
+12-28 00:34:15.759 I/okhttp.OkHttpClient(18285): {"success":true,"fees":[{"id":3,"student_name":"swetha","total_amount":"2500.00","pending_amount":"2000.00","status":"Pending","created_at":"2026-12-08 17:27:25"},{"id":1,"student_name":"Arun Kumar","total_amount":"25000.00","pending_amount":"5000.00","status":"Pending","created_at":"2025-12-19 19:51:15"}]}
+12-28 00:34:15.759 I/okhttp.OkHttpClient(18285): <-- END HTTP (308-byte body)
+12-28 00:34:15.788 E/BLASTBufferQueue(18285): [VRI[FeeManagementActivity]#41](f:0,a:2) Applying pending transactions on dtor 1
+12-28 00:34:26.421 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:34:27.857 I/okhttp.OkHttpClient(18285): --> GET https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_events.php
+12-28 00:34:27.857 I/okhttp.OkHttpClient(18285): --> END GET
+12-28 00:34:27.901 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:34:27.976 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_events.php (119ms)
+[REDACTED]
+12-28 00:34:27.977 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:34:27.977 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:34:27.978 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:34:27.978 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:04:28 GMT
+12-28 00:34:27.978 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:34:27.978 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:34:27.978 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:34:27.978 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:34:27.978 I/okhttp.OkHttpClient(18285): content-length: 170
+12-28 00:34:27.983 I/okhttp.OkHttpClient(18285): {"success":true,"events":[{"id":5,"title":"tution farewell","description":"","event_date":"2026-12-31","type":"Event","created_by":1,"created_at":"2026-12-27 14:07:43"}]}
+12-28 00:34:27.983 I/okhttp.OkHttpClient(18285): <-- END HTTP (170-byte body)
+12-28 00:34:29.935 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:34:35.218 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:34:36.371 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:34:37.858 I/okhttp.OkHttpClient(18285): --> GET https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_announcements.php?role=
+12-28 00:34:37.858 I/okhttp.OkHttpClient(18285): --> END GET
+12-28 00:34:37.900 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:34:37.952 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_announcements.php?role= (93ms)
+[REDACTED]
+12-28 00:34:37.952 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:34:37.952 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:34:37.952 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:34:37.952 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:04:38 GMT
+12-28 00:34:37.952 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:34:37.952 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:34:37.952 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:34:37.952 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:34:37.952 I/okhttp.OkHttpClient(18285): content-length: 1760
+12-28 00:34:37.956 I/okhttp.OkHttpClient(18285): {"success":true,"announcements":[{"id":8,"title":"Easter","message":"Happy Easter","send_to":"Student","is_scheduled":0,"scheduled_at":null,"created_by":1,"created_at":"2026-04-05 11:13:16","target_role":"all","class_name":null},{"id":7,"title":"leaves","message":"see","send_to":"Student","is_scheduled":0,"scheduled_at":null,"created_by":1,"created_at":"2026-01-07 15:49:45","target_role":"all","class_name":null},{"id":6,"title":"holiday","message":"leave","send_to":"Both","is_scheduled":0,"scheduled_at":null,"created_by":1,"created_at":"2026-01-07 14:22:39","target_role":"all","class_name":null},{"id":5,"title":"waring","message":"dont eat snack in class","send_to":"Student","is_scheduled":0,"scheduled_at":null,"created_by":1,"created_at":"2026-01-03 19:12:42","target_role":"all","class_name":null},{"id":4,"title":"Staff Meeting","message":"Staff meeting scheduled today at 2:00 PM in Conference Hall.","send_to":"Student","is_scheduled":0,"scheduled_at":null,"created_by":0,"created_at":"2025-12-24 08:48:10","target_role":"staff","class_name":null},{"id":3,"title":"Test Notification","message":"This is a test notification for Grade 10-A students","send_to":"Student","is_scheduled":0,"scheduled_at":null,"created_by":0,"created_at":"2025-12-24 08:31:38","target_role":"student","class_name":"Grade 10-A"},{"id":2,"title":"Holiday Notice","message":"School will be closed tomorrow","send_to":"Both","is_scheduled":0,"scheduled_at":null,"created_by":1,"created_at":"2025-12-19 19:48:24","target_role":"all","class_name":null},{"id":1,"title":"Holiday Notice","message":"School will be closed tomorrow","send_to":"Both","is_scheduled":0,"scheduled_at":null,"created_by":1,"created_at":"2025-12-19 19:28:10","target_role":"all","class_name":null}]}
+12-28 00:34:37.956 I/okhttp.OkHttpClient(18285): <-- END HTTP (1760-byte body)
+12-28 00:34:45.929 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:36:22.908 W/okhttp.OkHttpClient(18285): A connection to https://superbrave-claviculate-shantell.ngrok-free.dev/ was leaked. Did you forget to close a response body? To see where this was allocated, set the OkHttpClient logger level to FINE: Logger.getLogger(OkHttpClient.class.getName()).setLevel(Level.FINE);
+12-28 00:36:30.270 W/okhttp.OkHttpClient(18285): A connection to https://superbrave-claviculate-shantell.ngrok-free.dev/ was leaked. Did you forget to close a response body? To see where this was allocated, set the OkHttpClient logger level to FINE: Logger.getLogger(OkHttpClient.class.getName()).setLevel(Level.FINE);
+12-28 00:37:58.372 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:38:21.039 I/okhttp.OkHttpClient(18285): --> POST https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_users.php
+12-28 00:38:21.040 I/okhttp.OkHttpClient(18285): Content-Type: application/json
+12-28 00:38:21.040 I/okhttp.OkHttpClient(18285): Content-Length: 0
+12-28 00:38:21.040 I/okhttp.OkHttpClient(18285): --> END POST (0-byte body)
+12-28 00:38:21.063 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:38:21.097 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:38:21.158 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_users.php (116ms)
+[REDACTED]
+12-28 00:38:21.158 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:38:21.158 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:38:21.158 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:38:21.158 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:08:21 GMT
+12-28 00:38:21.158 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:38:21.158 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:38:21.158 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:38:21.158 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:38:21.158 I/okhttp.OkHttpClient(18285): content-length: 2236
+12-28 00:38:21.159 I/okhttp.OkHttpClient(18285): {"success":true,"users":[{"id":13,"role":"Staff","full_name":"suba","email":"suba@com","phone":"","gender":"Female","date_of_joining":"2026-12-26","class_name":"","subject":"maths"},{"id":12,"role":"Student","full_name":"hdyj","email":"swer@com","phone":"","gender":"","date_of_joining":"2026-12-07","class_name":"10th","subject":""},{"id":11,"role":"Student","full_name":"Kiki","email":"kiki@com","phone":"7890765434","gender":"Female","date_of_joining":"2026-04-12","class_name":"10th","subject":""},{"id":10,"role":"Staff","full_name":"vidhula","email":"vidhu@gmail.com","phone":"1243567898","gender":"Female","date_of_joining":"2026-01-12","class_name":"","subject":"Maths"},{"id":9,"role":"Student","full_name":"swe","email":"swe@com","phone":"1234567896","gender":"Female","date_of_joining":"2023-12-12","class_name":"10A","subject":""},{"id":8,"role":"Student","full_name":"santhosh","email":"santhosh@com","phone":"3213468996","gender":"Male","date_of_joining":"2024-12-12","class_name":"10A","subject":""},{"id":7,"role":"Staff","full_name":"Saravana","email":"saravana@com","phone":"1234321234","gender":"Male","date_of_joining":"2023-12-15","class_name":"","subject":"Maths"},{"id":6,"role":"Student","full_name":"priya","email":"priya@com","phone":"234567891","gender":"Female","date_of_joining":"2024-11-11","class_name":"10 A","subject":""},{"id":5,"role":"Student","full_name":"swetha","email":"swetha@gmail.com","phone":"1234567898","gender":"Female","date_of_joining":"2024-12-12","class_name":"10 A","subject":""},{"id":4,"role":"Admin","full_name":"System Admin","email":"admin@com","phone":null,"gender":null,"date_of_joining":"2026-01-03","class_name":null,"subject":null},{"id":3,"role":"Student","full_name":"Test Student","email":"student@example.com","phone":null,"gender":"Male","date_of_joining":"2024-06-01","class_name":"Grade 10-A","subject":null},{"id":2,"role":"Staff","full_name":"Meena","email":"meena@staff.com","phone":"9876501234","gender":"Female","date_of_joining":"2024-06-01","class_name":null,"subject":"Maths"},{"id":1,"role":"Student","full_name":"Arun Kumar","email":"arun@student.com","phone":"9876543210","gender":"Male","date_of_joining":"2024-06-01","class_name":"10-A","subject":null}]}
+12-28 00:38:21.160 I/okhttp.OkHttpClient(18285): <-- END HTTP (2236-byte body)
+12-28 00:38:21.185 E/BLASTBufferQueue(18285): [VRI[ManageUsersActivity]#50](f:0,a:2) Applying pending transactions on dtor 1
+12-28 00:38:23.292 I/okhttp.OkHttpClient(18285): --> GET https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_total_students.php
+12-28 00:38:23.292 I/okhttp.OkHttpClient(18285): --> END GET
+12-28 00:38:23.295 I/okhttp.OkHttpClient(18285): --> GET https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_total_staff.php
+12-28 00:38:23.298 I/okhttp.OkHttpClient(18285): --> END GET
+12-28 00:38:23.298 I/okhttp.OkHttpClient(18285): --> GET https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_overall_attendance.php
+12-28 00:38:23.298 I/okhttp.OkHttpClient(18285): --> END GET
+12-28 00:38:23.301 I/okhttp.OkHttpClient(18285): --> GET https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_total_events.php
+12-28 00:38:23.302 I/okhttp.OkHttpClient(18285): --> END GET
+12-28 00:38:23.332 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:38:23.384 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_total_students.php (92ms)
+[REDACTED]
+12-28 00:38:23.385 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:38:23.386 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:38:23.386 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:38:23.386 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:08:23 GMT
+12-28 00:38:23.386 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:38:23.386 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:38:23.387 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:38:23.387 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:38:23.387 I/okhttp.OkHttpClient(18285): content-length: 26
+12-28 00:38:23.388 I/okhttp.OkHttpClient(18285): {"success":true,"count":8}
+12-28 00:38:23.388 I/okhttp.OkHttpClient(18285): <-- END HTTP (26-byte body)
+12-28 00:38:23.390 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_overall_attendance.php (92ms)
+[REDACTED]
+12-28 00:38:23.391 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:38:23.391 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:38:23.391 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:38:23.391 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:08:23 GMT
+12-28 00:38:23.391 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:38:23.391 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:38:23.391 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:38:23.391 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:38:23.391 I/okhttp.OkHttpClient(18285): content-length: 63
+12-28 00:38:23.392 I/okhttp.OkHttpClient(18285): {"success":true,"present":6,"absent":6,"total":12,"percent":50}
+12-28 00:38:23.392 I/okhttp.OkHttpClient(18285): <-- END HTTP (63-byte body)
+12-28 00:38:23.394 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_total_events.php (92ms)
+[REDACTED]
+12-28 00:38:23.394 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:38:23.394 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:38:23.394 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:38:23.394 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:08:23 GMT
+12-28 00:38:23.394 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:38:23.394 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:38:23.394 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:38:23.394 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:38:23.394 I/okhttp.OkHttpClient(18285): content-length: 26
+12-28 00:38:23.395 I/okhttp.OkHttpClient(18285): {"success":true,"count":5}
+12-28 00:38:23.395 I/okhttp.OkHttpClient(18285): <-- END HTTP (26-byte body)
+12-28 00:38:23.410 I/okhttp.OkHttpClient(18285): <-- 200 https://superbrave-claviculate-shantell.ngrok-free.dev/Learnify/get_total_staff.php (111ms)
+[REDACTED]
+12-28 00:38:23.410 I/okhttp.OkHttpClient(18285): access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+12-28 00:38:23.410 I/okhttp.OkHttpClient(18285): access-control-allow-origin: *
+12-28 00:38:23.410 I/okhttp.OkHttpClient(18285): content-type: application/json
+12-28 00:38:23.410 I/okhttp.OkHttpClient(18285): date: Sun, 27 Dec 2026 19:08:23 GMT
+12-28 00:38:23.410 I/okhttp.OkHttpClient(18285): ngrok-agent-ips: 38.134.138.37
+12-28 00:38:23.410 I/okhttp.OkHttpClient(18285): server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+12-28 00:38:23.410 I/okhttp.OkHttpClient(18285): x-powered-by: PHP/8.2.12
+12-28 00:38:23.410 I/okhttp.OkHttpClient(18285): x-robots-tag: noindex, nofollow
+12-28 00:38:23.410 I/okhttp.OkHttpClient(18285): content-length: 26
+12-28 00:38:23.411 I/okhttp.OkHttpClient(18285): {"success":true,"count":4}
+12-28 00:38:23.411 I/okhttp.OkHttpClient(18285): <-- END HTTP (26-byte body)
+12-28 00:39:12.720 E/OpenGLRenderer(18285): Unable to match the desired swap behavior.
+12-28 00:39:20.300 E/InputEventSender(18285): Exception dispatching finished signal for seq=459
+12-28 00:39:20.300 E/MessageQueue-JNI(18285): Exception in MessageQueue callback: handleReceiveCallback
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): android.content.ActivityNotFoundException: Unable to find explicit activity class {com.example.learnify/com.example.learnify.AdminProfileActivity}; have you declared this activity in your AndroidManifest.xml, or does your intent not match its declared <intent-filter>?
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.app.Instrumentation.checkStartActivityResult(Instrumentation.java:2236)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.app.Instrumentation.execStartActivity(Instrumentation.java:1878)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.app.Activity.startActivityForResult(Activity.java:5838)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at androidx.activity.ComponentActivity.startActivityForResult(ComponentActivity.kt:694)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.app.Activity.startActivityForResult(Activity.java:5796)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at androidx.activity.ComponentActivity.startActivityForResult(ComponentActivity.kt:679)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.app.Activity.startActivity(Activity.java:6294)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.app.Activity.startActivity(Activity.java:6261)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at com.example.learnify.AdminDashboardActivity.lambda$onCreate$5$com-example-learnify-AdminDashboardActivity(AdminDashboardActivity.java:75)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at com.example.learnify.AdminDashboardActivity$$ExternalSyntheticLambda5.onClick(D8$$SyntheticClass:0)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.View.performClick(View.java:7778)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.View.performClickInternal(View.java:7755)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.View.onKeyUp(View.java:16648)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.widget.TextView.onKeyUp(TextView.java:10292)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.KeyEvent.dispatch(KeyEvent.java:3163)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.View.dispatchKeyEvent(View.java:15779)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1987)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1987)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1987)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1987)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1987)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1987)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1987)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at com.android.internal.policy.DecorView.superDispatchKeyEvent(DecorView.java:649)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at com.android.internal.policy.PhoneWindow.superDispatchKeyEvent(PhoneWindow.java:2010)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.app.Activity.dispatchKeyEvent(Activity.java:4584)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at androidx.core.app.ComponentActivity.superDispatchKeyEvent(ComponentActivity.kt:96)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at androidx.core.view.KeyEventDispatcher.dispatchKeyEvent(KeyEventDispatcher.java:86)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at androidx.core.app.ComponentActivity.dispatchKeyEvent(ComponentActivity.kt:110)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at androidx.appcompat.app.AppCompatActivity.dispatchKeyEvent(AppCompatActivity.java:591)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at androidx.appcompat.view.WindowCallbackWrapper.dispatchKeyEvent(WindowCallbackWrapper.java:59)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at androidx.appcompat.app.AppCompatDelegateImpl$AppCompatWindowCallback.dispatchKeyEvent(AppCompatDelegateImpl.java:3397)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at com.android.internal.policy.DecorView.dispatchKeyEvent(DecorView.java:515)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewRootImpl$ViewPostImeInputStage.processKeyEvent(ViewRootImpl.java:7687)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:7544)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:6927)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:6994)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:6955)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:7128)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:6963)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:7185)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:6931)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:6994)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:6955)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:6963)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:6931)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:6994)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:6955)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:7161)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.ViewRootImpl$ImeInputStage.onFinishedInputEvent(ViewRootImpl.java:7390)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.inputmethod.InputMethodManager$PendingEvent.run(InputMethodManager.java:4402)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.inputmethod.InputMethodManager.invokeFinishedInputEventCallback(InputMethodManager.java:3839)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.inputmethod.InputMethodManager.finishedInputEvent(InputMethodManager.java:3830)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.inputmethod.InputMethodManager.-$$Nest$mfinishedInputEvent(InputMethodManager.java:0)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.inputmethod.InputMethodManager$ImeInputEventSender.onInputEventFinished(InputMethodManager.java:4379)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.view.InputEventSender.dispatchInputEventFinished(InputEventSender.java:154)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.os.MessageQueue.nativePollOnce(Native Method)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.os.MessageQueue.next(MessageQueue.java:339)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.os.Looper.loopOnce(Looper.java:176)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.os.Looper.loop(Looper.java:328)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at android.app.ActivityThread.main(ActivityThread.java:9224)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at java.lang.reflect.Method.invoke(Native Method)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:594)
+12-28 00:39:20.304 E/MessageQueue-JNI(18285): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1099)
+12-28 00:39:20.318 E/AndroidRuntime(18285): FATAL EXCEPTION: main
+12-28 00:39:20.318 E/AndroidRuntime(18285): Process: com.example.learnify, PID: 18285
+12-28 00:39:20.318 E/AndroidRuntime(18285): android.content.ActivityNotFoundException: Unable to find explicit activity class {com.example.learnify/com.example.learnify.AdminProfileActivity}; have you declared this activity in your AndroidManifest.xml, or does your intent not match its declared <intent-filter>?
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.app.Instrumentation.checkStartActivityResult(Instrumentation.java:2236)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.app.Instrumentation.execStartActivity(Instrumentation.java:1878)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.app.Activity.startActivityForResult(Activity.java:5838)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at androidx.activity.ComponentActivity.startActivityForResult(ComponentActivity.kt:694)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.app.Activity.startActivityForResult(Activity.java:5796)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at androidx.activity.ComponentActivity.startActivityForResult(ComponentActivity.kt:679)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.app.Activity.startActivity(Activity.java:6294)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.app.Activity.startActivity(Activity.java:6261)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at com.example.learnify.AdminDashboardActivity.lambda$onCreate$5$com-example-learnify-AdminDashboardActivity(AdminDashboardActivity.java:75)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at com.example.learnify.AdminDashboardActivity$$ExternalSyntheticLambda5.onClick(D8$$SyntheticClass:0)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.View.performClick(View.java:7778)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.View.performClickInternal(View.java:7755)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.View.onKeyUp(View.java:16648)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.widget.TextView.onKeyUp(TextView.java:10292)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.KeyEvent.dispatch(KeyEvent.java:3163)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.View.dispatchKeyEvent(View.java:15779)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1987)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1987)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1987)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1987)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1987)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1987)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewGroup.dispatchKeyEvent(ViewGroup.java:1987)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at com.android.internal.policy.DecorView.superDispatchKeyEvent(DecorView.java:649)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at com.android.internal.policy.PhoneWindow.superDispatchKeyEvent(PhoneWindow.java:2010)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.app.Activity.dispatchKeyEvent(Activity.java:4584)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at androidx.core.app.ComponentActivity.superDispatchKeyEvent(ComponentActivity.kt:96)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at androidx.core.view.KeyEventDispatcher.dispatchKeyEvent(KeyEventDispatcher.java:86)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at androidx.core.app.ComponentActivity.dispatchKeyEvent(ComponentActivity.kt:110)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at androidx.appcompat.app.AppCompatActivity.dispatchKeyEvent(AppCompatActivity.java:591)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at androidx.appcompat.view.WindowCallbackWrapper.dispatchKeyEvent(WindowCallbackWrapper.java:59)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at androidx.appcompat.app.AppCompatDelegateImpl$AppCompatWindowCallback.dispatchKeyEvent(AppCompatDelegateImpl.java:3397)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at com.android.internal.policy.DecorView.dispatchKeyEvent(DecorView.java:515)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewRootImpl$ViewPostImeInputStage.processKeyEvent(ViewRootImpl.java:7687)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:7544)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:6927)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:6994)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:6955)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:7128)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:6963)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:7185)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:6931)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:6994)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:6955)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:6963)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:6931)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:6994)
+12-28 00:39:20.318 E/AndroidRuntime(18285): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:6955)
+12-28 00:39:20.319 E/AndroidRuntime(18285): 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:7161)
+12-28 00:39:20.319 E/AndroidRuntime(18285): 	at android.view.ViewRootImpl$ImeInputStage.onFinishedInputEvent(ViewRootImpl.java:7390)
+12-28 00:39:20.319 E/AndroidRuntime(18285): 	at android.view.inputmethod.InputMethodManager$PendingEvent.run(InputMethodManager.java:4402)
+12-28 00:39:20.319 E/AndroidRuntime(18285): 	at android.view.inputmethod.InputMethodManager.invokeFinishedInputEventCallback(InputMethodManager.java:3839)
+12-28 00:39:20.319 E/AndroidRuntime(18285): 	at android.view.inputmethod.InputMethodManager.finishedInputEvent(InputMethodManager.java:3830)
+12-28 00:39:20.319 E/AndroidRuntime(18285): 	at android.view.inputmethod.InputMethodManager.-$$Nest$mfinishedInputEvent(InputMethodManager.java:0)
+12-28 00:39:20.319 E/AndroidRuntime(18285): 	at android.view.inputmethod.InputMethodManager$ImeInputEventSender.onInputEventFinished(InputMethodManager.java:4379)
+12-28 00:39:20.319 E/AndroidRuntime(18285): 	at android.view.InputEventSender.dispatchInputEventFinished(InputEventSender.java:154)
+12-28 00:39:20.319 E/AndroidRuntime(18285): 	at android.os.MessageQueue.nativePollOnce(Native Method)
+12-28 00:39:20.319 E/AndroidRuntime(18285): 	at android.os.MessageQueue.next(MessageQueue.java:339)
+12-28 00:39:20.319 E/AndroidRuntime(18285): 	at android.os.Looper.loopOnce(Looper.java:176)
+12-28 00:39:20.319 E/AndroidRuntime(18285): 	at android.os.Looper.loop(Looper.java:328)
+12-28 00:39:20.319 E/AndroidRuntime(18285): 	at android.app.ActivityThread.main(ActivityThread.java:9224)
+12-28 00:39:20.319 E/AndroidRuntime(18285): 	at java.lang.reflect.Method.invoke(Native Method)
+12-28 00:39:20.319 E/AndroidRuntime(18285): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:594)
+12-28 00:39:20.319 E/AndroidRuntime(18285): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1099)

@@ -1,0 +1,398 @@
+{
+  "generated_at": "2026-12-28T06:05:25.023160+00:00",
+  "execution_mode": "mixed",
+  "excel_workbook": "testing/test-cases/Complete_Software_Testing_Suite.xlsx",
+  "ingested_sources": [
+    {
+      "name": "Static Security Scanners",
+      "file": "security\\reports\\security_static_summary.json",
+      "mode": "read-only-static",
+      "findings": 55
+    },
+    {
+      "name": "Mobile Static Audit",
+      "file": "mobile\\reports\\mobile_static_audit.json",
+      "mode": "read-only-static",
+      "findings": 12
+    },
+    {
+      "name": "Playwright Website",
+      "file": "website\\reports\\junit.xml",
+      "mode": "automated-ui",
+      "tests": 298,
+      "passed": 295,
+      "failed": 1,
+      "errors": 0,
+      "skipped": 2,
+      "duration_seconds": 407.71
+    },
+    {
+      "name": "Web Bundle Audit",
+      "file": "performance\\reports\\web_bundle_audit.json",
+      "mode": "read-only-static",
+      "total_kb": 565.96
+    }
+  ],
+  "summary": {
+    "total": 1200,
+    "executed": 0,
+    "passed": 0,
+    "failed": 0,
+    "blocked": 0,
+    "not_executed": 1200,
+    "automated_count": 1067,
+    "manual_count": 133,
+    "pass_percentage": 0.0,
+    "duration_seconds": 0.0
+  },
+  "suites": [
+    {
+      "suite": "Mobile Application Testing",
+      "total": 300,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "not_executed": 300,
+      "automated_count": 275,
+      "manual_count": 25,
+      "pass_percentage": 0.0,
+      "duration_seconds": 0.0
+    },
+    {
+      "suite": "Website Testing",
+      "total": 300,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "not_executed": 300,
+      "automated_count": 300,
+      "manual_count": 0,
+      "pass_percentage": 0.0,
+      "duration_seconds": 0.0
+    },
+    {
+      "suite": "Security Testing",
+      "total": 300,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "not_executed": 300,
+      "automated_count": 246,
+      "manual_count": 54,
+      "pass_percentage": 0.0,
+      "duration_seconds": 0.0
+    },
+    {
+      "suite": "Load and Performance Testing",
+      "total": 300,
+      "executed": 0,
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "not_executed": 300,
+      "automated_count": 246,
+      "manual_count": 54,
+      "pass_percentage": 0.0,
+      "duration_seconds": 0.0
+    }
+  ],
+  "mobile_static_summary": {
+    "total_findings": 12,
+    "layout_ids_indexed": 332,
+    "pom_missing_ids": 0
+  },
+  "security_findings_count": 55,
+  "security_findings": [
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (add_announcement.php:52)",
+      "summary": "Raw DB error possibly returned to client"
+    },
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (add_event.php:47)",
+      "summary": "Raw DB error possibly returned to client"
+    },
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (add_fee.php:45)",
+      "summary": "Raw DB error possibly returned to client"
+    },
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (add_student_class_mapping.php:31)",
+      "summary": "Raw DB error possibly returned to client"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (add_student_class_mapping.php:22)",
+      "summary": "HTTP GET state-mutating INSERT endpoint"
+    },
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (add_user.php:90)",
+      "summary": "Raw DB error possibly returned to client"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (config.php:6)",
+      "summary": "Wildcard CORS header (Access-Control-Allow-Origin: *)"
+    },
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (config.php:31)",
+      "summary": "Raw DB error possibly returned to client"
+    },
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (db_check.php:12)",
+      "summary": "Raw DB error possibly returned to client"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (db_check.php:1)",
+      "summary": "Exposed DB connectivity check script"
+    },
+    {
+      "severity": "Critical",
+      "area": "static_php_audit.py (delete_study_material.php:37)",
+      "summary": "Disk unlink() call (verify canonical path & auth)"
+    },
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (delete_user.php:17)",
+      "summary": "Raw DB error possibly returned to client"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (get_messages.php:4)",
+      "summary": "Wildcard CORS header (Access-Control-Allow-Origin: *)"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (get_messages.php:14)",
+      "summary": "DDL ALTER TABLE inside request handler"
+    },
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (get_messages.php:49)",
+      "summary": "Raw DB error possibly returned to client"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (get_my_class.php:105)",
+      "summary": "HTTP GET state-mutating INSERT endpoint"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (get_my_subjects.php:3)",
+      "summary": "Wildcard CORS header (Access-Control-Allow-Origin: *)"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (get_my_subjects.php:6)",
+      "summary": "Runtime display_errors enabled"
+    },
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (get_my_subjects.php:26)",
+      "summary": "Raw DB error possibly returned to client"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (get_my_subjects.php:93)",
+      "summary": "Commented-out conditional (known PHP syntax defect)"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (get_quiz.php:29)",
+      "summary": "Command execution call detected"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (get_staff_notifications.php:3)",
+      "summary": "Wildcard CORS header (Access-Control-Allow-Origin: *)"
+    },
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (get_staff_notifications.php:22)",
+      "summary": "Raw DB error possibly returned to client"
+    },
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (get_student_notifications.php:53)",
+      "summary": "Raw DB error possibly returned to client"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (get_student_subject_count.php:3)",
+      "summary": "Wildcard CORS header (Access-Control-Allow-Origin: *)"
+    },
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (get_student_subject_count.php:27)",
+      "summary": "Raw DB error possibly returned to client"
+    },
+    {
+      "severity": "Critical",
+      "area": "static_php_audit.py (list_users.php:17)",
+      "summary": "Public full-table SELECT * FROM users dump"
+    },
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (list_users.php:12)",
+      "summary": "Raw DB error possibly returned to client"
+    },
+    {
+      "severity": "Critical",
+      "area": "static_php_audit.py (login.php:100)",
+      "summary": "Unauthenticated password reset without token/OTP"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (login.php:87)",
+      "summary": "Login debug enumeration / preview leak flag"
+    },
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (login.php:80)",
+      "summary": "Legacy MD5 password handling detected"
+    },
+    {
+      "severity": "Critical",
+      "area": "static_php_audit.py (migrate_plain_passwords.php:60)",
+      "summary": "Unauthenticated password reset without token/OTP"
+    },
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (migrate_plain_passwords.php:32)",
+      "summary": "Raw DB error possibly returned to client"
+    },
+    {
+      "severity": "Critical",
+      "area": "static_php_audit.py (reset_password.php:45)",
+      "summary": "Unauthenticated password reset without token/OTP"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (send_message.php:4)",
+      "summary": "Wildcard CORS header (Access-Control-Allow-Origin: *)"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (send_message.php:53)",
+      "summary": "DDL ALTER TABLE inside request handler"
+    },
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (send_message.php:82)",
+      "summary": "Raw DB error possibly returned to client"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (start_quiz.php:3)",
+      "summary": "Wildcard CORS header (Access-Control-Allow-Origin: *)"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (submit_quiz.php:3)",
+      "summary": "Wildcard CORS header (Access-Control-Allow-Origin: *)"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (submit_quiz.php:112)",
+      "summary": "Relative curl_init URL (fails silently / Host-header risk)"
+    },
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (test_add_user.php:94)",
+      "summary": "Raw DB error possibly returned to client"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (test_add_user.php:1)",
+      "summary": "Exposed test user insert script in webroot"
+    },
+    {
+      "severity": "Critical",
+      "area": "static_php_audit.py (update_admin_password.php:1)",
+      "summary": "Exposed admin password reset utility script"
+    },
+    {
+      "severity": "Critical",
+      "area": "static_php_audit.py (update_admin_password.php:7)",
+      "summary": "Unauthenticated password reset without token/OTP"
+    },
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (update_admin_password.php:23)",
+      "summary": "Raw DB error possibly returned to client"
+    },
+    {
+      "severity": "Medium",
+      "area": "static_php_audit.py (update_user.php:26)",
+      "summary": "Raw DB error possibly returned to client"
+    },
+    {
+      "severity": "High",
+      "area": "static_php_audit.py (upload_study_material.php:14)",
+      "summary": "File upload handler using extension check (verify magic bytes & size)"
+    },
+    {
+      "severity": "High",
+      "area": "secret_pattern_scan.py (config.php:20)",
+      "summary": "Hardcoded password assignment literal"
+    },
+    {
+      "severity": "High",
+      "area": "secret_pattern_scan.py (db_check.php:4)",
+      "summary": "Hardcoded password assignment literal"
+    },
+    {
+      "severity": "High",
+      "area": "secret_pattern_scan.py (list_users.php:4)",
+      "summary": "Hardcoded password assignment literal"
+    },
+    {
+      "severity": "High",
+      "area": "secret_pattern_scan.py (update_admin_password.php:4)",
+      "summary": "Hardcoded password assignment literal"
+    },
+    {
+      "severity": "Medium",
+      "area": "secret_pattern_scan.py (update_admin_password.php:17)",
+      "summary": "Hardcoded test_password JSON key"
+    },
+    {
+      "severity": "High",
+      "area": "android_manifest_audit.py (AndroidManifest.xml:1)",
+      "summary": "android:allowBackup='true' exposes SharedPreferences/app data to backups"
+    },
+    {
+      "severity": "High",
+      "area": "android_manifest_audit.py (AndroidManifest.xml:1)",
+      "summary": "android:usesCleartextTraffic='true' allows unencrypted HTTP traffic"
+    },
+    {
+      "severity": "Critical",
+      "area": "android_manifest_audit.py (AndroidManifest.xml:1)",
+      "summary": "AdminProfileActivity launched by AdminDashboardActivity is missing from AndroidManifest.xml"
+    }
+  ],
+  "performance_metrics": [
+    {
+      "metric": "Web Production Bundle (dist/)",
+      "baseline_source": "Static Bundle Audit",
+      "value": "566.0 KB total across 3 asset(s); largest JS chunk: 516.0 KB"
+    }
+  ],
+  "recommendations": [
+    "Keep Complete_Software_Testing_Suite.xlsx as clean baseline; use sync_results_to_excel.py to populate a working copy from real runs.",
+    "Install @playwright/test in testing/website/ (after approval) to execute website specs in safe mock mode.",
+    "Provision Android AVD + JAVA_HOME/ANDROID_HOME before running Espresso tests.",
+    "Provision isolated staging DB + k6 before running dynamic security or load scenarios."
+  ]
+}

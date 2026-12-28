@@ -1,0 +1,5 @@
+suite,total,executed,passed,failed,blocked,not_executed,automated_count,manual_count,pass_percentage,duration_seconds
+Mobile Application Testing,300,0,0,0,0,300,275,25,0.0,0.0
+Website Testing,300,0,0,0,0,300,300,0,0.0,0.0
+Security Testing,300,0,0,0,0,300,246,54,0.0,0.0
+Load and Performance Testing,300,0,0,0,0,300,246,54,0.0,0.0

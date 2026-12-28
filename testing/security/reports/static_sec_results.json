@@ -1,0 +1,337 @@
+{
+  "source": "static-security-read-only",
+  "generated_at": "2026-12-27T18:41:21.201814+00:00",
+  "is_synthetic_fixture": false,
+  "count": 47,
+  "results": [
+    {
+      "test_case_id": "SEC-003",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: login.php writes password/hash diagnostic previews to error_log.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-011",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: login.php retains legacy MD5/plaintext comparison fallback.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-025",
+      "execution_status": "Passed",
+      "actual_result": "Static check: add_user.php uses password_hash() with a modern PHP algorithm constant.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-036",
+      "execution_status": "Passed",
+      "actual_result": "Static check: password_hash uses PHP default bcrypt cost (>=10) or configured cost >=10.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-081",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: update_admin_password.php exists in Apache webroot and is not denied in root .htaccess.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-082",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: list_users.php exists in Apache webroot and is not denied in root .htaccess.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-084",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: db_check.php exists in Apache webroot and is not denied in root .htaccess.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-085",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: test_add_user.php exists in Apache webroot and is not denied in root .htaccess.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-083",
+      "execution_status": "Passed",
+      "actual_result": "Static check: no inline DB credentials pattern matched in list_users.php.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-086",
+      "execution_status": "Passed",
+      "actual_result": "Positive control: migrate_plain_passwords.php enforces php_sapi_name() === 'cli' guard.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-093",
+      "execution_status": "Passed",
+      "actual_result": "Static check: config.php is ignored by .gitignore.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-094",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: config.php uses literal DB connection values instead of env vars.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-097",
+      "execution_status": "Passed",
+      "actual_result": "Static check: learnify-web/.env.example contains zero real secrets.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-098",
+      "execution_status": "Passed",
+      "actual_result": "Static check: learnify-web/.gitignore covers .env.local.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-100",
+      "execution_status": "Passed",
+      "actual_result": "Static check: legacy learnify-web assets expose no DB credentials or private keys (or are absent).",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-102",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: update_admin_password.php references/returns 'test_password' field (value redacted).",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-103",
+      "execution_status": "Passed",
+      "actual_result": "Static check: no hash returned in JSON.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-106",
+      "execution_status": "Passed",
+      "actual_result": "Static check: zero .sql dump files found in root Apache webroot.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-122",
+      "execution_status": "Passed",
+      "actual_result": "Static check: reset_password.php hashes updated password via password_hash().",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-222",
+      "execution_status": "Passed",
+      "actual_result": "Static check: studyMaterialsService.ts enforces URL protocol allowlist via getSafeStudyMaterialDownloadUrl().",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-224",
+      "execution_status": "Passed",
+      "actual_result": "Static check: zero dangerouslySetInnerHTML, eval(), or innerHTML sinks across learnify-web/src/*.tsx.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-223",
+      "execution_status": "Passed",
+      "actual_result": "Positive control: list_users.php uses htmlspecialchars() when rendering HTML table output.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-225",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: get_my_subjects.php enables ini_set('display_errors', 1).",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-226",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: config.php exposes raw DB/exception error text on line(s) [36].",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-227",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: add_user.php exposes raw DB/exception error text on line(s) [90, 120, 137].",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-228",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: update_user.php exposes raw DB/exception error text on line(s) [26].",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-229",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: delete_user.php exposes raw DB/exception error text on line(s) [17].",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-230",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: add_announcement.php exposes raw DB/exception error text on line(s) [52].",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-231",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: add_event.php exposes raw DB/exception error text on line(s) [47].",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-232",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: add_fee.php exposes raw DB/exception error text on line(s) [45].",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-235",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: get_staff_notifications.php exposes raw DB/exception error text on line(s) [22].",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-236",
+      "execution_status": "Passed",
+      "actual_result": "Static check: no raw DB error string returned in JSON inside get_student_notifications.php.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-237",
+      "execution_status": "Passed",
+      "actual_result": "Static check: no raw DB error string returned in JSON inside get_student_subject_count.php.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-233",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: get_messages.php accepts ?debug parameter exposing query/diagnostics.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-234",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: raw DB error referenced in response code (get_messages=True, send_message=True).",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-238",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: send_message.php writes raw message content via error_log().",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-239",
+      "execution_status": "Passed",
+      "actual_result": "Static check: no email PII logging matched in add_user.php.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-243",
+      "execution_status": "Passed",
+      "actual_result": "Static check: no internal table/column names leaked in JSON.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-241",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: root .htaccess does not disable both directory listings (-Indexes) and ServerSignature.",
+      "evidence_reference": "testing/security/reports/security_static_summary.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-023",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: LoginActivity.java calls req.setDebug(true) (line 53).",
+      "evidence_reference": "testing/mobile/reports/mobile_static_audit.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-033",
+      "execution_status": "Failed",
+      "actual_result": "Static check: 0/3 dashboards clear SharedPreferences on logout (none).",
+      "evidence_reference": "testing/mobile/reports/mobile_static_audit.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-104",
+      "execution_status": "Passed",
+      "actual_result": "Static check: zero hardcoded API key/private key patterns matched in Android Java sources.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_audit.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-244",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: LoginActivity Toast/ApiClient Log.d exposes endpoint URL strings unconditionally.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_audit.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-245",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: AndroidManifest.xml sets android:allowBackup=\"true\".",
+      "evidence_reference": "testing/security/reports/android_manifest_audit.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-246",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: AndroidManifest.xml sets android:usesCleartextTraffic=\"true\".",
+      "evidence_reference": "testing/security/reports/android_manifest_audit.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-247",
+      "execution_status": "Failed",
+      "actual_result": "Static defect: network_security_config.xml sets cleartextTrafficPermitted=\"true\" in base-config.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_audit.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    },
+    {
+      "test_case_id": "SEC-248",
+      "execution_status": "Passed",
+      "actual_result": "Positive control: network_security_config.xml trusts src=\"system\" CAs only.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_audit.json",
+      "remarks": "Read-only static source inspection (not dynamic staging verification)."
+    }
+  ]
+}

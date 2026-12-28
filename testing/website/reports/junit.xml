@@ -1,0 +1,688 @@
+<testsuites id="" name="" tests="298" failures="1" skipped="2" errors="0" time="105.543633">
+<testsuite name="admin-ops-profile-ext.spec.ts" timestamp="2026-12-27T18:22:44.219Z" hostname="chromium" tests="53" failures="0" skipped="0" time="71.536" errors="0">
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-092: Empty announcements list renders empty state" classname="admin-ops-profile-ext.spec.ts" time="1.169">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-093: Invalid announcements payload shows error message" classname="admin-ops-profile-ext.spec.ts" time="1.166">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-094: Announcements HTTP 500 shows error and retry option" classname="admin-ops-profile-ext.spec.ts" time="1.225">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-095: Empty announcement title blocks submission" classname="admin-ops-profile-ext.spec.ts" time="1.241">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-096: Empty announcement message blocks submission" classname="admin-ops-profile-ext.spec.ts" time="1.479">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-097: Creating immediate announcement sends is_scheduled=0" classname="admin-ops-profile-ext.spec.ts" time="1.507">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-098: Creating announcement targeted to Student" classname="admin-ops-profile-ext.spec.ts" time="1.855">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-099: Creating announcement targeted to Staff" classname="admin-ops-profile-ext.spec.ts" time="1.475">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-100: Enabling schedule toggle shows date/time input" classname="admin-ops-profile-ext.spec.ts" time="0.997">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-101: Scheduled submission requires valid scheduled_at value" classname="admin-ops-profile-ext.spec.ts" time="1.15">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-102: Scheduled announcement sends is_scheduled=1 and formatted timestamp" classname="admin-ops-profile-ext.spec.ts" time="1.229">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-103: Server success=false displays error and keeps draft" classname="admin-ops-profile-ext.spec.ts" time="1.938">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-104: HTTP 500 during announcement submit re-enables button" classname="admin-ops-profile-ext.spec.ts" time="1.533">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-105: Submit button disables during in-flight announcement request" classname="admin-ops-profile-ext.spec.ts" time="1.37">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-106: Long multi-line announcement text wraps cleanly" classname="admin-ops-profile-ext.spec.ts" time="1.901">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-107: Scheduled badge displays on rows with is_scheduled=1" classname="admin-ops-profile-ext.spec.ts" time="0.82">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-110: Event and Holiday rows render distinct visual badges" classname="admin-ops-profile-ext.spec.ts" time="0.772">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-111: Empty events list shows clean empty state" classname="admin-ops-profile-ext.spec.ts" time="0.743">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-112: Invalid events payload shows validation error" classname="admin-ops-profile-ext.spec.ts" time="1.494">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-113: get_events HTTP 500 surfaces alert with Retry" classname="admin-ops-profile-ext.spec.ts" time="1.492">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-114: Add event blocked when title empty" classname="admin-ops-profile-ext.spec.ts" time="1.281">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-115: Add event blocked when event_date empty" classname="admin-ops-profile-ext.spec.ts" time="1.532">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-116: Creating Event sends type=Event and refreshes list" classname="admin-ops-profile-ext.spec.ts" time="1.672">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-117: Creating Holiday sends type=Holiday and refreshes list" classname="admin-ops-profile-ext.spec.ts" time="1.678">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-118: Optional event description blank succeeds" classname="admin-ops-profile-ext.spec.ts" time="1.598">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-119: created_by uses signed-in Admin session userId (not hardcoded 1)" classname="admin-ops-profile-ext.spec.ts" time="1.555">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-120: Event server success=false keeps form open with message" classname="admin-ops-profile-ext.spec.ts" time="1.793">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-121: Event network error re-enables submit button" classname="admin-ops-profile-ext.spec.ts" time="1.588">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-122: Duplicate click blocked while submitting event" classname="admin-ops-profile-ext.spec.ts" time="2.235">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-123: Calendar date filter narrows events list accurately" classname="admin-ops-profile-ext.spec.ts" time="1.48">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-124: HTML tags inside event title/description render escaped" classname="admin-ops-profile-ext.spec.ts" time="0.983">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-126: Fee status filter requests Paid records" classname="admin-ops-profile-ext.spec.ts" time="0.888">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-127: Fee status filter requests Pending records" classname="admin-ops-profile-ext.spec.ts" time="0.97">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-128: Empty fees list renders empty state" classname="admin-ops-profile-ext.spec.ts" time="0.965">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-129: Invalid fees payload handled gracefully" classname="admin-ops-profile-ext.spec.ts" time="0.827">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-130: Fees HTTP 500 displays error with Retry" classname="admin-ops-profile-ext.spec.ts" time="0.951">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-131: Add fee blocked when student name missing" classname="admin-ops-profile-ext.spec.ts" time="1.5">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-132: Add fee rejects non-numeric total/pending values" classname="admin-ops-profile-ext.spec.ts" time="1.522">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-133: Add fee rejects negative amounts" classname="admin-ops-profile-ext.spec.ts" time="1.439">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-134: pending &gt; total validation shows error" classname="admin-ops-profile-ext.spec.ts" time="1.347">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-135: Valid fee submission posts to add_fee.php and refreshes" classname="admin-ops-profile-ext.spec.ts" time="1.9">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-136: Adding Paid fee (pending=0) displays Paid status" classname="admin-ops-profile-ext.spec.ts" time="1.415">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-137: Fee server failure preserves form inputs and shows error" classname="admin-ops-profile-ext.spec.ts" time="1.36">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-138: HTTP 500 on add_fee re-enables submit button" classname="admin-ops-profile-ext.spec.ts" time="1.518">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-139: No Edit/Pay/Delete buttons are exposed on fees page" classname="admin-ops-profile-ext.spec.ts" time="1.053">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-140: Fee table displays cleanly on mobile width (390px)" classname="admin-ops-profile-ext.spec.ts" time="0.952">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-141: AdminProfilePage loads signed-in admin via get_user_profile.php" classname="admin-ops-profile-ext.spec.ts" time="1.125">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-143: Missing admin profile response displays error cleanly" classname="admin-ops-profile-ext.spec.ts" time="1.134">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-144: Admin profile HTTP 500 displays alert and Retry" classname="admin-ops-profile-ext.spec.ts" time="1.16">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-145: Password field is never rendered in AdminProfilePage" classname="admin-ops-profile-ext.spec.ts" time="1.351">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-146: AdminProfilePage is strictly read-only (no edit/save buttons)" classname="admin-ops-profile-ext.spec.ts" time="1.549">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-147: Stale session (User not found) displays error alert on AdminProfilePage" classname="admin-ops-profile-ext.spec.ts" time="1.278">
+</testcase>
+<testcase name="Admin Announcements, Events, Fees &amp; Profile Extended (WEB-092..WEB-148) › WEB-148: Sign-out from Admin workspace clears session and redirects" classname="admin-ops-profile-ext.spec.ts" time="1.381">
+</testcase>
+</testsuite>
+<testsuite name="admin-overview-users-ext.spec.ts" timestamp="2026-12-27T18:22:44.219Z" hostname="chromium" tests="40" failures="0" skipped="0" time="58.183" errors="0">
+<testcase name="Admin Overview Extended (WEB-050..WEB-062) › WEB-050: AdminHomePage dispatches all 7 dashboard API calls" classname="admin-overview-users-ext.spec.ts" time="1.15">
+</testcase>
+<testcase name="Admin Overview Extended (WEB-050..WEB-062) › WEB-051: recent announcements section displays latest records" classname="admin-overview-users-ext.spec.ts" time="1.053">
+</testcase>
+<testcase name="Admin Overview Extended (WEB-050..WEB-062) › WEB-052: upcoming events section displays event dates and types" classname="admin-overview-users-ext.spec.ts" time="1.321">
+</testcase>
+<testcase name="Admin Overview Extended (WEB-050..WEB-062) › WEB-053: failure of get_total_students surfaces error alert with Retry (fail-fast Promise.all)" classname="admin-overview-users-ext.spec.ts" time="1.167">
+</testcase>
+<testcase name="Admin Overview Extended (WEB-050..WEB-062) › WEB-054: invalid non-array get_users response triggers error alert" classname="admin-overview-users-ext.spec.ts" time="1.036">
+</testcase>
+<testcase name="Admin Overview Extended (WEB-050..WEB-062) › WEB-055: invalid non-array get_announcements response triggers error alert" classname="admin-overview-users-ext.spec.ts" time="1.212">
+</testcase>
+<testcase name="Admin Overview Extended (WEB-050..WEB-062) › WEB-056: invalid non-array get_events response triggers error alert" classname="admin-overview-users-ext.spec.ts" time="1.738">
+</testcase>
+<testcase name="Admin Overview Extended (WEB-050..WEB-062) › WEB-057: loading state renders before parallel promises settle" classname="admin-overview-users-ext.spec.ts" time="1.326">
+</testcase>
+<testcase name="Admin Overview Extended (WEB-050..WEB-062) › WEB-058: quick navigation links route to Admin pages" classname="admin-overview-users-ext.spec.ts" time="1.265">
+</testcase>
+<testcase name="Admin Overview Extended (WEB-050..WEB-062) › WEB-059: HTTP 500 on get_overall_attendance surfaces error alert with Retry" classname="admin-overview-users-ext.spec.ts" time="1.429">
+</testcase>
+<testcase name="Admin Overview Extended (WEB-050..WEB-062) › WEB-060: 0 students / 0 staff / 0 events render 0 accurately" classname="admin-overview-users-ext.spec.ts" time="1.278">
+</testcase>
+<testcase name="Admin Overview Extended (WEB-050..WEB-062) › WEB-061: navigating away during load causes no uncaught errors" classname="admin-overview-users-ext.spec.ts" time="1.539">
+</testcase>
+<testcase name="Admin Overview Extended (WEB-050..WEB-062) › WEB-062: 4 KPI cards stack cleanly on 390px mobile width" classname="admin-overview-users-ext.spec.ts" time="1.004">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-064: role filter narrows directory to Students only" classname="admin-overview-users-ext.spec.ts" time="1.285">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-065: role filter narrows directory to Staff only" classname="admin-overview-users-ext.spec.ts" time="1.642">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-066: search filters users by full name or email" classname="admin-overview-users-ext.spec.ts" time="1.444">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-067: empty search result displays empty state message" classname="admin-overview-users-ext.spec.ts" time="1.64">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-068: empty user array renders empty directory cleanly" classname="admin-overview-users-ext.spec.ts" time="1.458">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-069: get_users HTTP 500 displays error alert and retry" classname="admin-overview-users-ext.spec.ts" time="1.217">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-070: opening Create User form renders clean form fields" classname="admin-overview-users-ext.spec.ts" time="1.448">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-071: selecting Student role shows class_name field" classname="admin-overview-users-ext.spec.ts" time="1.58">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-072: selecting Staff role shows subject field" classname="admin-overview-users-ext.spec.ts" time="1.537">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-073: create user blocked when required fields missing" classname="admin-overview-users-ext.spec.ts" time="1.393">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-074: create user validates email format" classname="admin-overview-users-ext.spec.ts" time="1.795">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-075: create user form handles password input securely" classname="admin-overview-users-ext.spec.ts" time="1.579">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-076: creating a valid Student sends POST /api/add_user.php (mocked)" classname="admin-overview-users-ext.spec.ts" time="1.848">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-077: creating a valid Staff role payload (mocked)" classname="admin-overview-users-ext.spec.ts" time="1.946">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-078: add_user success=false displays server message" classname="admin-overview-users-ext.spec.ts" time="1.991">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-079: add_user HTTP 500 surfaces readable error" classname="admin-overview-users-ext.spec.ts" time="2.004">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-080: opening Edit dialog pre-populates user details" classname="admin-overview-users-ext.spec.ts" time="1.578">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-081: saving Edit sends POST /api/update_user.php (mocked)" classname="admin-overview-users-ext.spec.ts" time="1.805">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-082: Edit blocks empty full_name submission" classname="admin-overview-users-ext.spec.ts" time="1.727">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-083: Edit failure keeps dialog open with error" classname="admin-overview-users-ext.spec.ts" time="1.708">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-084: Edit close button discards modifications" classname="admin-overview-users-ext.spec.ts" time="1.719">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-085: Delete confirmation Cancel aborts POST /api/delete_user.php" classname="admin-overview-users-ext.spec.ts" time="1.207">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-086: confirming Delete calls POST /api/delete_user.php (mocked)" classname="admin-overview-users-ext.spec.ts" time="1.223">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-087: Delete failure keeps row and shows error" classname="admin-overview-users-ext.spec.ts" time="1.164">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-088: null optional fields render cleanly without literal null" classname="admin-overview-users-ext.spec.ts" time="1.256">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-089: Retry reloads directory from backend after error" classname="admin-overview-users-ext.spec.ts" time="1.184">
+</testcase>
+<testcase name="Admin Users Extended (WEB-064..WEB-090) › WEB-090: AdminUsersPage usable at 390px mobile width" classname="admin-overview-users-ext.spec.ts" time="1.287">
+</testcase>
+</testsuite>
+<testsuite name="admin.spec.ts" timestamp="2026-12-27T18:22:44.219Z" hostname="chromium" tests="6" failures="0" skipped="0" time="6.394" errors="0">
+<testcase name="Admin Workspace (WEB-049..WEB-148) › WEB-049: Admin overview renders KPI StatCards from API" classname="admin.spec.ts" time="0.993">
+</testcase>
+<testcase name="Admin Workspace (WEB-049..WEB-148) › WEB-063: Admin users directory renders mocked rows" classname="admin.spec.ts" time="1.032">
+</testcase>
+<testcase name="Admin Workspace (WEB-049..WEB-148) › WEB-091 &amp; WEB-108: Announcements load and escape XSS probes" classname="admin.spec.ts" time="1.108">
+</testcase>
+<testcase name="Admin Workspace (WEB-049..WEB-148) › WEB-109: AdminEventsPage displays mocked Event and Holiday records" classname="admin.spec.ts" time="1.035">
+</testcase>
+<testcase name="Admin Workspace (WEB-049..WEB-148) › WEB-125: AdminFeesPage displays mocked fee rows without edit/delete actions" classname="admin.spec.ts" time="1.055">
+</testcase>
+<testcase name="Admin Workspace (WEB-049..WEB-148) › WEB-142: AdminProfilePage rejects mismatched account payload" classname="admin.spec.ts" time="1.171">
+</testcase>
+</testsuite>
+<testsuite name="auth-nav-extended.spec.ts" timestamp="2026-12-27T18:22:44.219Z" hostname="chromium" tests="28" failures="1" skipped="0" time="49.835" errors="0">
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-006: unknown route redirects unauthenticated visitor to /login" classname="auth-nav-extended.spec.ts" time="1.123">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-007: unauthenticated /admin/users redirects to /login preserving state" classname="auth-nav-extended.spec.ts" time="0.783">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-010: invalid role segment /super/overview redirects safely" classname="auth-nav-extended.spec.ts" time="1.015">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-011: unknown admin page redirects to /admin/overview" classname="auth-nav-extended.spec.ts" time="0.984">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-014: signOut clears localStorage learnify_session" classname="auth-nav-extended.spec.ts" time="1.029">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-015: LoginPage renders email, password, role selector and Sign in button" classname="auth-nav-extended.spec.ts" time="1.23">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-017: clicking Administrator and Staff toggles aria-pressed" classname="auth-nav-extended.spec.ts" time="1.671">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-019: HTML5 required attribute blocks empty login submission" classname="auth-nav-extended.spec.ts" time="2.017">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-020: invalid email format fails native type=email validation" classname="auth-nav-extended.spec.ts" time="1.885">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-021: email input is trimmed before calling /api/login.php" classname="auth-nav-extended.spec.ts" time="1.675">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-022: Sign in button disables and shows Signing in… during request" classname="auth-nav-extended.spec.ts" time="3.88">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-023: valid Admin login persists session and opens /admin/overview" classname="auth-nav-extended.spec.ts" time="2.483">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-024: valid Staff login opens /staff/overview" classname="auth-nav-extended.spec.ts" time="2.079">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-025: valid Student login opens /student/overview" classname="auth-nav-extended.spec.ts" time="1.86">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-026: login honors safe deep-link location.state.from for matching role" classname="auth-nav-extended.spec.ts" time="12.869">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\auth-nav-extended-Routing--bca10-tate-from-for-matching-role-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\auth-nav-extended-Routing--bca10-tate-from-for-matching-role-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\auth-nav-extended-Routing--bca10-tate-from-for-matching-role-chromium\error-context.md]]
+
+[[ATTACHMENT|..\test-results\auth-nav-extended-Routing--bca10-tate-from-for-matching-role-chromium\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(page).toHaveURL(expected) failed" type="expect.toHaveURL">
+<![CDATA[  [chromium] › auth-nav-extended.spec.ts:163:3 › Routing, Login & AppShell Extended (WEB-006..WEB-047) › WEB-026: login honors safe deep-link location.state.from for matching role 
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /\/admin\/users$/
+    Received string:  "http://127.0.0.1:4173/admin/overview"
+    Timeout: 10000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 10000ms
+        23 × locator resolved to <html lang="en">…</html>
+           - unexpected value "http://127.0.0.1:4173/admin/overview"
+
+
+      168 |     const login = new LoginPage(page);
+      169 |     await login.signIn('qa.admin@example.test', 'placeholder', 'Administrator');
+    > 170 |     await expect(page).toHaveURL(/\/admin\/users$/);
+          |                        ^
+      171 |   });
+      172 |
+      173 |   test('WEB-027: login ignores cross-role location.state.from destination', async ({ page, mockJson }) => {
+        at C:\xampp\htdocs\Learnify\testing\website\tests\auth-nav-extended.spec.ts:170:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\auth-nav-extended-Routing--bca10-tate-from-for-matching-role-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\auth-nav-extended-Routing--bca10-tate-from-for-matching-role-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\auth-nav-extended-Routing--bca10-tate-from-for-matching-role-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\auth-nav-extended-Routing--bca10-tate-from-for-matching-role-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\auth-nav-extended-Routing--bca10-tate-from-for-matching-role-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-027: login ignores cross-role location.state.from destination" classname="auth-nav-extended.spec.ts" time="1.265">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-028: login status=false renders role=alert error message" classname="auth-nav-extended.spec.ts" time="1.298">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-030: invalid login payload with non-numeric user_id rejected cleanly" classname="auth-nav-extended.spec.ts" time="1.307">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-031: login HTTP 500 surfaces readable alert and re-enables button" classname="auth-nav-extended.spec.ts" time="1.27">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-032: Forgot password link opens /reset-password" classname="auth-nav-extended.spec.ts" time="0.975">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-038: active sidebar route receives distinct white active styling" classname="auth-nav-extended.spec.ts" time="0.876">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-039: desktop viewport (1440x900) renders persistent sidebar" classname="auth-nav-extended.spec.ts" time="1.002">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-040: tablet viewport (768x1024) exposes mobile menu toggle cleanly" classname="auth-nav-extended.spec.ts" time="0.884">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-042: Tab traverses email, password, and role controls cleanly" classname="auth-nav-extended.spec.ts" time="0.769">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-043: decorative icons inside Brand/buttons use aria-hidden" classname="auth-nav-extended.spec.ts" time="0.799">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-045: loading status and alert banners expose ARIA roles" classname="auth-nav-extended.spec.ts" time="0.862">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-046: EmptyState renders cleanly when announcements return empty array" classname="auth-nav-extended.spec.ts" time="0.826">
+</testcase>
+<testcase name="Routing, Login &amp; AppShell Extended (WEB-006..WEB-047) › WEB-047: browser Back and Forward move cleanly between Admin pages" classname="auth-nav-extended.spec.ts" time="1.119">
+</testcase>
+</testsuite>
+<testsuite name="auth.spec.ts" timestamp="2026-12-27T18:22:44.219Z" hostname="chromium" tests="14" failures="0" skipped="0" time="12.207" errors="0">
+<testcase name="Authentication &amp; Route Guards (WEB-001..WEB-034) › WEB-001: unauthenticated root redirects to /login" classname="auth.spec.ts" time="0.846">
+</testcase>
+<testcase name="Authentication &amp; Route Guards (WEB-001..WEB-034) › WEB-002: signed-in Admin root redirects to /admin/overview" classname="auth.spec.ts" time="0.79">
+</testcase>
+<testcase name="Authentication &amp; Route Guards (WEB-001..WEB-034) › WEB-003: signed-in Staff root redirects to /staff/overview" classname="auth.spec.ts" time="0.984">
+</testcase>
+<testcase name="Authentication &amp; Route Guards (WEB-001..WEB-034) › WEB-004: signed-in Student root redirects to /student/overview" classname="auth.spec.ts" time="0.981">
+</testcase>
+<testcase name="Authentication &amp; Route Guards (WEB-001..WEB-034) › WEB-005: visiting /login while signed in redirects back to overview" classname="auth.spec.ts" time="0.877">
+</testcase>
+<testcase name="Authentication &amp; Route Guards (WEB-001..WEB-034) › WEB-008: Student cannot navigate to /admin/overview" classname="auth.spec.ts" time="1">
+</testcase>
+<testcase name="Authentication &amp; Route Guards (WEB-001..WEB-034) › WEB-009: Staff cannot navigate to /student/quiz" classname="auth.spec.ts" time="0.913">
+</testcase>
+<testcase name="Authentication &amp; Route Guards (WEB-001..WEB-034) › WEB-012: corrupted localStorage session displays recovery notice" classname="auth.spec.ts" time="0.789">
+</testcase>
+<testcase name="Authentication &amp; Route Guards (WEB-001..WEB-034) › WEB-013: negative user_id in localStorage triggers invalid session notice" classname="auth.spec.ts" time="0.723">
+</testcase>
+<testcase name="Authentication &amp; Route Guards (WEB-001..WEB-034) › WEB-016: Student role button defaults to aria-pressed=true" classname="auth.spec.ts" time="0.82">
+</testcase>
+<testcase name="Authentication &amp; Route Guards (WEB-001..WEB-034) › WEB-018: password visibility toggle flips input type" classname="auth.spec.ts" time="0.934">
+</testcase>
+<testcase name="Authentication &amp; Route Guards (WEB-001..WEB-034) › WEB-029: mismatched login role response is rejected safely" classname="auth.spec.ts" time="0.936">
+</testcase>
+<testcase name="Authentication &amp; Route Guards (WEB-001..WEB-034) › WEB-033: ResetPasswordPage refuses insecure email-only reset" classname="auth.spec.ts" time="0.8">
+</testcase>
+<testcase name="Authentication &amp; Route Guards (WEB-001..WEB-034) › WEB-034: Back to sign in returns to /login" classname="auth.spec.ts" time="0.814">
+</testcase>
+</testsuite>
+<testsuite name="chat-and-crossbrowser-ext.spec.ts" timestamp="2026-12-27T18:22:44.219Z" hostname="chromium" tests="18" failures="0" skipped="2" time="14.722" errors="0">
+<testcase name="Community Chat Extended (WEB-279..WEB-292) › WEB-279: Staff /staff/messages pre-validates Staff profile before polling" classname="chat-and-crossbrowser-ext.spec.ts" time="0.902">
+</testcase>
+<testcase name="Community Chat Extended (WEB-279..WEB-292) › WEB-280: Student /student/community pre-validates Student profile before polling" classname="chat-and-crossbrowser-ext.spec.ts" time="0.871">
+</testcase>
+<testcase name="Community Chat Extended (WEB-279..WEB-292) › WEB-282: Own messages align right (You) and opposite role left" classname="chat-and-crossbrowser-ext.spec.ts" time="0.825">
+</testcase>
+<testcase name="Community Chat Extended (WEB-279..WEB-292) › WEB-283: Automatic polling repeats every 4 seconds while open" classname="chat-and-crossbrowser-ext.spec.ts" time="0.967">
+</testcase>
+<testcase name="Community Chat Extended (WEB-279..WEB-292) › WEB-284: Automatic polling stops after POLL_FAILURE_LIMIT = 6 failures" classname="chat-and-crossbrowser-ext.spec.ts" time="1.643">
+</testcase>
+<testcase name="Community Chat Extended (WEB-279..WEB-292) › WEB-285: Manual Refresh restarts polling after failure stop" classname="chat-and-crossbrowser-ext.spec.ts" time="1.658">
+</testcase>
+<testcase name="Community Chat Extended (WEB-279..WEB-292) › WEB-288: Valid Send posts to opposite role and appends returned message" classname="chat-and-crossbrowser-ext.spec.ts" time="0.865">
+</testcase>
+<testcase name="Community Chat Extended (WEB-279..WEB-292) › WEB-289: Send error does NOT auto-retry and displays manual refresh guidance" classname="chat-and-crossbrowser-ext.spec.ts" time="1.285">
+</testcase>
+<testcase name="Community Chat Extended (WEB-279..WEB-292) › WEB-290: Leaving page aborts active fetch and clears timeout cleanly" classname="chat-and-crossbrowser-ext.spec.ts" time="1.577">
+</testcase>
+<testcase name="Community Chat Extended (WEB-279..WEB-292) › WEB-292: Auto-scroll brings newest message into view" classname="chat-and-crossbrowser-ext.spec.ts" time="2.071">
+</testcase>
+<testcase name="Cross-Browser &amp; Build Checks (WEB-293..WEB-300) › WEB-293: Login + Admin Overview smoke pass on Chromium" classname="chat-and-crossbrowser-ext.spec.ts" time="0.886">
+</testcase>
+<testcase name="Cross-Browser &amp; Build Checks (WEB-293..WEB-300) › WEB-294: Login + Student Overview smoke pass on Firefox" classname="chat-and-crossbrowser-ext.spec.ts">
+<properties>
+<property name="skip" value="Firefox browser binary not installed/selected in this Chromium-only run.">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Cross-Browser &amp; Build Checks (WEB-293..WEB-300) › WEB-295: Login + Community Chat smoke pass on WebKit" classname="chat-and-crossbrowser-ext.spec.ts">
+<properties>
+<property name="skip" value="WebKit browser binary not installed/selected in this Chromium-only run.">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Cross-Browser &amp; Build Checks (WEB-293..WEB-300) › WEB-296: Vite dev proxy rewrites /api/ping.php to /Learnify/ping.php" classname="chat-and-crossbrowser-ext.spec.ts" time="0.002">
+</testcase>
+<testcase name="Cross-Browser &amp; Build Checks (WEB-293..WEB-300) › WEB-297: Production build output dist/index.html exists" classname="chat-and-crossbrowser-ext.spec.ts" time="0.006">
+</testcase>
+<testcase name="Cross-Browser &amp; Build Checks (WEB-293..WEB-300) › WEB-298: Production dist/ bundle contains zero DB credentials or secrets" classname="chat-and-crossbrowser-ext.spec.ts" time="0.01">
+</testcase>
+<testcase name="Cross-Browser &amp; Build Checks (WEB-293..WEB-300) › WEB-299: Hard reload on nested SPA route /admin/users resolves index.html" classname="chat-and-crossbrowser-ext.spec.ts" time="1.151">
+</testcase>
+<testcase name="Cross-Browser &amp; Build Checks (WEB-293..WEB-300) › WEB-300: Axios baseURL uses VITE_API_BASE_URL without hardcoded credentials" classname="chat-and-crossbrowser-ext.spec.ts" time="0.002">
+</testcase>
+</testsuite>
+<testsuite name="community-chat.spec.ts" timestamp="2026-12-27T18:22:44.219Z" hostname="chromium" tests="3" failures="0" skipped="0" time="3.122" errors="0">
+<testcase name="Shared Community Chat (WEB-279..WEB-292) › WEB-281 &amp; WEB-291: deduplicates IDs and escapes XSS probes safely" classname="community-chat.spec.ts" time="1.003">
+</testcase>
+<testcase name="Shared Community Chat (WEB-279..WEB-292) › WEB-287: whitespace-only draft keeps Send button disabled" classname="community-chat.spec.ts" time="0.825">
+</testcase>
+<testcase name="Shared Community Chat (WEB-279..WEB-292) › WEB-286: stale session (&quot;User not found&quot;) disables composer" classname="community-chat.spec.ts" time="1.294">
+</testcase>
+</testsuite>
+<testsuite name="navigation-and-a11y.spec.ts" timestamp="2026-12-27T18:22:44.219Z" hostname="chromium" tests="6" failures="0" skipped="0" time="5.446" errors="0">
+<testcase name="AppShell, Navigation, Responsive &amp; Accessibility (WEB-035..WEB-048) › WEB-035: Admin sidebar renders 6 navigation links" classname="navigation-and-a11y.spec.ts" time="1.065">
+</testcase>
+<testcase name="AppShell, Navigation, Responsive &amp; Accessibility (WEB-035..WEB-048) › WEB-036: Staff sidebar renders 6 navigation links" classname="navigation-and-a11y.spec.ts" time="0.98">
+</testcase>
+<testcase name="AppShell, Navigation, Responsive &amp; Accessibility (WEB-035..WEB-048) › WEB-037: Student sidebar renders 8 navigation links" classname="navigation-and-a11y.spec.ts" time="1.183">
+</testcase>
+<testcase name="AppShell, Navigation, Responsive &amp; Accessibility (WEB-035..WEB-048) › WEB-041: mobile viewport (390x844) renders without horizontal overflow" classname="navigation-and-a11y.spec.ts" time="0.703">
+</testcase>
+<testcase name="AppShell, Navigation, Responsive &amp; Accessibility (WEB-035..WEB-048) › WEB-044: login page has single h1 and accessible form labels" classname="navigation-and-a11y.spec.ts" time="0.837">
+</testcase>
+<testcase name="AppShell, Navigation, Responsive &amp; Accessibility (WEB-035..WEB-048) › WEB-048: zero uncaught pageerrors during login load" classname="navigation-and-a11y.spec.ts" time="0.678">
+</testcase>
+</testsuite>
+<testsuite name="staff-extended.spec.ts" timestamp="2026-12-27T18:22:44.219Z" hostname="chromium" tests="58" failures="0" skipped="0" time="79.007" errors="0">
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-150: Invalid count response renders safe warning alert" classname="staff-extended.spec.ts" time="1.025">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-151: HTTP 500 on get_total_students degrades cleanly" classname="staff-extended.spec.ts" time="0.99">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-152: Quick links route to Attendance, Materials, Notifications, Messages" classname="staff-extended.spec.ts" time="1.436">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-153: Staff workspace uses emerald accent styling consistently" classname="staff-extended.spec.ts" time="1.013">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-155: Falls back to get_user_profile.php when get_staff_profile fails" classname="staff-extended.spec.ts" time="1.349">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-156: Fallback rejects non-Staff role account" classname="staff-extended.spec.ts" time="1.225">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-157: Both staff profile endpoints failing shows error alert" classname="staff-extended.spec.ts" time="1.154">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-158: Password never exposed on StaffProfilePage" classname="staff-extended.spec.ts" time="1.119">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-159: StaffProfilePage is strictly read-only" classname="staff-extended.spec.ts" time="1.293">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-160: Missing optional fields render safe placeholders" classname="staff-extended.spec.ts" time="1.176">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-162: Selecting class loads matching student roster" classname="staff-extended.spec.ts" time="1.173">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-163: Selecting date fetches saved marks via get_class_attendance.php" classname="staff-extended.spec.ts" time="1.107">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-164: Toggling student P -&gt; A updates Present/Absent summary counts" classname="staff-extended.spec.ts" time="1.522">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-165: Individual Present/Absent toggle buttons reflect aria-pressed state" classname="staff-extended.spec.ts" time="1.308">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-166: Submitting without class or empty roster is blocked" classname="staff-extended.spec.ts" time="1.091">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-167: Submitting attendance sends staff_id, class_name, attendance_date, attendance[]" classname="staff-extended.spec.ts" time="2.066">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-168: Submit confirmation displays saved summary" classname="staff-extended.spec.ts" time="1.411">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-169: Invalid attendance list shape handled cleanly" classname="staff-extended.spec.ts" time="1.281">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-170: Invalid students list shape handled cleanly" classname="staff-extended.spec.ts" time="1.222">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-171: get_class_attendance HTTP 500 degrades without crashing page" classname="staff-extended.spec.ts" time="1.423">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-172: submit_attendance HTTP 500 preserves marked statuses for retry" classname="staff-extended.spec.ts" time="1.563">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-173: submit_attendance success=false surfaces backend message" classname="staff-extended.spec.ts" time="1.521">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-174: Switching class reloads roster and resets prior unsaved edits" classname="staff-extended.spec.ts" time="1.872">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-175: Switching date reloads marks for same class" classname="staff-extended.spec.ts" time="1.276">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-176: Stale/invalid Staff session blocks attendance submission" classname="staff-extended.spec.ts" time="1.372">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-177: Search within roster preserves marks" classname="staff-extended.spec.ts" time="1.432">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-178: Retrying saved attendance reloads server marks" classname="staff-extended.spec.ts" time="1.311">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-179: P/A normalization handles present/absent lowercase server rows" classname="staff-extended.spec.ts" time="1.419">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-180: Attendance roster remains usable on 390px viewport" classname="staff-extended.spec.ts" time="0.849">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-181: StaffMaterialsPage loads class selector from Student class values" classname="staff-extended.spec.ts" time="1.156">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-182: Selecting class and loading lists materials" classname="staff-extended.spec.ts" time="1.274">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-183: Empty class materials renders empty state" classname="staff-extended.spec.ts" time="1.245">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-184: PDF upload blocked when title, subject, or file missing" classname="staff-extended.spec.ts" time="1.675">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-185: Non-PDF file selection rejected client-side" classname="staff-extended.spec.ts" time="1.388">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-186: Valid PDF upload sends multipart FormData with 5 fields" classname="staff-extended.spec.ts" time="1.438">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-187: Successful upload resets form inputs and refreshes list" classname="staff-extended.spec.ts" time="1.988">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-188: Upload server failure keeps fields and shows error" classname="staff-extended.spec.ts" time="1.498">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-189: Upload HTTP 500 re-enables button cleanly" classname="staff-extended.spec.ts" time="1.919">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-190: Download link uses safe target=_blank rel=noreferrer attributes" classname="staff-extended.spec.ts" time="1.432">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-191: Clicking Delete asks confirmation; Cancel sends no request" classname="staff-extended.spec.ts" time="1.414">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-192: Confirming Delete sends material_id and refreshes" classname="staff-extended.spec.ts" time="1.695">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-193: Delete failure displays error and retains row" classname="staff-extended.spec.ts" time="1.612">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-194: Invalid materials list shape triggers error banner" classname="staff-extended.spec.ts" time="1.614">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-195: get_study_materials HTTP 500 shows error + Retry" classname="staff-extended.spec.ts" time="1.09">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-196: Invalid Staff profile disables class options safely" classname="staff-extended.spec.ts" time="1.493">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-197: Subject/title search narrows class materials cleanly" classname="staff-extended.spec.ts" time="1.342">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-198: Upload loading state prevents double submission" classname="staff-extended.spec.ts" time="2.007">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-199: Missing uploaded_at date formats gracefully" classname="staff-extended.spec.ts" time="1.15">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-200: Material cards and upload form stack cleanly on 390px" classname="staff-extended.spec.ts" time="1.749">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-201: Merged feed calls both get_staff_notifications and get_announcements" classname="staff-extended.spec.ts" time="1.02">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-203: Failure of get_staff_notifications still renders announcements + warning" classname="staff-extended.spec.ts" time="1.026">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-204: Failure of get_announcements still renders staff notifications + warning" classname="staff-extended.spec.ts" time="1.177">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-205: Both staff notification sources failing displays error state" classname="staff-extended.spec.ts" time="1.001">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-206: Search filters merged staff notifications by title or message" classname="staff-extended.spec.ts" time="1.349">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-207: Refresh button re-queries both staff notification sources" classname="staff-extended.spec.ts" time="1.381">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-208: Empty staff notification feed shows friendly empty state" classname="staff-extended.spec.ts" time="1.252">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-209: XSS payload inside staff notification body renders escaped" classname="staff-extended.spec.ts" time="1.201">
+</testcase>
+<testcase name="Staff Workspace Extended (WEB-150..WEB-210) › WEB-210: Staff notification cards wrap cleanly on mobile width" classname="staff-extended.spec.ts" time="1.422">
+</testcase>
+</testsuite>
+<testsuite name="staff.spec.ts" timestamp="2026-12-27T18:22:44.219Z" hostname="chromium" tests="4" failures="0" skipped="0" time="5.3" errors="0">
+<testcase name="Staff Workspace (WEB-149..WEB-210) › WEB-149: Staff overview loads student count" classname="staff.spec.ts" time="1.406">
+</testcase>
+<testcase name="Staff Workspace (WEB-149..WEB-210) › WEB-154: Staff profile loads read-only details" classname="staff.spec.ts" time="1.315">
+</testcase>
+<testcase name="Staff Workspace (WEB-149..WEB-210) › WEB-161: Staff attendance loads class options from student roster" classname="staff.spec.ts" time="1.325">
+</testcase>
+<testcase name="Staff Workspace (WEB-149..WEB-210) › WEB-202: Staff notifications deduplicate matching IDs across sources" classname="staff.spec.ts" time="1.254">
+</testcase>
+</testsuite>
+<testsuite name="student-extended.spec.ts" timestamp="2026-12-27T18:22:44.219Z" hostname="chromium" tests="62" failures="0" skipped="0" time="92.559" errors="0">
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-212: Invalid attendance percentage shows error warning" classname="student-extended.spec.ts" time="1.192">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-213: get_student_attendance HTTP 500 degrades cleanly" classname="student-extended.spec.ts" time="1.182">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-214: Quick links open My Classes, Materials, AI Quiz, Community" classname="student-extended.spec.ts" time="1.138">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-215: Student workspace violet theme displays cleanly" classname="student-extended.spec.ts" time="1.007">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-216: StudentProfilePage loads signed-in student via get_user_profile.php" classname="student-extended.spec.ts" time="1.289">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-217: StudentProfilePage rejects mismatched account or non-Student role" classname="student-extended.spec.ts" time="1.247">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-218: Missing student profile response displays error alert" classname="student-extended.spec.ts" time="1.16">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-219: Password never exposed on StudentProfilePage" classname="student-extended.spec.ts" time="1.322">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-220: StudentProfilePage is strictly read-only" classname="student-extended.spec.ts" time="1.227">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-221: Stale session (User not found) displays error on StudentProfilePage" classname="student-extended.spec.ts" time="0.985">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-222: Student profile HTTP 500 shows error and Retry" classname="student-extended.spec.ts" time="1.43">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-224: StudentClassesPage calls get_my_subjects.php?class_name=10-A" classname="student-extended.spec.ts" time="0.98">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-225: PHP syntax error response in get_my_subjects shows graceful error alert" classname="student-extended.spec.ts" time="1.222">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-226: Empty subjects list displays clean empty state" classname="student-extended.spec.ts" time="1.437">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-227: Missing class_name in student profile skips get_my_subjects call" classname="student-extended.spec.ts" time="1.462">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-228: Invalid subjects list payload handled safely" classname="student-extended.spec.ts" time="1.11">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-229: Stale session displays error on StudentClassesPage" classname="student-extended.spec.ts" time="1.366">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-230: Subject card shows teacher, schedule, and progress when present" classname="student-extended.spec.ts" time="1.209">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-231: Blank optional teacher/schedule degrade cleanly" classname="student-extended.spec.ts" time="1.045">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-232: Subject cards grid stacks cleanly on 390px width" classname="student-extended.spec.ts" time="1.756">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-233: StudentMaterialsPage sends class_name from profile" classname="student-extended.spec.ts" time="1.279">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-234: Matching class materials render with title, subject, download link" classname="student-extended.spec.ts" time="1.139">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-236: Stale session ID offers sign-out button" classname="student-extended.spec.ts" time="1.037">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-237: Empty class materials renders empty state" classname="student-extended.spec.ts" time="1.643">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-238: Search filters student class materials by title" classname="student-extended.spec.ts" time="1.442">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-239: Subject filter narrows class materials" classname="student-extended.spec.ts" time="1.486">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-240: Download link opens valid safe PDF URL" classname="student-extended.spec.ts" time="1.472">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-241: Missing class_name in profile skips materials API call" classname="student-extended.spec.ts" time="1.339">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-242: HTTP 500 on get_study_materials displays alert and Retry" classname="student-extended.spec.ts" time="1.349">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-243: Invalid student materials payload handled safely" classname="student-extended.spec.ts" time="1.37">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-244: Clearing search and filter restores all class materials" classname="student-extended.spec.ts" time="1.671">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-245: Refresh reloads student materials from backend" classname="student-extended.spec.ts" time="1.469">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-246: Student material cards stack cleanly on 390px viewport" classname="student-extended.spec.ts" time="1.246">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-247: StudentAnnouncementsPage calls get_announcements.php with Student role" classname="student-extended.spec.ts" time="1.157">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-248: Empty student announcements renders empty state" classname="student-extended.spec.ts" time="1.522">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-249: Student announcements HTTP 500 shows error alert and Retry" classname="student-extended.spec.ts" time="1.268">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-250: Search filters student announcements by keyword" classname="student-extended.spec.ts" time="1.461">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-251: XSS strings inside student announcements render as text" classname="student-extended.spec.ts" time="1.219">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-252: Merged feed calls get_student_notifications + get_announcements" classname="student-extended.spec.ts" time="1.693">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-253: Duplicate IDs across both student notification sources deduplicate" classname="student-extended.spec.ts" time="1.239">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-254: Failure of one student notification source shows warning and other source" classname="student-extended.spec.ts" time="1.203">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-255: Failure of both student notification sources renders error alert + Retry" classname="student-extended.spec.ts" time="1.183">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-256: Search filters merged student notifications accurately" classname="student-extended.spec.ts" time="1.366">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-257: Refresh re-queries both student notification sources" classname="student-extended.spec.ts" time="1.443">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-258: Empty student notifications feed shows clean empty state" classname="student-extended.spec.ts" time="1.265">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-259: StudentAiQuizPage fetches get_quiz_subjects and displays ai_ready state" classname="student-extended.spec.ts" time="1.369">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-260: Latest quiz attempt loads from get_latest_quiz_result.php" classname="student-extended.spec.ts" time="1.268">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-262: get_latest_quiz_result HTTP 500 surfaces readable alert" classname="student-extended.spec.ts" time="1.143">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-264: Invalid latest-attempt score&gt;100 rejected by validator" classname="student-extended.spec.ts" time="1.302">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-265: Django unreachable error from get_quiz_subjects displays alert" classname="student-extended.spec.ts" time="1.216">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-266: Difficulty selector supports Easy, Medium, and Hard" classname="student-extended.spec.ts" time="1.195">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-267: Starting quiz without subject is disabled/blocked" classname="student-extended.spec.ts" time="1.472">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-268: start_quiz POST sends subject and difficulty" classname="student-extended.spec.ts" time="1.241">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-270: start_quiz returning duplicate question IDs is rejected" classname="student-extended.spec.ts" time="1.376">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-271: start_quiz returning blank option text is rejected" classname="student-extended.spec.ts" time="1.642">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-272: Advancing without choosing an option is blocked" classname="student-extended.spec.ts" time="1.779">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-273: Navigating Q1..Q5 allows changing selected answer before submit" classname="student-extended.spec.ts" time="3.196">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-274: submit_quiz POST sends quiz_id, answers, student_id, subject" classname="student-extended.spec.ts" time="4.127">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-275: Quiz result view shows score, percentage, ai_used, and per-question review" classname="student-extended.spec.ts" time="3.323">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-276: submit_quiz with percentage &gt; 100 rejected cleanly" classname="student-extended.spec.ts" time="3.159">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-277: submit_quiz network error shows retry-safe alert without auto-retry" classname="student-extended.spec.ts" time="3.223">
+</testcase>
+<testcase name="Student Workspace Extended (WEB-212..WEB-278) › WEB-278: Empty subject catalog disables Start cleanly" classname="student-extended.spec.ts" time="1.801">
+</testcase>
+</testsuite>
+<testsuite name="student.spec.ts" timestamp="2026-12-27T18:22:44.219Z" hostname="chromium" tests="6" failures="0" skipped="0" time="9.399" errors="0">
+<testcase name="Student Workspace (WEB-211..WEB-278) › WEB-211: Student overview displays attendance percentage" classname="student.spec.ts" time="1.711">
+</testcase>
+<testcase name="Student Workspace (WEB-211..WEB-278) › WEB-223: StudentClassesPage never invokes write-on-GET get_my_class.php" classname="student.spec.ts" time="1.602">
+</testcase>
+<testcase name="Student Workspace (WEB-211..WEB-278) › WEB-235: StudentMaterialsPage exposes no delete button" classname="student.spec.ts" time="1.449">
+</testcase>
+<testcase name="Student Workspace (WEB-211..WEB-278) › WEB-261: StudentAiQuiz treats &quot;No attempts found&quot; as empty state" classname="student.spec.ts" time="1.501">
+</testcase>
+<testcase name="Student Workspace (WEB-211..WEB-278) › WEB-263: StudentAiQuiz rejects mismatched student_id in latest result" classname="student.spec.ts" time="1.644">
+</testcase>
+<testcase name="Student Workspace (WEB-211..WEB-278) › WEB-269: StudentQuizPlayer rejects start_quiz returning fewer than 5 questions" classname="student.spec.ts" time="1.492">
+</testcase>
+</testsuite>
+</testsuites>

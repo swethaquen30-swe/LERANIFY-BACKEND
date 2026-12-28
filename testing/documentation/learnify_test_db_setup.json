@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-28T08:49:58.206980+00:00",
+  "test_db": "learnify_test_db",
+  "prod_db": "learnify_db",
+  "tables_cloned": 24,
+  "prod_unchanged": true,
+  "test_db_counts": {
+    "classes": 1,
+    "quiz_question": 8,
+    "student_classes": 1,
+    "subjects": 3,
+    "users": 3
+  },
+  "synthetic_data_only": true,
+  "zero_production_passwords_copied": true
+}

@@ -1,0 +1,1785 @@
+{
+  "source": "static-security-deep-audit-and-blocked-batch8",
+  "mode": "read-only-static-verification-and-blocked",
+  "is_synthetic_fixture": false,
+  "generated_at": "2026-12-28T06:05:06.582732+00:00",
+  "count": 253,
+  "status_counts": {
+    "Failed": 140,
+    "Passed": 24,
+    "Blocked": 89
+  },
+  "results": [
+    {
+      "test_case_id": "SEC-001",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] login.php:15,41,58,88 enables debug=true via request body/query and leaks user enumeration reasons ('Email not found', 'Role does not match account', 'Password mismatch').",
+      "evidence_reference": "login.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-002",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] login.php:88-90 returns 'db_pw_preview' (first 12 chars of stored password/hash) in JSON response when debug=true.",
+      "evidence_reference": "login.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-004",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] login.php:18-24 checks $email === '' || $password === '' and returns status=false before querying DB.",
+      "evidence_reference": "login.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-005",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] login.php contains zero rate-limiting, IP throttling, or HTTP 429 enforcement after repeated failed attempts.",
+      "evidence_reference": "login.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-006",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] login.php contains zero account lockout or exponential backoff tracking.",
+      "evidence_reference": "login.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-007",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-008",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-009",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-010",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-012",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] login.php:13-14 calls trim($data['password']) without is_string() guard, allowing PHP TypeError/type juggling on JSON boolean/array inputs.",
+      "evidence_reference": "login.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-013",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-014",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-015",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-016",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] login.php enforces zero maximum password length check before password_verify()/md5() comparison (bcrypt DoS/long-input risk).",
+      "evidence_reference": "login.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-017",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] login.php:114-120 returns {status, message, role, user_id} only \u2014 issues zero signed session token, JWT, or HttpOnly session cookie (DEF-006).",
+      "evidence_reference": "login.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-018",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] login.php:15 checks !empty($_GET['debug']), allowing GET query parameter ?debug=1 to enable verbose debug responses.",
+      "evidence_reference": "login.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-019",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-020",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-021",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] login.php has zero $_SERVER['REQUEST_METHOD'] === 'POST' check; accepts GET/form fallback credentials.",
+      "evidence_reference": "login.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-022",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-024",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] add_user.php:11-19 checks empty($password) only \u2014 zero minimum password length or complexity policy.",
+      "evidence_reference": "add_user.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-026",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-027",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-028",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-029",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] learnify-web/src/services/authService.ts:15-19 posts only {email, password, role} to /login.php \u2014 no debug flag sent.",
+      "evidence_reference": "learnify-web/src/services/authService.ts",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-030",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-031",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-032",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] learnify-web/src/contexts/AuthContext.tsx:79-87 clears React session state and removes 'learnify_session' from localStorage immediately on signOut().",
+      "evidence_reference": "learnify-web/src/contexts/AuthContext.tsx",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-034",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] login.php:120 returns debug.db_role and (on failure with debug=true) db_pw_preview + is_bcrypt beyond user_id.",
+      "evidence_reference": "login.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-035",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] Zero PHP session_start() / JWT expiry / server-side inactivity timeout mechanism exists across all 50 PHP files (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-037",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] add_user.php has zero server-side auth/session/RBAC check (0/50 PHP files enforce auth middleware \u2014 DEF-006).",
+      "evidence_reference": "add_user.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-038",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_users.php has zero server-side auth/session/RBAC check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-039",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] update_user.php has zero server-side auth/session/RBAC check (DEF-006).",
+      "evidence_reference": "update_user.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-040",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] delete_user.php has zero server-side auth/session/RBAC check (DEF-006).",
+      "evidence_reference": "delete_user.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-041",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_user_profile.php has zero server-side auth/ownership check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-042",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_staff_profile.php has zero server-side auth/ownership check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-043",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] add_fee.php has zero server-side auth/RBAC check (DEF-006).",
+      "evidence_reference": "add_fee.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-044",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_fees.php has zero server-side auth/RBAC check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-045",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] add_event.php has zero server-side auth/RBAC check (DEF-006).",
+      "evidence_reference": "add_event.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-046",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_events.php has zero server-side auth policy (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-047",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] add_announcement.php has zero server-side auth/RBAC check (DEF-006).",
+      "evidence_reference": "add_announcement.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-048",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_announcements.php has zero server-side auth/role scoping check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-049",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_admin_dashboard_stats.php has zero server-side auth/Admin check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-050",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_total_students.php has zero server-side auth check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-051",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_total_staff.php has zero server-side auth check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-052",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_total_events.php has zero server-side auth check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-053",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_overall_attendance.php has zero server-side auth check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-054",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_student_attendance.php has zero server-side auth/ownership check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-055",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_students_for_attendance.php has zero server-side auth check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-056",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] submit_attendance.php has zero server-side auth/Staff RBAC check (DEF-006).",
+      "evidence_reference": "submit_attendance.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-057",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_class_attendance.php has zero server-side auth check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-058",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_attendance_by_date.php has zero server-side auth check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-059",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_attendance_summary.php has zero server-side auth check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-060",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] upload_study_material.php has zero server-side auth/Staff RBAC check (DEF-006).",
+      "evidence_reference": "upload_study_material.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-061",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_study_materials.php has zero server-side auth/class scoping check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-062",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] delete_study_material.php has zero server-side auth/Staff RBAC check (DEF-006).",
+      "evidence_reference": "delete_study_material.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-063",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_staff_notifications.php has zero server-side auth/ownership check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-064",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_student_notifications.php has zero server-side auth/ownership check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-065",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_messages.php has zero server-side auth/ownership check (DEF-006).",
+      "evidence_reference": "get_messages.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-066",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] send_message.php trusts client-supplied sender_id/sender_role with zero server-side auth (DEF-006).",
+      "evidence_reference": "send_message.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-067",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_my_class.php has zero server-side auth/ownership check (DEF-006).",
+      "evidence_reference": "get_my_class.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-068",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_my_subjects.php has zero server-side auth check (DEF-006).",
+      "evidence_reference": "get_my_subjects.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-069",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_student_subject_count.php has zero server-side auth check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-070",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] add_student_class_mapping.php inserts into student_classes on HTTP GET with zero auth (DEF-014).",
+      "evidence_reference": "add_student_class_mapping.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-071",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] start_quiz.php has zero server-side auth check before proxying to Django (DEF-006).",
+      "evidence_reference": "start_quiz.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-072",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] submit_quiz.php has zero server-side auth check (DEF-006).",
+      "evidence_reference": "submit_quiz.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-073",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_latest_quiz_result.php has zero server-side auth/ownership check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-074",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] save_quiz_result.php has zero server-side auth check \u2014 allows direct score forging (DEF-006).",
+      "evidence_reference": "save_quiz_result.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-075",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] save_quiz_answers.php has zero server-side auth check \u2014 allows direct answer forging (DEF-006).",
+      "evidence_reference": "save_quiz_answers.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-076",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_quiz_subjects.php has zero server-side auth policy (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-077",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_quiz.php has zero auth or rate limiting before shell_exec() Python spawn (DEF-006).",
+      "evidence_reference": "get_quiz.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-078",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] add_user.php, update_user.php, and delete_user.php lack any Admin role check (DEF-006).",
+      "evidence_reference": "add_user.php; update_user.php; delete_user.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-079",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] delete_study_material.php lacks any Staff/Admin role check; Student app also renders Delete buttons (DEF-008).",
+      "evidence_reference": "delete_study_material.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-080",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] Profile, attendance, and quiz-result endpoints trust client-supplied student_id/user_id with zero ownership check (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-087",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] debug_archive/ holds 14 PHP files inside webroot and root .htaccess does not exist (DEF-038).",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-088",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] php_errors.log (200,441 B) sits inside Apache webroot with no root .htaccess deny rule (DEF-038).",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-089",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] payload.json exists inside Apache webroot with no root .htaccess deny rule (DEF-038).",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-090",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] Learnify.code-workspace exists inside Apache webroot with no root .htaccess deny rule (DEF-038).",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-091",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-092",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] Protective testing/.htaccess exists in Apache webroot (Apache 2.4 access-denial rules).",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-095",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] config.php:19 uses dedicated MySQL username 'learnify' (not 'root'); password redacted. Verify least-privilege grants in staging via SHOW GRANTS.",
+      "evidence_reference": "config.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-096",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] Regex secret scan over recent 30 Git commits matched 0 AWS keys, 0 private keys, and 0 GitHub PATs.",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-099",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] Root .htaccess is absent \u2014 Options -Indexes is not configured at project webroot level (DEF-038).",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-101",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] .git/ directory exists in Apache webroot with no root .htaccess deny rule (DEF-038).",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-105",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] Android .gitignore excludes local.properties.",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-107",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] No legacy backup folders matching '*copy*', '*backup*', or '*old*' found under C:\\xampp\\htdocs\\Learnify.",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-108",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] Regex secret scan of learnify-web/package-lock.json, package.json, and README.md matched 0 API keys/private keys/PATs.",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-109",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] reset_password.php:27-48 updates password by email alone with zero auth or Admin protection (DEF-007).",
+      "evidence_reference": "reset_password.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-110",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] reset_password.php implements zero OTP or signed reset-token verification (DEF-007).",
+      "evidence_reference": "reset_password.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-111",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] reset_password.php enforces zero IP or per-email rate limiting.",
+      "evidence_reference": "reset_password.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-112",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] reset_password.php:35 leaks email enumeration via message 'Email not registered'.",
+      "evidence_reference": "reset_password.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-113",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] reset_password.php enforces zero minimum password length or complexity policy.",
+      "evidence_reference": "reset_password.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-114",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] reset_password.php invalidates zero existing sessions/tokens (no server sessions exist).",
+      "evidence_reference": "reset_password.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-115",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-116",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-117",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] reset_password.php lacks is_string() checks on email, new_password, and confirm_password.",
+      "evidence_reference": "reset_password.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-118",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] reset_password.php performs zero password reuse check against the previous hash.",
+      "evidence_reference": "reset_password.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-119",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] reset_password.php sends zero security notification email after password change.",
+      "evidence_reference": "reset_password.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-120",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] reset_password.php emits zero audit log entry for password-reset events.",
+      "evidence_reference": "reset_password.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-121",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] reset_password.php has zero REQUEST_METHOD === 'POST' check.",
+      "evidence_reference": "reset_password.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-123",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] Parity gap confirmed: Android ForgotPasswordActivity.java submits directly to reset_password.php without OTP, whereas Web ResetPasswordPage.tsx deliberately blocks it (DEF-007).",
+      "evidence_reference": "ForgotPasswordActivity.java; ResetPasswordPage.tsx",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-124",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] learnify-web/src/pages/ResetPasswordPage.tsx (34 lines) renders an informational warning only and makes zero HTTP calls to reset_password.php.",
+      "evidence_reference": "learnify-web/src/pages/ResetPasswordPage.tsx",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-125",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-126",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-127",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-128",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-129",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-130",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-131",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-132",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-133",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-134",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-135",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-136",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-137",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-138",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-139",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-140",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-141",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-142",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-143",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-144",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-145",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-146",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-147",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-148",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-149",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-150",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-151",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-152",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-153",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-154",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-155",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-156",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic SQLi/LIKE payload execution requires isolated staging DB (learnify_test_db). Note: static audit verified 32/32 target PHP files use prepared statements (0 raw $var->query risks).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-157",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] get_quiz.php:22-24 wraps $subject, $class, and $difficulty with escapeshellarg() prior to shell_exec(). Runtime shell-metachar verification still recommended on staging.",
+      "evidence_reference": "get_quiz.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-158",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic command-injection / quiz-bridge probing prohibited against live server & stopped Django (port 8000).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-159",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic command-injection / quiz-bridge probing prohibited against live server & stopped Django (port 8000).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-160",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic command-injection / quiz-bridge probing prohibited against live server & stopped Django (port 8000).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-161",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic command-injection / quiz-bridge probing prohibited against live server & stopped Django (port 8000).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-162",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic command-injection / quiz-bridge probing prohibited against live server & stopped Django (port 8000).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-163",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic command-injection / quiz-bridge probing prohibited against live server & stopped Django (port 8000).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-164",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic command-injection / quiz-bridge probing prohibited against live server & stopped Django (port 8000).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-165",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic command-injection / quiz-bridge probing prohibited against live server & stopped Django (port 8000).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-166",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic command-injection / quiz-bridge probing prohibited against live server & stopped Django (port 8000).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-167",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic command-injection / quiz-bridge probing prohibited against live server & stopped Django (port 8000).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-168",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] start_quiz.php:22 and submit_quiz.php:38 hardcode loopback http://127.0.0.1:8000 URL (zero user-controlled host SSRF).",
+      "evidence_reference": "start_quiz.php; submit_quiz.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-169",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic command-injection / quiz-bridge probing prohibited against live server & stopped Django (port 8000).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-170",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic command-injection / quiz-bridge probing prohibited against live server & stopped Django (port 8000).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-171",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: dynamic command-injection / quiz-bridge probing prohibited against live server & stopped Django (port 8000).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-172",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] submit_quiz.php:112,143 calls relative curl_init('save_quiz_result.php') and curl_init('save_quiz_answers.php') without scheme/host (DEF-009).",
+      "evidence_reference": "submit_quiz.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-173",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] start_quiz.php:58 and submit_quiz.php:75 echo raw Django $response body back to client on non-200 HTTP codes.",
+      "evidence_reference": "start_quiz.php; submit_quiz.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-174",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] Django quiz/views.py defines zero DRF permission_classes and settings.py omits DEFAULT_PERMISSION_CLASSES / throttling (DEF-021).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-175",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] Django settings.py:28 sets ALLOWED_HOSTS = ['0.0.0.0', 'localhost', '*'] (wildcard host \u2014 DEF-021).",
+      "evidence_reference": "learnify_backend/settings.py",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-176",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] Django settings.py:26 sets DEBUG = True and line 23 hardcodes insecure SECRET_KEY (DEF-021).",
+      "evidence_reference": "learnify_backend/settings.py",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-177",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-178",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-179",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] upload_study_material.php:20-25 checks .pdf filename extension only \u2014 zero finfo/%PDF- magic-byte validation (DEF-011).",
+      "evidence_reference": "upload_study_material.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-180",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] upload_study_material.php lacks content/magic-byte inspection, so polyglot PHP/HTML disguised as .pdf passes extension check (DEF-011).",
+      "evidence_reference": "upload_study_material.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-181",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-182",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-183",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] upload_study_material.php enforces zero application-level maximum file size check (DEF-040).",
+      "evidence_reference": "upload_study_material.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-184",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-185",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-186",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-187",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] upload_study_material.php:27 uses time() . '_' . basename(...) \u2014 1-second filename collision race (DEF-040).",
+      "evidence_reference": "upload_study_material.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-188",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-189",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] uploads/.htaccess does not exist \u2014 PHP execution inside uploads/study_materials/ is not denied by directory config (DEF-038).",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-190",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-191",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-192",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] upload_study_material.php trusts client-supplied $_POST['uploaded_by'] with zero session verification (DEF-006).",
+      "evidence_reference": "upload_study_material.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-193",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] upload_study_material.php never verifies $_FILES['pdf']['error'] === UPLOAD_ERR_OK (DEF-040).",
+      "evidence_reference": "upload_study_material.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-194",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-195",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] upload_study_material.php:42-45 does not unlink() the uploaded file if DB INSERT fails (orphan disk file \u2014 DEF-040).",
+      "evidence_reference": "upload_study_material.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-196",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] delete_study_material.php:36 calls @unlink($file_path) directly without realpath() directory confinement check (DEF-037).",
+      "evidence_reference": "delete_study_material.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-197",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] delete_study_material.php deletes DB-stored $file_path without checking prefix stays under uploads/ (DEF-037).",
+      "evidence_reference": "delete_study_material.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-198",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] delete_study_material.php omits $_SERVER['REQUEST_METHOD'] === 'POST' enforcement (DEF-037).",
+      "evidence_reference": "delete_study_material.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-199",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-200",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] UploadMaterialActivity.java:43-50 validates both ContentResolver MIME type (application/pdf) and .pdf file extension before accepting file.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/UploadMaterialActivity.java",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-201",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] config.php:6 sets Access-Control-Allow-Origin: * globally (DEF-018).",
+      "evidence_reference": "config.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-202",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_my_subjects.php:3 sets Access-Control-Allow-Origin: * (DEF-018).",
+      "evidence_reference": "get_my_subjects.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-203",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_messages.php:4 and send_message.php:4 both set Access-Control-Allow-Origin: * (DEF-018).",
+      "evidence_reference": "get_messages.php; send_message.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-204",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_staff_notifications.php and get_student_subject_count.php both set Access-Control-Allow-Origin: * (DEF-018).",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-205",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] start_quiz.php:3 and submit_quiz.php:3 both set Access-Control-Allow-Origin: * (DEF-018).",
+      "evidence_reference": "start_quiz.php; submit_quiz.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-206",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-207",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] Zero PHP files (0/50) and no root .htaccess emit Strict-Transport-Security (HSTS) (DEF-038).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-208",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] Zero PHP files (0/50) and no root .htaccess emit X-Content-Type-Options: nosniff (DEF-038).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-209",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] Zero PHP files (0/50) and no root .htaccess emit X-Frame-Options or CSP frame-ancestors (DEF-038).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-210",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] learnify-web/index.html lacks a Content-Security-Policy meta tag and root .htaccess is absent (DEF-038).",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-211",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] Zero PHP files (0/50) and no root .htaccess emit Referrer-Policy (DEF-038).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-212",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-213",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] delete_study_material.php accepts form-encoded POST with zero CSRF token or SameSite cookie protection (DEF-006).",
+      "evidence_reference": "delete_study_material.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-214",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] send_message.php:13-25 accepts form-urlencoded/POST fallback with zero CSRF token protection (DEF-006).",
+      "evidence_reference": "send_message.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-215",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] Zero PHP files (0/50) implement CSRF tokens or SameSite session cookies (DEF-006).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-216",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_my_class.php and add_student_class_mapping.php execute INSERT INTO student_classes on HTTP GET (DEF-014).",
+      "evidence_reference": "get_my_class.php; add_student_class_mapping.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-217",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] Static TSX scan confirmed zero dangerouslySetInnerHTML/eval/innerHTML sinks; React JSX escapes users.full_name automatically.",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-218",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] Static TSX scan confirmed zero dangerouslySetInnerHTML/eval/innerHTML sinks; React JSX escapes announcements title/message automatically.",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-219",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] Static TSX scan confirmed zero dangerouslySetInnerHTML/eval/innerHTML sinks; React JSX escapes events title/description automatically.",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-220",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] Static TSX scan confirmed zero dangerouslySetInnerHTML/eval/innerHTML sinks; React JSX escapes community_messages automatically.",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-221",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] Static TSX scan confirmed zero dangerouslySetInnerHTML/eval/innerHTML sinks; React JSX escapes study_materials title/subject automatically.",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-240",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-242",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] 15 of 50 PHP files do not explicitly emit header('Content-Type: application/json') (e.g., relying on config.php or missing header).",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-249",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] AndroidManifest.xml declares only .SplashActivity as android:exported='true'; all 24 other declared activities set android:exported='false'.",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-250",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] Zero Android Java files use EncryptedSharedPreferences \u2014 learnify_prefs stores user_id/role in plaintext SharedPreferences (DEF-039).",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-251",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-252",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] ApiClient.java:37-39 configures HttpLoggingInterceptor.Level.BODY only when BuildConfig.DEBUG is true and Level.NONE in release builds.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/ApiClient.java",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-253",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] ApiClient.java:20 hardcodes 9 leading spaces before ngrok URL (DEF-002).",
+      "evidence_reference": "ApiClient.java",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-254",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] Zero Android Java files configure OkHttp CertificatePinner for TLS pinning (DEF-039).",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-255",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] app/build.gradle.kts:24 sets isMinifyEnabled = false for release build (no R8/ProGuard obfuscation).",
+      "evidence_reference": "app/build.gradle.kts",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-256",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] app/build.gradle.kts defines zero release signingConfigs block (DEF-039).",
+      "evidence_reference": "app/build.gradle.kts",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-257",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] StudyMaterialAdapter.java:109 binds deleteButton click listener unconditionally even when opened from Student StudyMaterialsActivity (DEF-008).",
+      "evidence_reference": "StudyMaterialAdapter.java",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-258",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] StudentDashboardActivity.java:26 hardcodes dummy String userRole = 'student' (DEF-015).",
+      "evidence_reference": "StudentDashboardActivity.java",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-259",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] 0/3 role dashboards clear learnify_prefs SharedPreferences on logout (DEF-015).",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-260",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] AndroidManifest.xml omits AdminProfileActivity declaration \u2014 live fatal ActivityNotFoundException crash confirmed (DEF-001).",
+      "evidence_reference": "AndroidManifest.xml",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-261",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] AddEventActivity.java:81 and AnnouncementsActivity.java:162 both hardcode created_by = 1 (DEF-016).",
+      "evidence_reference": "AddEventActivity.java; AnnouncementsActivity.java",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-262",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] StaffNotificationActivity.java:75 hardcodes staff_id = 0 (DEF-016 / DEF-032).",
+      "evidence_reference": "StaffNotificationActivity.java",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-263",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] LoginActivity.java:53 hardcodes req.setDebug(true) in LoginRequest (DEF-010).",
+      "evidence_reference": "LoginActivity.java",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-264",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] ForgotPasswordActivity.java submits email + password reset directly with zero OTP/token flow (DEF-007).",
+      "evidence_reference": "ForgotPasswordActivity.java",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-265",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] Zero Android Java files set WindowManager.LayoutParams.FLAG_SECURE (DEF-039).",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-266",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] AndroidManifest.xml declares zero exported BroadcastReceivers, Services, or ContentProviders.",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-267",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] Static scan across all 97 Android Java files found zero WebView usages.",
+      "evidence_reference": "testing/documentation/report_generator/output/deep_static_audit_metrics.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-268",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires dynamic intent/download testing or external CVE DB lookup (Retrofit 2.9.0, OkHttp 4.11.0 confirmed via build.gradle.kts; no offline CVE DB installed).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-269",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires dynamic intent/download testing or external CVE DB lookup (Retrofit 2.9.0, OkHttp 4.11.0 confirmed via build.gradle.kts; no offline CVE DB installed).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-270",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires dynamic intent/download testing or external CVE DB lookup (Retrofit 2.9.0, OkHttp 4.11.0 confirmed via build.gradle.kts; no offline CVE DB installed).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-271",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] ScoreActivity.java:32-47 renders Intent extras score/total without checking total>0 or score<=total bounds (DEF-039).",
+      "evidence_reference": "ScoreActivity.java",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-272",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] QuizPlayerActivity.java:214 calls answersMap.clear() on startQuiz; score screen finishes QuizPlayerActivity on submit.",
+      "evidence_reference": "Learnify2/app/src/main/java/com/example/learnify/QuizPlayerActivity.java",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-273",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] app/build.gradle.kts declares firebase-firestore while google-services plugin is disabled/commented out (DEF-039).",
+      "evidence_reference": "app/build.gradle.kts",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-274",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires dynamic intent/download testing or external CVE DB lookup (Retrofit 2.9.0, OkHttp 4.11.0 confirmed via build.gradle.kts; no offline CVE DB installed).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-275",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] SignUpActivity.java is an empty 0-byte file still sitting inside app/src/main/java/com/example/learnify/ (DEF-017).",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-276",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] Zero layout XMLs configure filterTouchesWhenObscured for tapjacking defense (DEF-039).",
+      "evidence_reference": "testing/documentation/report_generator/output/targeted_sec_perf_evidence.json",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-277",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] submit_attendance.php:31-33 executes DELETE FROM attendance WHERE attendance_date = ? when class_name is empty \u2014 wipes all classes for that date (DEF-013).",
+      "evidence_reference": "submit_attendance.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-278",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] submit_attendance.php never verifies staff_id exists or belongs to a Staff account.",
+      "evidence_reference": "submit_attendance.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-279",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] submit_attendance.php performs zero future-date or calendar-validity check on attendance_date.",
+      "evidence_reference": "submit_attendance.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-280",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] submit_attendance.php performs zero duplicate student_id check inside attendance[] loop.",
+      "evidence_reference": "submit_attendance.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-281",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_my_class.php performs DB INSERT into student_classes during HTTP GET (DEF-014).",
+      "evidence_reference": "get_my_class.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-282",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] get_messages.php:12-19 executes 2x SHOW COLUMNS + conditional ALTER TABLE DDL on every read poll (DEF-012).",
+      "evidence_reference": "get_messages.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-283",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] send_message.php:51-58 executes 2x SHOW COLUMNS + conditional ALTER TABLE DDL on every write request (DEF-012).",
+      "evidence_reference": "send_message.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-284",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-285",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] add_fee.php:6-22 omits negative-value checks on total_amount and pending_amount.",
+      "evidence_reference": "add_fee.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-286",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] add_fee.php:6-22 omits pending_amount <= total_amount check (DEF-034).",
+      "evidence_reference": "add_fee.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-287",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-288",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-289",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-290",
+      "execution_status": "Passed",
+      "actual_result": "[Static Source Verified] add_user.php:47-76 accepts only 'Student' or 'Staff' and rejects any other role (including 'Admin') with 'Invalid role'. Note: still lacks server-side auth.",
+      "evidence_reference": "add_user.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic test)."
+    },
+    {
+      "test_case_id": "SEC-291",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] add_event.php:22 accepts arbitrary $type string without Event/Holiday allowlist.",
+      "evidence_reference": "add_event.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-292",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] add_announcement.php:22 accepts arbitrary $send_to string without Student/Staff/Both allowlist.",
+      "evidence_reference": "add_announcement.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-293",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] save_quiz_result.php:20-26 inserts client-supplied correct_answers/total_questions/score with zero range checks.",
+      "evidence_reference": "save_quiz_result.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-294",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] save_quiz_answers.php inserts answers for any client-supplied attempt_id with zero ownership check (DEF-006).",
+      "evidence_reference": "save_quiz_answers.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-295",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] submit_quiz.php and Django QuizResult OneToOneField lack idempotency/409 handling for duplicate quiz_id submissions (DEF-022).",
+      "evidence_reference": "submit_quiz.php; quiz/views.py",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-296",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] send_message.php trusts client-supplied sender_id/sender_role with zero identity verification (DEF-006).",
+      "evidence_reference": "send_message.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-297",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] send_message.php enforces zero maximum length check on $message body.",
+      "evidence_reference": "send_message.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-298",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    },
+    {
+      "test_case_id": "SEC-299",
+      "execution_status": "Failed",
+      "actual_result": "[Static Security Defect] delete_user.php deletes by id directly without guarding against deleting the last Admin account.",
+      "evidence_reference": "delete_user.php",
+      "remarks": "Read-only static verification (not live runtime/staging dynamic exploit)."
+    },
+    {
+      "test_case_id": "SEC-300",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: requires isolated staging API / test DB / live HTTP header probe (zero live exploitation, credential testing, or server probing permitted).",
+      "evidence_reference": "testing/security/reports/static_and_blocked_sec_batch8.json",
+      "remarks": "Genuinely blocked: requires isolated staging API / test DB / dynamic scanner."
+    }
+  ]
+}

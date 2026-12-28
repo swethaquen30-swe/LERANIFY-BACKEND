@@ -1,0 +1,37 @@
+scanner,rule_id,severity,file,line,title,recommendation
+static_php_audit.py,SEC-RULE-013,Medium,add_announcement.php,56,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-013,Medium,add_event.php,57,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-013,Medium,add_fee.php,54,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-013,Medium,add_student_class_mapping.php,31,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-017,High,add_student_class_mapping.php,22,HTTP GET state-mutating INSERT endpoint,Enforce POST + auth on mutating endpoints; never INSERT on HTTP GET.
+static_php_audit.py,SEC-RULE-013,Medium,add_user.php,90,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-013,Medium,config.php,46,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-015,High,db_check.php,1,Exposed DB connectivity check script,Remove or restrict db_check.php from HTTP access.
+static_php_audit.py,SEC-RULE-010,Critical,delete_study_material.php,53,Disk unlink() call (verify canonical path & auth),"Authenticate caller, verify realpath stays inside uploads/, reject non-POST."
+static_php_audit.py,SEC-RULE-013,Medium,delete_user.php,35,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-006,High,get_messages.php,13,DDL ALTER TABLE inside request handler,Move schema changes to versioned DB migrations; remove from request paths.
+static_php_audit.py,SEC-RULE-013,Medium,get_messages.php,48,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-013,Medium,get_my_subjects.php,25,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-007,High,get_quiz.php,29,Command execution call detected,Avoid shell execution; use strict allowlist or HTTP/IPC service.
+static_php_audit.py,SEC-RULE-013,Medium,get_staff_notifications.php,21,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-013,Medium,get_student_notifications.php,53,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-013,Medium,get_student_subject_count.php,26,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-003,Critical,login.php,93,Unauthenticated password reset without token/OTP,Require time-limited single-use reset token or OTP before password update.
+static_php_audit.py,SEC-RULE-012,Medium,login.php,74,Legacy MD5 password handling detected,Remove MD5 fallback once all accounts are migrated to bcrypt/Argon2id.
+static_php_audit.py,SEC-RULE-003,Critical,migrate_plain_passwords.php,60,Unauthenticated password reset without token/OTP,Require time-limited single-use reset token or OTP before password update.
+static_php_audit.py,SEC-RULE-013,Medium,migrate_plain_passwords.php,32,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-003,Critical,reset_password.php,45,Unauthenticated password reset without token/OTP,Require time-limited single-use reset token or OTP before password update.
+static_php_audit.py,SEC-RULE-006,High,send_message.php,52,DDL ALTER TABLE inside request handler,Move schema changes to versioned DB migrations; remove from request paths.
+static_php_audit.py,SEC-RULE-013,Medium,send_message.php,81,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-011,High,submit_quiz.php,124,Relative curl_init URL (fails silently / Host-header risk),Use explicit internal URL or direct function call instead of relative cURL.
+static_php_audit.py,SEC-RULE-013,Medium,test_add_user.php,101,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-014,High,test_add_user.php,1,Exposed test user insert script in webroot,Remove test fixture script from Apache webroot.
+static_php_audit.py,SEC-RULE-001,Critical,update_admin_password.php,1,Exposed admin password reset utility script,Remove from webroot or enforce CLI-only execution.
+static_php_audit.py,SEC-RULE-003,Critical,update_admin_password.php,24,Unauthenticated password reset without token/OTP,Require time-limited single-use reset token or OTP before password update.
+static_php_audit.py,SEC-RULE-013,Medium,update_admin_password.php,33,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-013,Medium,update_user.php,26,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-009,High,upload_study_material.php,14,File upload handler using extension check (verify magic bytes & size),"Validate MIME magic bytes (%PDF-), cap file size, and store outside webroot."
+static_php_audit.py,SEC-RULE-010,Critical,upload_study_material.php,79,Disk unlink() call (verify canonical path & auth),"Authenticate caller, verify realpath stays inside uploads/, reject non-POST."
+secret_pattern_scan.py,SECRET-004,High,config.php,35,Hardcoded password assignment literal,
+android_manifest_audit.py,MASVS-BACKUP-001,High,AndroidManifest.xml,,android:allowBackup='true' exposes SharedPreferences/app data to backups,
+android_manifest_audit.py,MASVS-NET-001,High,AndroidManifest.xml,,android:usesCleartextTraffic='true' allows unencrypted HTTP traffic,

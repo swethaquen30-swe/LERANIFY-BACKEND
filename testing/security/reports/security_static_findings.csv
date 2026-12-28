@@ -1,0 +1,56 @@
+scanner,rule_id,severity,file,line,title,recommendation
+static_php_audit.py,SEC-RULE-013,Medium,add_announcement.php,52,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-013,Medium,add_event.php,47,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-013,Medium,add_fee.php,45,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-013,Medium,add_student_class_mapping.php,31,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-017,High,add_student_class_mapping.php,22,HTTP GET state-mutating INSERT endpoint,Enforce POST + auth on mutating endpoints; never INSERT on HTTP GET.
+static_php_audit.py,SEC-RULE-013,Medium,add_user.php,90,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-004,High,config.php,6,Wildcard CORS header (Access-Control-Allow-Origin: *),Replace wildcard with an explicit allowlist of trusted origins.
+static_php_audit.py,SEC-RULE-013,Medium,config.php,31,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-013,Medium,db_check.php,12,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-015,High,db_check.php,1,Exposed DB connectivity check script,Remove or restrict db_check.php from HTTP access.
+static_php_audit.py,SEC-RULE-010,Critical,delete_study_material.php,37,Disk unlink() call (verify canonical path & auth),"Authenticate caller, verify realpath stays inside uploads/, reject non-POST."
+static_php_audit.py,SEC-RULE-013,Medium,delete_user.php,17,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-004,High,get_messages.php,4,Wildcard CORS header (Access-Control-Allow-Origin: *),Replace wildcard with an explicit allowlist of trusted origins.
+static_php_audit.py,SEC-RULE-006,High,get_messages.php,14,DDL ALTER TABLE inside request handler,Move schema changes to versioned DB migrations; remove from request paths.
+static_php_audit.py,SEC-RULE-013,Medium,get_messages.php,49,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-017,High,get_my_class.php,105,HTTP GET state-mutating INSERT endpoint,Enforce POST + auth on mutating endpoints; never INSERT on HTTP GET.
+static_php_audit.py,SEC-RULE-004,High,get_my_subjects.php,3,Wildcard CORS header (Access-Control-Allow-Origin: *),Replace wildcard with an explicit allowlist of trusted origins.
+static_php_audit.py,SEC-RULE-005,High,get_my_subjects.php,6,Runtime display_errors enabled,Set display_errors=0 in API endpoints and log server-side only.
+static_php_audit.py,SEC-RULE-013,Medium,get_my_subjects.php,26,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-016,High,get_my_subjects.php,93,Commented-out conditional (known PHP syntax defect),Inspect line for accidental commented-out control statement.
+static_php_audit.py,SEC-RULE-007,High,get_quiz.php,29,Command execution call detected,Avoid shell execution; use strict allowlist or HTTP/IPC service.
+static_php_audit.py,SEC-RULE-004,High,get_staff_notifications.php,3,Wildcard CORS header (Access-Control-Allow-Origin: *),Replace wildcard with an explicit allowlist of trusted origins.
+static_php_audit.py,SEC-RULE-013,Medium,get_staff_notifications.php,22,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-013,Medium,get_student_notifications.php,53,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-004,High,get_student_subject_count.php,3,Wildcard CORS header (Access-Control-Allow-Origin: *),Replace wildcard with an explicit allowlist of trusted origins.
+static_php_audit.py,SEC-RULE-013,Medium,get_student_subject_count.php,27,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-002,Critical,list_users.php,17,Public full-table SELECT * FROM users dump,Remove list_users.php from webroot; never expose password hashes.
+static_php_audit.py,SEC-RULE-013,Medium,list_users.php,12,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-003,Critical,login.php,100,Unauthenticated password reset without token/OTP,Require time-limited single-use reset token or OTP before password update.
+static_php_audit.py,SEC-RULE-008,High,login.php,87,Login debug enumeration / preview leak flag,Disable debug output in production login responses and logs.
+static_php_audit.py,SEC-RULE-012,Medium,login.php,80,Legacy MD5 password handling detected,Remove MD5 fallback once all accounts are migrated to bcrypt/Argon2id.
+static_php_audit.py,SEC-RULE-003,Critical,migrate_plain_passwords.php,60,Unauthenticated password reset without token/OTP,Require time-limited single-use reset token or OTP before password update.
+static_php_audit.py,SEC-RULE-013,Medium,migrate_plain_passwords.php,32,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-003,Critical,reset_password.php,45,Unauthenticated password reset without token/OTP,Require time-limited single-use reset token or OTP before password update.
+static_php_audit.py,SEC-RULE-004,High,send_message.php,4,Wildcard CORS header (Access-Control-Allow-Origin: *),Replace wildcard with an explicit allowlist of trusted origins.
+static_php_audit.py,SEC-RULE-006,High,send_message.php,53,DDL ALTER TABLE inside request handler,Move schema changes to versioned DB migrations; remove from request paths.
+static_php_audit.py,SEC-RULE-013,Medium,send_message.php,82,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-004,High,start_quiz.php,3,Wildcard CORS header (Access-Control-Allow-Origin: *),Replace wildcard with an explicit allowlist of trusted origins.
+static_php_audit.py,SEC-RULE-004,High,submit_quiz.php,3,Wildcard CORS header (Access-Control-Allow-Origin: *),Replace wildcard with an explicit allowlist of trusted origins.
+static_php_audit.py,SEC-RULE-011,High,submit_quiz.php,112,Relative curl_init URL (fails silently / Host-header risk),Use explicit internal URL or direct function call instead of relative cURL.
+static_php_audit.py,SEC-RULE-013,Medium,test_add_user.php,94,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-014,High,test_add_user.php,1,Exposed test user insert script in webroot,Remove test fixture script from Apache webroot.
+static_php_audit.py,SEC-RULE-001,Critical,update_admin_password.php,1,Exposed admin password reset utility script,Remove from webroot or enforce CLI-only execution.
+static_php_audit.py,SEC-RULE-003,Critical,update_admin_password.php,7,Unauthenticated password reset without token/OTP,Require time-limited single-use reset token or OTP before password update.
+static_php_audit.py,SEC-RULE-013,Medium,update_admin_password.php,23,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-013,Medium,update_user.php,26,Raw DB error possibly returned to client,Return generic JSON error message; log technical details server-side.
+static_php_audit.py,SEC-RULE-009,High,upload_study_material.php,14,File upload handler using extension check (verify magic bytes & size),"Validate MIME magic bytes (%PDF-), cap file size, and store outside webroot."
+secret_pattern_scan.py,SECRET-004,High,config.php,20,Hardcoded password assignment literal,
+secret_pattern_scan.py,SECRET-004,High,db_check.php,4,Hardcoded password assignment literal,
+secret_pattern_scan.py,SECRET-004,High,list_users.php,4,Hardcoded password assignment literal,
+secret_pattern_scan.py,SECRET-004,High,update_admin_password.php,4,Hardcoded password assignment literal,
+secret_pattern_scan.py,SECRET-005,Medium,update_admin_password.php,17,Hardcoded test_password JSON key,
+android_manifest_audit.py,MASVS-BACKUP-001,High,AndroidManifest.xml,,android:allowBackup='true' exposes SharedPreferences/app data to backups,
+android_manifest_audit.py,MASVS-NET-001,High,AndroidManifest.xml,,android:usesCleartextTraffic='true' allows unencrypted HTTP traffic,
+android_manifest_audit.py,APP-CRASH-001,Critical,AndroidManifest.xml,,AdminProfileActivity launched by AdminDashboardActivity is missing from AndroidManifest.xml,

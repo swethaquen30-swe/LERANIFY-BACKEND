@@ -1,0 +1,89 @@
+{
+  "runner": "run_django_quiz_isolated.py",
+  "database_used": "sqlite3 :memory: (MySQL learnify_db NOT touched)",
+  "generated_at": "2026-12-28T13:23:52.848122+00:00",
+  "total": 9,
+  "passed": 9,
+  "failed": 0,
+  "tests": [
+    {
+      "test": "GET /api/quiz/subjects/ returns seeded subjects & ai_ready=false",
+      "status": "Passed",
+      "detail": "HTTP 200, subjects=['Mathematics', 'Physics'], ai_ready=False",
+      "related_ids": [
+        "WEB-259",
+        "MOB-259"
+      ]
+    },
+    {
+      "test": "GET /api/quiz/subjects/?min_count=5 filters out subjects with <5 questions",
+      "status": "Passed",
+      "detail": "HTTP 200, subjects=[{'display': 'Physics', 'value': 'physics', 'count': 6}]",
+      "related_ids": [
+        "WEB-278"
+      ]
+    },
+    {
+      "test": "POST /api/quiz/start/ creates persisted quiz with 5 unique questions & 4 options",
+      "status": "Passed",
+      "detail": "HTTP 200, count=5, unique_ids=5, four_opts=True, db_qq=5",
+      "related_ids": [
+        "WEB-268",
+        "WEB-269",
+        "WEB-270",
+        "WEB-271",
+        "MOB-268"
+      ]
+    },
+    {
+      "test": "POST /api/quiz/submit/ grades deterministically (3/5=60%) and persists QuizResult",
+      "status": "Passed",
+      "detail": "HTTP 200, score=3/5 (60.0%), ai_used=False, db_saved=True",
+      "related_ids": [
+        "WEB-274",
+        "WEB-275",
+        "MOB-274"
+      ]
+    },
+    {
+      "test": "POST /api/quiz/start/ with empty subject returns HTTP 400",
+      "status": "Passed",
+      "detail": "HTTP 400, body={'success': False, 'message': 'subject and difficulty are required', 'received': {'subject': '', 'difficulty': 'easy'}}",
+      "related_ids": [
+        "WEB-267"
+      ]
+    },
+    {
+      "test": "POST /api/quiz/submit/ with invalid quiz_id returns HTTP 404",
+      "status": "Passed",
+      "detail": "HTTP 404, body={'success': False, 'message': 'Invalid quiz_id'}",
+      "related_ids": [
+        "SEC-174"
+      ]
+    },
+    {
+      "test": "DEF-020 check: <5 questions returns HTTP 400 cleanly",
+      "status": "Passed",
+      "detail": "HTTP 400",
+      "related_ids": [
+        "DEF-020"
+      ]
+    },
+    {
+      "test": "DEF-022 check: duplicate submit for same quiz_id handled cleanly (HTTP 409/400)",
+      "status": "Passed",
+      "detail": "HTTP 409",
+      "related_ids": [
+        "DEF-022"
+      ]
+    },
+    {
+      "test": "Score calculation edge cases (5/5=100%, 0/5=0%)",
+      "status": "Passed",
+      "detail": "perfect=5/5 (100.0%), zero=0/5 (0.0%)",
+      "related_ids": [
+        "WEB-275"
+      ]
+    }
+  ]
+}

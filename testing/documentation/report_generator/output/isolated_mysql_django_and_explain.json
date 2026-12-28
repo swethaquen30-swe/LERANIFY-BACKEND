@@ -1,0 +1,153 @@
+{
+  "generated_at": "2026-12-28T09:00:48.451885+00:00",
+  "test_db_verified": "learnify_test_db",
+  "prod_db_unchanged": true,
+  "django_mysql_tests": [
+    {
+      "test": "MySQL learnify_test_db GET /api/quiz/subjects/",
+      "status": "Passed",
+      "detail": "HTTP 200, count=2",
+      "ids": [
+        "MOB-255"
+      ]
+    },
+    {
+      "test": "MySQL learnify_test_db POST /api/quiz/start/ creates 5 unique MCQs",
+      "status": "Passed",
+      "detail": "HTTP 200, qs=5, quiz_rows=1, qq_rows=5",
+      "ids": [
+        "MOB-262",
+        "MOB-266",
+        "MOB-269"
+      ]
+    },
+    {
+      "test": "MySQL learnify_test_db POST /api/quiz/submit/ scores 3/5=60% & persists",
+      "status": "Passed",
+      "detail": "HTTP 200, score=3/5 (60.0%), qr_rows=1",
+      "ids": [
+        "MOB-272",
+        "MOB-273"
+      ]
+    },
+    {
+      "test": "MySQL learnify_test_db DEF-022 duplicate submit -> HTTP 409",
+      "status": "Passed",
+      "detail": "HTTP 409",
+      "ids": [
+        "DEF-022",
+        "SEC-295"
+      ]
+    },
+    {
+      "test": "MySQL learnify_test_db DEF-020 <5 questions -> HTTP 400",
+      "status": "Passed",
+      "detail": "HTTP 400",
+      "ids": [
+        "DEF-020"
+      ]
+    },
+    {
+      "test": "MySQL learnify_test_db 5/5=100% & 0/5=0% scoring",
+      "status": "Passed",
+      "detail": "full=5/100.0%, zero=0/0.0%",
+      "ids": [
+        "WEB-275",
+        "MOB-273"
+      ]
+    }
+  ],
+  "indexes_created_in_test_db_only": [
+    "idx_qa_users_role_class",
+    "idx_qa_att_class_date",
+    "idx_qa_msg_rec",
+    "idx_qa_mat_class_subj",
+    "idx_qa_ann_send_created",
+    "idx_qa_fees_status",
+    "idx_qa_subj_class"
+  ],
+  "explain_before": {
+    "PERF-288": {
+      "type": "ALL",
+      "key": "None",
+      "rows": 3
+    },
+    "PERF-289": {
+      "type": "ALL",
+      "key": "None",
+      "rows": 3
+    },
+    "PERF-290": {
+      "type": "ALL",
+      "key": "None",
+      "rows": 1
+    },
+    "PERF-292": {
+      "type": "ALL",
+      "key": "None",
+      "rows": 1
+    },
+    "PERF-293": {
+      "type": "ALL",
+      "key": "None",
+      "rows": 1
+    },
+    "PERF-294": {
+      "type": "ALL",
+      "key": "None",
+      "rows": 1
+    },
+    "PERF-296": {
+      "type": "ALL",
+      "key": "None",
+      "rows": 1
+    },
+    "PERF-297": {
+      "type": "ALL",
+      "key": "None",
+      "rows": 3
+    }
+  },
+  "explain_after": {
+    "PERF-288": {
+      "type": "ref",
+      "key": "idx_qa_users_role_class",
+      "rows": 1
+    },
+    "PERF-289": {
+      "type": "ref",
+      "key": "idx_qa_users_role_class",
+      "rows": 1
+    },
+    "PERF-290": {
+      "type": "ref",
+      "key": "idx_qa_att_class_date",
+      "rows": 1
+    },
+    "PERF-292": {
+      "type": "index",
+      "key": "idx_qa_msg_rec",
+      "rows": 1
+    },
+    "PERF-293": {
+      "type": "ref",
+      "key": "idx_qa_mat_class_subj",
+      "rows": 1
+    },
+    "PERF-294": {
+      "type": "ref",
+      "key": "idx_qa_ann_send_created",
+      "rows": 1
+    },
+    "PERF-296": {
+      "type": "ref",
+      "key": "idx_qa_fees_status",
+      "rows": 1
+    },
+    "PERF-297": {
+      "type": "ref",
+      "key": "idx_qa_subj_class",
+      "rows": 3
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "generated_at": "2026-12-28T09:09:17.312264+00:00",
+  "changed_files": [
+    "AiQuizActivity.java",
+    "ApiClient.java",
+    "App.tsx",
+    "StaffProfileActivity.java",
+    "add_announcement.php",
+    "add_event.php",
+    "add_fee.php",
+    "delete_user.php",
+    "get_my_class.php",
+    "login.php",
+    "save_quiz_result.php",
+    "start_quiz.php",
+    "submit_quiz.php",
+    "upload_study_material.php"
+  ],
+  "unchanged_files": [
+    "AdminDashboardActivity.java",
+    "AndroidManifest.xml",
+    "ScoreActivity.java",
+    "StaffDashboardActivity.java",
+    "StudentDashboardActivity.java"
+  ],
+  "php_lint": "50/50 PASS",
+  "prod_db_diffs": 0,
+  "all_passed": false,
+  "retests": [
+    {
+      "test": "login.php debug suppressed (DEF-010/SEC-018)",
+      "status": "Failed",
+      "detail": "HTTP 200 {\"status\":false,\"message\":\"Invalid credentials\"}",
+      "ids": [
+        "SEC-018"
+      ]
+    },
+    {
+      "test": "login.php non-string array safe",
+      "status": "Passed",
+      "detail": "HTTP 200 {\"status\":false,\"message\":\"Invalid credentials\"}",
+      "ids": [
+        "SEC-011"
+      ]
+    },
+    {
+      "test": "login.php >4096 password cap",
+      "status": "Passed",
+      "detail": "HTTP 200 {\"status\":false,\"message\":\"Invalid credentials\"}",
+      "ids": [
+        "SEC-012"
+      ]
+    },
+    {
+      "test": "login.php valid synthetic bcrypt login",
+      "status": "Passed",
+      "detail": "HTTP 200 {\"status\":true,\"message\":\"Login successful\",\"role\":\"Student\",\"user_id\":18}",
+      "ids": [
+        "SEC-001"
+      ]
+    },
+    {
+      "test": "get_my_class.php GET read-only HTTP 200",
+      "status": "Failed",
+      "detail": "HTTP 200 {\"success\":false,\"message\":\"Class not found\"}",
+      "ids": [
+        "MOB-221",
+        "SEC-070",
+        "SEC-216",
+        "SEC-281"
+      ]
+    },
+    {
+      "test": "add_fee.php rejects negative/over-pending/non-numeric (DEF-034)",
+      "status": "Passed",
+      "detail": "HTTP 400/400/400",
+      "ids": [
+        "MOB-105",
+        "MOB-106",
+        "SEC-285",
+        "SEC-286"
+      ]
+    },
+    {
+      "test": "add_event.php rejects invalid enum & date",
+      "status": "Passed",
+      "detail": "HTTP 400/400",
+      "ids": [
+        "SEC-291"
+      ]
+    },
+    {
+      "test": "add_announcement.php rejects invalid audience",
+      "status": "Passed",
+      "detail": "HTTP 400 {\"success\":false,\"message\":\"Invalid send_to audience\"}",
+      "ids": [
+        "SEC-292"
+      ]
+    },
+    {
+      "test": "save_quiz_result.php rejects out-of-range scores",
+      "status": "Passed",
+      "detail": "HTTP 400/400",
+      "ids": [
+        "SEC-293"
+      ]
+    },
+    {
+      "test": "delete_user.php blocks deleting last Admin",
+      "status": "Failed",
+      "detail": "HTTP 200 {\"success\":true,\"message\":\"User deleted\"}",
+      "ids": [
+        "SEC-299"
+      ]
+    },
+    {
+      "test": "start_quiz.php sanitizes upstream error (UNLOG-04)",
+      "status": "Passed",
+      "detail": "HTTP 400 {\"success\":false,\"message\":\"Quiz service could not start the quiz\"}",
+      "ids": [
+        "SEC-173"
+      ]
+    },
+    {
+      "test": "submit_quiz.php sanitizes upstream error (UNLOG-04)",
+      "status": "Passed",
+      "detail": "HTTP 404 {\"success\":false,\"message\":\"Quiz submission failed\"}",
+      "ids": [
+        "SEC-173"
+      ]
+    }
+  ]
+}

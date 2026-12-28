@@ -1,0 +1,60 @@
+name: Learnify QA - Performance k6 (Manual Staging Only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      scenario:
+        description: 'k6 scenario file under testing/performance/scenarios/'
+        required: true
+        default: 'baseline_api.js'
+        type: choice
+        options:
+          - baseline_api.js
+          - admin_dashboard_fanout.js
+          - chat_polling_contention.js
+          - unpaginated_lists.js
+          - file_upload_download.js
+          - quiz_proxy_timeout.js
+          - spike_stress_soak.js
+
+permissions:
+  contents: read
+
+jobs:
+  k6-staging:
+    runs-on: ubuntu-latest
+    env:
+      PERF_TARGET_ENV: staging
+      PERF_BASE_URL: ${{ secrets.LEARNIFY_STAGING_BASE_URL }}
+      PERF_ALLOW_WRITES: 'false'
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate staging target secret is configured
+        run: |
+          if [ -z "$PERF_BASE_URL" ]; then
+            echo "ERROR: LEARNIFY_STAGING_BASE_URL secret is not configured."
+            exit 1
+          fi
+
+      - name: Install k6
+        uses: grafana/setup-k6-action@v1
+
+      - name: Run guarded k6 scenario
+        run: python3 testing/performance/scripts/run_perf_guard.py --scenario "${{ inputs.scenario }}"
+
+      - name: Evaluate SLA thresholds & publish summary
+        run: |
+          python3 testing/performance/scripts/parse_k6_summary.py
+          echo "## Learnify k6 Staging Performance Summary" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Scenario: \`${{ inputs.scenario }}\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Target Env: \`staging\` (writes disabled)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload k6 performance reports
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: learnify-k6-reports
+          path: testing/performance/reports/
+          retention-days: 14

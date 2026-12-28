@@ -1,0 +1,9 @@
+{
+  "_note": "Target SLA thresholds for k6 performance tests against an isolated staging stack.",
+  "api_baseline": { "p95_ms": 500, "p99_ms": 1000, "error_rate_max": 0.01 },
+  "admin_dashboard_fanout": { "p95_ms": 1200, "error_rate_max": 0.01 },
+  "chat_polling": { "p95_ms": 400, "error_rate_max": 0.01 },
+  "attendance_transaction": { "p95_ms": 1500, "error_rate_max": 0.01 },
+  "file_upload_download": { "p95_ms": 3000, "error_rate_max": 0.02 },
+  "quiz_proxy": { "p95_ms": 2500, "error_rate_max": 0.05 }
+}

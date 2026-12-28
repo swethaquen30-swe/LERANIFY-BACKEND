@@ -1,0 +1,297 @@
+{
+  "source": "physical-android-adb-vivo-v2141-android14-student-readonly",
+  "device": "vivo V2141 (Android 14, SDK 34, 1080x2408, serial 1388583007000TA)",
+  "package": "com.example.learnify v1.0 (versionCode=1)",
+  "mode": "strict-read-only-live-device-django-stopped",
+  "is_synthetic_fixture": false,
+  "generated_at": "2026-12-28T01:13:00+05:30",
+  "results": [
+    {
+      "test_case_id": "MOB-213",
+      "execution_status": "Passed",
+      "actual_result": "StudentDashboardActivity rendered 4 Quick Access cards (My Classes, Study Materials, AI Quiz, Notifications), Attendance/Subjects summary cards, logout icon, and 4-tab bottom nav.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/01_student_dashboard.png",
+      "remarks": "UI defects logged as DEF-027: missing student name after 'Welcome back,', blank AI Quiz card icon, hardcoded 'Subjects count = 6'."
+    },
+    {
+      "test_case_id": "MOB-214",
+      "execution_status": "Passed",
+      "actual_result": "Live API returned percent=0; txtAttendancePercent formatted whole integer without decimal as '0%'.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/01_student_dashboard.xml",
+      "remarks": "Verified against OkHttp logcat: {\"success\":true,\"present\":0,\"absent\":1,\"total\":1,\"percent\":0}."
+    },
+    {
+      "test_case_id": "MOB-218",
+      "execution_status": "Failed",
+      "actual_result": "DEF-015 confirmed in StudentDashboardActivity.java:26: hardcoded dummy check String userRole = \"student\".",
+      "evidence_reference": "testing/mobile/reports/mobile_static_audit.json",
+      "remarks": "Read-only Java inspection; source untouched."
+    },
+    {
+      "test_case_id": "MOB-219",
+      "execution_status": "Passed",
+      "actual_result": "All 4 dashboard cards navigated live to MyClassesActivity, StudyMaterialsActivity, AiQuizActivity, and NotificationActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/02_my_classes.png",
+      "remarks": "Verified via ADB topResumedActivity in task-930, task-942, task-969."
+    },
+    {
+      "test_case_id": "MOB-220",
+      "execution_status": "Passed",
+      "actual_result": "Bottom nav opened CommunityChatActivity (via StudentCommunityActivity) and StudentProfileActivity; nav_home returned to StudentDashboardActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/06_student_profile.png",
+      "remarks": "Verified live on vivo V2141 (note: bottom nav calls finish() on Dashboard)."
+    },
+    {
+      "test_case_id": "MOB-221",
+      "execution_status": "Failed",
+      "actual_result": "DEF-028: Live GET get_my_class.php?student_id=11 returned HTTP 500 (0-byte body, 153 ms); fallback was never triggered and hardcoded placeholders remained visible.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/02_my_classes.png",
+      "remarks": "Observed live in OkHttp logcat + screenshot. Server untouched."
+    },
+    {
+      "test_case_id": "MOB-224",
+      "execution_status": "Failed",
+      "actual_result": "DEF-028: MyClassesActivity retained hardcoded placeholder text ('Grade 10 – Section A', 'Class Teacher: Mrs. Sarah Johnson', 'Total Students: 36') after get_my_class.php HTTP 500.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/02_my_classes.xml",
+      "remarks": "Confirmed visually and in MyClassesActivity.java:36-38."
+    },
+    {
+      "test_case_id": "MOB-225",
+      "execution_status": "Failed",
+      "actual_result": "DEF-003 confirmed via php -l (get_my_subjects.php:129 Parse error: Unmatched '}'); live My Subjects section remained completely empty.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/02_my_classes.png",
+      "remarks": "PHP file untouched."
+    },
+    {
+      "test_case_id": "MOB-231",
+      "execution_status": "Passed",
+      "actual_result": "StudyMaterialsActivity loaded 5 live materials ('mathss', 'maths', 'history', 'english', 'tables') on launch (HTTP 200, 192 ms).",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/03_study_materials.png",
+      "remarks": "Read-only; no PDF downloaded or deleted."
+    },
+    {
+      "test_case_id": "MOB-232",
+      "execution_status": "Failed",
+      "actual_result": "DEF-008 confirmed live: Student app requested GET get_study_materials.php?class_name=&subject=All (empty class_name), returning all classes' materials.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/03_study_materials.xml",
+      "remarks": "Confirmed in OkHttp logcat."
+    },
+    {
+      "test_case_id": "MOB-233",
+      "execution_status": "Passed",
+      "actual_result": "Tapping 'English' chip filtered StudyMaterials list live to the matching English record.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/09_materials_english_chip.png",
+      "remarks": "Verified visually on vivo V2141."
+    },
+    {
+      "test_case_id": "MOB-234",
+      "execution_status": "Passed",
+      "actual_result": "Tapping 'All' chip restored all 5 study material rows cleanly.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/10_materials_all_chip.png",
+      "remarks": "Verified visually on vivo V2141."
+    },
+    {
+      "test_case_id": "MOB-239",
+      "execution_status": "Failed",
+      "actual_result": "DEF-008 confirmed live: Student StudyMaterials UI renders clickable red Delete button (button_delete) on every material row via shared StudyMaterialAdapter.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/03_study_materials.png",
+      "remarks": "Buttons NOT tapped (strict read-only rule)."
+    },
+    {
+      "test_case_id": "MOB-241",
+      "execution_status": "Passed",
+      "actual_result": "Bottom navigation Home/AI Quiz/Community/Profile icons rendered and routed cleanly from Student screens.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/03_study_materials.xml",
+      "remarks": "Verified live."
+    },
+    {
+      "test_case_id": "MOB-244",
+      "execution_status": "Passed",
+      "actual_result": "NotificationActivity fetched live student-scoped notifications via GET get_student_notifications.php?student_id=11 (HTTP 200, 122 ms) and rendered 6 cards.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/04_notifications.png",
+      "remarks": "Minor duplicate data observation: two identical 'Holiday Notice' rows returned by DB."
+    },
+    {
+      "test_case_id": "MOB-248",
+      "execution_status": "Passed",
+      "actual_result": "Hardware Back from NotificationActivity returned cleanly to StudentDashboardActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/04_notifications.xml",
+      "remarks": "Verified in task-930."
+    },
+    {
+      "test_case_id": "MOB-250",
+      "execution_status": "Passed",
+      "actual_result": "StudentProfileActivity loaded and populated profile fields (name, email, phone, masked password, gender, date of joining, class; subjects blank).",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/06_student_profile.png",
+      "remarks": "PII values omitted from report."
+    },
+    {
+      "test_case_id": "MOB-251",
+      "execution_status": "Passed",
+      "actual_result": "passwordValue rendered strictly masked as '********' (verified in UI hierarchy XML).",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/06_student_profile.xml",
+      "remarks": "Never exposes real password or hash."
+    },
+    {
+      "test_case_id": "MOB-252",
+      "execution_status": "Failed",
+      "actual_result": "DEF-030: Tapping imgSettings on StudentProfileActivity performed zero navigation or feedback (confirmed TODO stub in StudentProfileActivity.java:24-26).",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/06_student_profile.xml",
+      "remarks": "Verified live + source read."
+    },
+    {
+      "test_case_id": "MOB-254",
+      "execution_status": "Passed",
+      "actual_result": "nav_home on StudentProfileActivity returned cleanly to StudentDashboardActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/06_student_profile.xml",
+      "remarks": "Verified live in task-956."
+    },
+    {
+      "test_case_id": "MOB-256",
+      "execution_status": "Passed",
+      "actual_result": "spinnerLevel dropdown displayed 'Easy', 'Medium', and 'Hard' in order.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/11_ai_quiz_difficulty.png",
+      "remarks": "Verified UI-only with Django intentionally stopped."
+    },
+    {
+      "test_case_id": "MOB-257",
+      "execution_status": "Passed",
+      "actual_result": "btnStartQuiz stayed disabled (enabled='false') when Django quiz server was stopped / subjects did not load.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/07_ai_quiz_django_stopped.png",
+      "remarks": "Verified via uiautomator XML."
+    },
+    {
+      "test_case_id": "MOB-255",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: Django quiz server on port 8000 is intentionally STOPPED. get_quiz_subjects.php returned {\"success\":false,\"message\":\"Failed to reach Django subjects endpoint\"}.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/07_ai_quiz_ui_only.png",
+      "remarks": "Per explicit user rule: do not start Django; mark backend-dependent quiz tests BLOCKED."
+    },
+    {
+      "test_case_id": "MOB-260",
+      "execution_status": "Passed",
+      "actual_result": "With Django stopped, AiQuizActivity surfaced AlertDialog 'Failed / Could not fetch subjects from server' cleanly without crashing active foreground screen.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/07_ai_quiz_ui_only.png",
+      "remarks": "Prior-session background-exit crash DEF-023 (AiQuizActivity.java:65 BadTokenException) remains logged separately."
+    },
+    {
+      "test_case_id": "MOB-261",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: Django quiz server stopped so subjects cannot populate and Start Quiz remains disabled.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/07_ai_quiz_django_stopped.png",
+      "remarks": "Backend-dependent AI Quiz test."
+    },
+    {
+      "test_case_id": "MOB-262",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: Django quiz server stopped; QuizPlayer launch not executed.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/07_ai_quiz_django_stopped.png",
+      "remarks": "Backend-dependent AI Quiz test."
+    },
+    {
+      "test_case_id": "MOB-263",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: Django quiz server intentionally stopped.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/07_ai_quiz_django_stopped.png",
+      "remarks": "Backend-dependent AI Quiz test."
+    },
+    {
+      "test_case_id": "MOB-266",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: Django quiz server intentionally stopped (no question generation).",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/07_ai_quiz_django_stopped.png",
+      "remarks": "Backend-dependent AI Quiz test."
+    },
+    {
+      "test_case_id": "MOB-267",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: Django quiz server intentionally stopped.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/07_ai_quiz_django_stopped.png",
+      "remarks": "Backend-dependent AI Quiz test."
+    },
+    {
+      "test_case_id": "MOB-268",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: Django quiz server intentionally stopped.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/07_ai_quiz_django_stopped.png",
+      "remarks": "Backend-dependent AI Quiz test."
+    },
+    {
+      "test_case_id": "MOB-269",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: Django quiz server intentionally stopped.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/07_ai_quiz_django_stopped.png",
+      "remarks": "Backend-dependent AI Quiz test."
+    },
+    {
+      "test_case_id": "MOB-270",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: Django quiz server intentionally stopped.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/07_ai_quiz_django_stopped.png",
+      "remarks": "Backend-dependent AI Quiz test."
+    },
+    {
+      "test_case_id": "MOB-271",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: Django quiz server intentionally stopped.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/07_ai_quiz_django_stopped.png",
+      "remarks": "Backend-dependent AI Quiz test."
+    },
+    {
+      "test_case_id": "MOB-272",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: Django quiz server stopped & strict read-only rule forbids quiz DB submission.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/07_ai_quiz_django_stopped.png",
+      "remarks": "Backend-dependent + write-dependent AI Quiz test."
+    },
+    {
+      "test_case_id": "MOB-273",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked: Django quiz server stopped & strict read-only rule forbids quiz DB submission.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/07_ai_quiz_django_stopped.png",
+      "remarks": "Backend-dependent + write-dependent AI Quiz test."
+    },
+    {
+      "test_case_id": "MOB-277",
+      "execution_status": "Passed",
+      "actual_result": "Tapping Student bottom-nav Community tab opened CommunityChatActivity cleanly (via StudentCommunityActivity redirect).",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/05_community_chat.png",
+      "remarks": "Verified via ADB topResumedActivity in task-930."
+    },
+    {
+      "test_case_id": "MOB-281",
+      "execution_status": "Passed",
+      "actual_result": "CommunityChatActivity loaded live Student/Staff bubbles with timestamps, input composer ('Type your message...'), attachment icon, and Send button. UI defect DEF-029: solid purple square avatars and extra tabs/chips.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/05_community_chat.png",
+      "remarks": "Strictly read-only: NO message sent."
+    },
+    {
+      "test_case_id": "MOB-286",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: sending a chat message writes to learnify_db.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/05_community_chat.png",
+      "remarks": "Requires isolated learnify_test_db or explicit write approval."
+    },
+    {
+      "test_case_id": "MOB-287",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: sending a chat message writes to learnify_db.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/05_community_chat.png",
+      "remarks": "Requires isolated learnify_test_db or explicit write approval."
+    },
+    {
+      "test_case_id": "MOB-288",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: sending a chat message writes to learnify_db.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/05_community_chat.png",
+      "remarks": "Requires isolated learnify_test_db or explicit write approval."
+    },
+    {
+      "test_case_id": "MOB-290",
+      "execution_status": "Passed",
+      "actual_result": "CommunityChatActivity inflated the Student bottom nav menu (Home, AI Quiz, Community highlighted, Profile) accurately.",
+      "evidence_reference": "testing/mobile/reports/screenshots/student/05_community_chat.png",
+      "remarks": "Staff menu check pending Staff session."
+    }
+  ]
+}

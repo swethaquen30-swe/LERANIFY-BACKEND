@@ -1,0 +1,26 @@
+{
+  "_note": "Environment-driven mobile test config template. Never hardcode passwords or production URLs.",
+  "applicationId": "com.example.learnify",
+  "testRunner": "androidx.test.runner.AndroidJUnitRunner",
+  "apiBaseUrlEnv": "LEARNIFY_MOBILE_API_BASE_URL",
+  "defaultTimeoutMs": 15000,
+  "serverTimeoutMs": 40000,
+  "targetSdk": 36,
+  "minSdk": 24,
+  "requiredEnvVars": [
+    "LEARNIFY_MOBILE_API_BASE_URL",
+    "LEARNIFY_TEST_ADMIN_EMAIL",
+    "LEARNIFY_TEST_ADMIN_PASSWORD",
+    "LEARNIFY_TEST_STAFF_EMAIL",
+    "LEARNIFY_TEST_STAFF_PASSWORD",
+    "LEARNIFY_TEST_STUDENT_EMAIL",
+    "LEARNIFY_TEST_STUDENT_PASSWORD"
+  ],
+  "existingTests": [
+    "com.example.learnify.ui.SplashScreenUiTest",
+    "com.example.learnify.ui.LoginScreenUiTest",
+    "com.example.learnify.ui.LoginServerUiTest",
+    "com.example.learnify.ui.ForgotPasswordUiTest",
+    "com.example.learnify.ExampleInstrumentedTest"
+  ]
+}

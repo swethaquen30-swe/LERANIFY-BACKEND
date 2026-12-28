@@ -1,0 +1,325 @@
+{
+  "source": "physical-android-adb-vivo-v2141-android14-admin-readonly",
+  "device": "vivo V2141 (Android 14, SDK 34, 1080x2408, serial 1388583007000TA)",
+  "package": "com.example.learnify v1.0 (versionCode=1)",
+  "mode": "strict-read-only-live-device",
+  "is_synthetic_fixture": false,
+  "generated_at": "2026-12-28T00:42:00+05:30",
+  "results": [
+    {
+      "test_case_id": "MOB-057",
+      "execution_status": "Passed",
+      "actual_result": "AdminDashboardActivity displayed 4 navigation cards (Manage Users, Fee Management, Events & Holidays, Announcements), 4 KPI cards, AD badge, and 4 bottom nav items.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/01_admin_dashboard.png",
+      "remarks": "Verified live on vivo V2141 (Android 14)."
+    },
+    {
+      "test_case_id": "MOB-058",
+      "execution_status": "Passed",
+      "actual_result": "txtTotalStudentsCount populated live from get_total_students.php with value '8'.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/01_admin_dashboard.xml",
+      "remarks": "Verified live via ngrok/Apache."
+    },
+    {
+      "test_case_id": "MOB-059",
+      "execution_status": "Passed",
+      "actual_result": "txtStaffCount populated live from get_total_staff.php with value '4'.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/01_admin_dashboard.xml",
+      "remarks": "Verified live via ngrok/Apache."
+    },
+    {
+      "test_case_id": "MOB-060",
+      "execution_status": "Passed",
+      "actual_result": "txtEventsCount populated live from get_total_events.php with value '5'.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/01_admin_dashboard.xml",
+      "remarks": "Verified live via ngrok/Apache."
+    },
+    {
+      "test_case_id": "MOB-061",
+      "execution_status": "Passed",
+      "actual_result": "txtAttendancePercent formatted to 1 decimal place: '50.0%'.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/01_admin_dashboard.xml",
+      "remarks": "Matches String.format('%.1f%%', percent)."
+    },
+    {
+      "test_case_id": "MOB-066",
+      "execution_status": "Passed",
+      "actual_result": "Tapping card_manage_users navigated to com.example.learnify/.ManageUsersActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/02_manage_users.png",
+      "remarks": "Verified via ADB topResumedActivity (task-777)."
+    },
+    {
+      "test_case_id": "MOB-067",
+      "execution_status": "Passed",
+      "actual_result": "Tapping card_fee_management navigated to com.example.learnify/.FeeManagementActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/03_fee_management.png",
+      "remarks": "Verified via ADB topResumedActivity (task-777)."
+    },
+    {
+      "test_case_id": "MOB-068",
+      "execution_status": "Passed",
+      "actual_result": "Tapping card_events_holidays navigated to com.example.learnify/.EventsHolidaysActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/04_events_holidays.png",
+      "remarks": "Verified via ADB topResumedActivity (task-777)."
+    },
+    {
+      "test_case_id": "MOB-069",
+      "execution_status": "Passed",
+      "actual_result": "Tapping card_announcements navigated to com.example.learnify/.AnnouncementsActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/05_announcements.png",
+      "remarks": "Verified via ADB topResumedActivity (task-777)."
+    },
+    {
+      "test_case_id": "MOB-070",
+      "execution_status": "Passed",
+      "actual_result": "Bottom nav Notifications tab opened AnnouncementsActivity; returning via Back left Notifications tab highlighted on AdminDashboardActivity (minor selection-sync bug).",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/06_admin_notifications.png",
+      "remarks": "nav_manage_users direct bottom-nav tap pending re-login after DEF-001 crash."
+    },
+    {
+      "test_case_id": "MOB-071",
+      "execution_status": "Failed",
+      "actual_result": "CRITICAL DEF-001 REPRODUCED LIVE: tapping txtProfileBadge ('AD') on AdminDashboardActivity threw fatal android.content.ActivityNotFoundException for AdminProfileActivity (missing from AndroidManifest.xml) and crashed PID 18285 at 2026-12-28 00:39:20.318.",
+      "evidence_reference": "testing/mobile/reports/def001_admin_profile_crash_logcat.txt",
+      "remarks": "Fatal crash confirmed on physical vivo V2141 (Android 14). App restarted as PID 18927."
+    },
+    {
+      "test_case_id": "MOB-072",
+      "execution_status": "Failed",
+      "actual_result": "activity_admin_profile.xml is an empty ConstraintLayout (9 lines, zero child views).",
+      "evidence_reference": "testing/mobile/reports/mobile_static_audit.json",
+      "remarks": "Confirmed by direct read-only inspection of layout XML."
+    },
+    {
+      "test_case_id": "MOB-073",
+      "execution_status": "Passed",
+      "actual_result": "ManageUsersActivity loaded live directory rows from get_users.php without crash.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/02_manage_users.png",
+      "remarks": "Verified live (read-only); row 'hdyj' renders blank phone line."
+    },
+    {
+      "test_case_id": "MOB-074",
+      "execution_status": "Passed",
+      "actual_result": "ManageUserAdapter displayed 'Subject: maths' and 'Subject: Maths' for Staff rows.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/02_manage_users.xml",
+      "remarks": "Verified live on vivo V2141."
+    },
+    {
+      "test_case_id": "MOB-075",
+      "execution_status": "Passed",
+      "actual_result": "ManageUserAdapter displayed 'Class: 10th' and 'Class: 10A' for Student rows.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/02_manage_users.xml",
+      "remarks": "Verified live on vivo V2141."
+    },
+    {
+      "test_case_id": "MOB-080",
+      "execution_status": "Passed",
+      "actual_result": "Tapping fabAddUser revealed formContainer overlay with 'Select Role' spinner, CANCEL, and Save buttons.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/07_manage_users_form.png",
+      "remarks": "Verified live; Save NOT tapped (read-only rule)."
+    },
+    {
+      "test_case_id": "MOB-095",
+      "execution_status": "Failed",
+      "actual_result": "DEF-024: item_user.xml renders clickable Edit (btnEdit) and Delete (btnDelete) icon buttons on every row, but ManageUserAdapter.java binds zero click listeners (dead UI controls).",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/02_manage_users.png",
+      "remarks": "Buttons NOT tapped to obey read-only rule; confirmed via ManageUserAdapter.java & item_user.xml."
+    },
+    {
+      "test_case_id": "MOB-096",
+      "execution_status": "Passed",
+      "actual_result": "imgBack and hardware Back both returned cleanly from ManageUsersActivity to AdminDashboardActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/02_manage_users.xml",
+      "remarks": "Verified in task-777 & task-790."
+    },
+    {
+      "test_case_id": "MOB-097",
+      "execution_status": "Passed",
+      "actual_result": "FeeManagementActivity loaded live fee records via get_fees.php('') showing 3 records (swetha Pending, priya Paid, Arun Kumar Pending).",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/03_fee_management.png",
+      "remarks": "Verified live on vivo V2141."
+    },
+    {
+      "test_case_id": "MOB-099",
+      "execution_status": "Passed",
+      "actual_result": "Tapping chipPaid filtered list live to Paid record ('priya', ₹5000.00 paid, ₹0.00 pending). Minor UI bug DEF-026: 'All' chip stayed purple alongside 'Paid' checkmark.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/08_fees_paid.png",
+      "remarks": "Verified live via ADB + UI XML."
+    },
+    {
+      "test_case_id": "MOB-100",
+      "execution_status": "Passed",
+      "actual_result": "Tapping chipPending filtered list live to 2 Pending records ('swetha', 'Arun Kumar'). Minor UI bug DEF-026: 'All' chip stayed purple alongside 'Pending' checkmark.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/09_fees_pending.png",
+      "remarks": "Verified live via ADB + UI XML."
+    },
+    {
+      "test_case_id": "MOB-101",
+      "execution_status": "Passed",
+      "actual_result": "Tapping fabAddFee revealed formAddFee with Student Name, Fee Amount, Pending Amount, and Add Fee button.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/10_fees_form.png",
+      "remarks": "Verified live; Add Fee NOT tapped (read-only rule)."
+    },
+    {
+      "test_case_id": "MOB-105",
+      "execution_status": "Failed",
+      "actual_result": "Code inspection defect: FeeManagementActivity.java:71-75 parses Double amounts with zero negative-amount validation check before calling addFee().",
+      "evidence_reference": "testing/mobile/reports/mobile_static_audit.json",
+      "remarks": "Verified read-only in Java source; not submitted to live DB."
+    },
+    {
+      "test_case_id": "MOB-114",
+      "execution_status": "Passed",
+      "actual_result": "imgBack and hardware Back both returned cleanly from FeeManagementActivity to AdminDashboardActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/03_fee_management.xml",
+      "remarks": "Verified in task-777 & task-790."
+    },
+    {
+      "test_case_id": "MOB-115",
+      "execution_status": "Passed",
+      "actual_result": "EventsHolidaysActivity fetched and displayed live event 'tution farewell' (2026-12-31, Event). Defect DEF-025 observed: txtMonthTitle stuck on hardcoded 'November 2025' above CalendarView showing 'December 2026'.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/04_events_holidays.png",
+      "remarks": "Verified live on vivo V2141."
+    },
+    {
+      "test_case_id": "MOB-119",
+      "execution_status": "Passed",
+      "actual_result": "Tapping fabAddEvent launched AddEventActivity with Event Name, Description (optional), Event Date (YYYY-MM-DD), Holiday/Event radio buttons, and Save Event button.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/11_add_event.png",
+      "remarks": "Verified live; Save Event NOT tapped (read-only rule)."
+    },
+    {
+      "test_case_id": "MOB-129",
+      "execution_status": "Failed",
+      "actual_result": "Code inspection defect: AddEventActivity.java:84 hardcodes req.setCreatedBy(1) instead of using signed-in admin user_id.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_audit.json",
+      "remarks": "Confirmed read-only in Java source."
+    },
+    {
+      "test_case_id": "MOB-132",
+      "execution_status": "Passed",
+      "actual_result": "Hardware Back from AddEventActivity returned to EventsHolidaysActivity; imgBack returned cleanly to AdminDashboardActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/11_add_event.xml",
+      "remarks": "Verified in task-777 & task-790."
+    },
+    {
+      "test_case_id": "MOB-133",
+      "execution_status": "Passed",
+      "actual_result": "AnnouncementsActivity loaded live announcements ('Easter', 'leaves') via get_announcements.php('').",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/05_announcements.png",
+      "remarks": "Verified live on vivo V2141."
+    },
+    {
+      "test_case_id": "MOB-138",
+      "execution_status": "Passed",
+      "actual_result": "Checking cbSchedule revealed scheduleLayout with DatePicker and TimePicker (minor layout defect DEF-026: DatePicker spinner+calendar cramped and TimePicker clipped on 1080px width).",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/12_announcements_schedule.png",
+      "remarks": "Verified live; Send Announcement NOT tapped (read-only rule)."
+    },
+    {
+      "test_case_id": "MOB-145",
+      "execution_status": "Failed",
+      "actual_result": "Code inspection defect: AnnouncementsActivity.java:167 hardcodes created_by=1.",
+      "evidence_reference": "testing/mobile/reports/mobile_static_audit.json",
+      "remarks": "Confirmed read-only in Java source."
+    },
+    {
+      "test_case_id": "MOB-150",
+      "execution_status": "Passed",
+      "actual_result": "imgBack and hardware Back returned cleanly from AnnouncementsActivity to AdminDashboardActivity.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/05_announcements.xml",
+      "remarks": "Verified in task-777 & task-790."
+    },
+    {
+      "test_case_id": "MOB-092",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: creating a live Student writes to learnify_db.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/07_manage_users_form.png",
+      "remarks": "Requires isolated learnify_test_db or explicit write approval."
+    },
+    {
+      "test_case_id": "MOB-093",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: creating a live Staff account writes to learnify_db.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/07_manage_users_form.png",
+      "remarks": "Requires isolated learnify_test_db or explicit write approval."
+    },
+    {
+      "test_case_id": "MOB-094",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: calls add_user.php against live DB.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/07_manage_users_form.png",
+      "remarks": "Requires isolated learnify_test_db."
+    },
+    {
+      "test_case_id": "MOB-107",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: calls add_fee.php against live DB.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/10_fees_form.png",
+      "remarks": "Requires isolated learnify_test_db."
+    },
+    {
+      "test_case_id": "MOB-108",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: calls add_fee.php against live DB.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/10_fees_form.png",
+      "remarks": "Requires isolated learnify_test_db."
+    },
+    {
+      "test_case_id": "MOB-120",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: requires saving an event to live DB.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/11_add_event.png",
+      "remarks": "Requires isolated learnify_test_db."
+    },
+    {
+      "test_case_id": "MOB-125",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: calls add_event.php (Holiday) against live DB.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/11_add_event.png",
+      "remarks": "Requires isolated learnify_test_db."
+    },
+    {
+      "test_case_id": "MOB-126",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: calls add_event.php (Event) against live DB.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/11_add_event.png",
+      "remarks": "Requires isolated learnify_test_db."
+    },
+    {
+      "test_case_id": "MOB-127",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: calls add_event.php against live DB.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/11_add_event.png",
+      "remarks": "Requires isolated learnify_test_db."
+    },
+    {
+      "test_case_id": "MOB-141",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: calls add_announcement.php against live DB.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/05_announcements.png",
+      "remarks": "Requires isolated learnify_test_db."
+    },
+    {
+      "test_case_id": "MOB-142",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: calls add_announcement.php (scheduled) against live DB.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/12_announcements_schedule.png",
+      "remarks": "Requires isolated learnify_test_db."
+    },
+    {
+      "test_case_id": "MOB-143",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: calls add_announcement.php (Staff) against live DB.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/05_announcements.png",
+      "remarks": "Requires isolated learnify_test_db."
+    },
+    {
+      "test_case_id": "MOB-144",
+      "execution_status": "Blocked",
+      "actual_result": "Blocked by read-only safety rule: calls add_announcement.php (Both) against live DB.",
+      "evidence_reference": "testing/mobile/reports/screenshots/admin/05_announcements.png",
+      "remarks": "Requires isolated learnify_test_db."
+    }
+  ]
+}

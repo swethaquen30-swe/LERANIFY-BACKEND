@@ -1,0 +1,339 @@
+{
+  "php": {
+    "total_php_files": 50,
+    "auth_middleware_files": [],
+    "session_start_files": [],
+    "jwt_or_token_files": [],
+    "csrf_token_files": [],
+    "rate_limit_files": [],
+    "prepared_stmt_files": [
+      "add_announcement.php",
+      "add_event.php",
+      "add_fee.php",
+      "add_student_class_mapping.php",
+      "add_user.php",
+      "delete_study_material.php",
+      "delete_user.php",
+      "get_announcements.php",
+      "get_attendance_by_date.php",
+      "get_attendance_summary.php",
+      "get_class_attendance.php",
+      "get_events.php",
+      "get_fees.php",
+      "get_latest_quiz_result.php",
+      "get_messages.php",
+      "get_my_class.php",
+      "get_my_subjects.php",
+      "get_staff_notifications.php",
+      "get_staff_profile.php",
+      "get_student_attendance.php",
+      "get_student_notifications.php",
+      "get_student_subject_count.php",
+      "get_students_for_attendance.php",
+      "get_study_materials.php",
+      "get_user_profile.php",
+      "get_users.php",
+      "login.php",
+      "migrate_plain_passwords.php",
+      "reset_password.php",
+      "save_quiz_answers.php",
+      "save_quiz_result.php",
+      "send_message.php",
+      "submit_attendance.php",
+      "test_add_user.php",
+      "update_admin_password.php",
+      "update_user.php",
+      "upload_study_material.php"
+    ],
+    "raw_sql_interp_risks": [],
+    "cors_wildcard_files": [
+      "config.php",
+      "get_messages.php",
+      "get_my_subjects.php",
+      "get_staff_notifications.php",
+      "get_student_subject_count.php",
+      "send_message.php",
+      "start_quiz.php",
+      "submit_quiz.php"
+    ],
+    "cors_allow_creds_files": [],
+    "security_header_files": {
+      "hsts": [],
+      "csp": [],
+      "x_frame": [],
+      "x_cto": [],
+      "referrer": []
+    },
+    "display_errors_on_files": [
+      "get_my_subjects.php"
+    ],
+    "alter_table_in_request_files": [
+      "get_messages.php",
+      "send_message.php"
+    ],
+    "show_columns_in_request_files": [
+      "get_messages.php",
+      "get_my_subjects.php",
+      "send_message.php"
+    ],
+    "unpaginated_select_files": [
+      "get_admin_dashboard_stats.php",
+      "get_announcements.php",
+      "get_attendance_by_date.php",
+      "get_attendance_summary.php",
+      "get_class_attendance.php",
+      "get_events.php",
+      "get_fees.php",
+      "get_messages.php",
+      "get_overall_attendance.php",
+      "get_staff_notifications.php",
+      "get_staff_profile.php",
+      "get_student_attendance.php",
+      "get_student_notifications.php",
+      "get_student_subject_count.php",
+      "get_students_for_attendance.php",
+      "get_study_materials.php",
+      "get_total_events.php",
+      "get_total_staff.php",
+      "get_total_students.php",
+      "get_user_profile.php",
+      "get_users.php"
+    ],
+    "select_star_files": [
+      "get_announcements.php",
+      "get_events.php",
+      "get_fees.php",
+      "get_latest_quiz_result.php",
+      "list_users.php"
+    ],
+    "upload_files": [
+      {
+        "file": "upload_study_material.php",
+        "has_ext_check": true,
+        "has_finfo_magic": false,
+        "has_size_cap": false,
+        "has_random_name": true,
+        "has_auth": false
+      }
+    ],
+    "delete_unlink_files": [
+      {
+        "file": "delete_study_material.php",
+        "has_realpath": false,
+        "has_basename": false,
+        "has_post_check": false
+      }
+    ],
+    "curl_files": [
+      {
+        "file": "get_quiz_subjects.php",
+        "has_timeout": true,
+        "ssl_verify_disabled": false,
+        "relative_url": false
+      },
+      {
+        "file": "start_quiz.php",
+        "has_timeout": true,
+        "ssl_verify_disabled": false,
+        "relative_url": false
+      },
+      {
+        "file": "submit_quiz.php",
+        "has_timeout": true,
+        "ssl_verify_disabled": false,
+        "relative_url": true
+      }
+    ],
+    "http_get_write_files": [
+      "add_student_class_mapping.php",
+      "get_my_class.php"
+    ],
+    "missing_method_check_write_files": [
+      "add_announcement.php",
+      "add_event.php",
+      "add_fee.php",
+      "add_student_class_mapping.php",
+      "add_user.php",
+      "delete_study_material.php",
+      "delete_user.php",
+      "get_my_class.php",
+      "login.php",
+      "migrate_plain_passwords.php",
+      "reset_password.php",
+      "save_quiz_answers.php",
+      "save_quiz_result.php",
+      "send_message.php",
+      "submit_attendance.php",
+      "test_add_user.php",
+      "update_admin_password.php",
+      "update_user.php"
+    ],
+    "json_encode_error_files": [
+      "add_announcement.php",
+      "add_event.php",
+      "add_fee.php",
+      "add_student_class_mapping.php",
+      "add_user.php",
+      "config.php",
+      "delete_user.php",
+      "get_messages.php",
+      "get_my_subjects.php",
+      "get_staff_notifications.php",
+      "get_student_notifications.php",
+      "get_student_subject_count.php",
+      "send_message.php",
+      "submit_attendance.php",
+      "test_add_user.php",
+      "update_admin_password.php",
+      "update_user.php"
+    ],
+    "command_exec_files": [
+      "get_quiz.php"
+    ],
+    "unserialize_eval_files": [],
+    "password_hash_files": [
+      "add_user.php",
+      "login.php",
+      "migrate_plain_passwords.php",
+      "reset_password.php",
+      "update_admin_password.php"
+    ],
+    "md5_files": [
+      "login.php"
+    ],
+    "pagination_limit_files": [
+      "get_latest_quiz_result.php",
+      "get_my_class.php",
+      "get_my_subjects.php"
+    ],
+    "transaction_files": [
+      "submit_attendance.php"
+    ],
+    "submit_attendance_has_delete_all_risk": true,
+    "submit_attendance_has_loop_query": false,
+    "uploads_htaccess_exists": false,
+    "php_errors_log_bytes": 198799,
+    "root_htaccess": {
+      "exists": false,
+      "options_minus_indexes": false,
+      "server_signature_off": false,
+      "has_hsts": false,
+      "has_csp": false,
+      "has_xfo": false,
+      "has_xcto": false
+    }
+  },
+  "django": {
+    "accessible": true,
+    "debug_true": true,
+    "allowed_hosts_wildcard": true,
+    "cors_allow_all": false,
+    "hardcoded_secret_key": true,
+    "hardcoded_db_password": true,
+    "rest_permission_classes_configured": false,
+    "rest_throttling_configured": false,
+    "csrf_middleware_enabled": true,
+    "has_permission_classes_in_views": false,
+    "has_shell_exec_in_views": false,
+    "has_select_related_or_prefetch": false,
+    "has_order_by_random": false,
+    "has_one_to_one_quiz_result": true,
+    "has_integrity_error_handling": false,
+    "has_generate_tuple_bug": true,
+    "quiz_urls_count": 3
+  },
+  "react": {
+    "ts_tsx_files": 60,
+    "xss_sinks": {
+      "dangerouslySetInnerHTML": [],
+      "eval": [],
+      "innerHTML": [],
+      "documentWrite": []
+    },
+    "polling_files": [],
+    "memo_files": [
+      "AdminEventsPage.tsx",
+      "AdminFeesPage.tsx",
+      "AdminUsersPage.tsx",
+      "StaffAttendancePage.tsx",
+      "StaffMaterialsPage.tsx",
+      "StaffNotificationsPage.tsx",
+      "StudentAnnouncementsPage.tsx",
+      "StudentClassesPage.tsx",
+      "StudentMaterialsPage.tsx",
+      "StudentNotificationsPage.tsx",
+      "StudentSubjectsPage.tsx"
+    ],
+    "lazy_files": [],
+    "abort_controller_files": [
+      "AdminAnnouncementsPage.tsx",
+      "AdminEventsPage.tsx",
+      "AdminFeesPage.tsx",
+      "AdminHomePage.tsx",
+      "AdminProfilePage.tsx",
+      "AdminUsersPage.tsx",
+      "CommunityChatPage.tsx",
+      "StaffAttendancePage.tsx",
+      "StaffMaterialsPage.tsx",
+      "StaffNotificationsPage.tsx",
+      "StaffOverviewPage.tsx",
+      "StaffProfilePage.tsx",
+      "StudentAiQuizPage.tsx",
+      "StudentAnnouncementsPage.tsx",
+      "StudentClassesPage.tsx",
+      "StudentMaterialsPage.tsx",
+      "StudentNotificationsPage.tsx",
+      "StudentOverviewPage.tsx",
+      "StudentProfilePage.tsx",
+      "StudentSubjectsPage.tsx"
+    ],
+    "storage_keys": [],
+    "has_csp_in_index_html": false,
+    "has_dompurify": false,
+    "has_tanstack_query": false
+  },
+  "android": {
+    "accessible": true,
+    "java_files": 97,
+    "has_webview": [],
+    "has_exported_true": [
+      ".SplashActivity"
+    ],
+    "has_sql_raw": [],
+    "has_encrypted_prefs": false,
+    "has_cert_pinning": false,
+    "has_root_detection": false,
+    "has_okhttp_cache": false,
+    "has_recycler_view_files": [
+      "AnnouncementsActivity.java",
+      "AnnouncementsAdapter.java",
+      "ClassesAdapter.java",
+      "CommunityChatActivity.java",
+      "EventsAdapter.java",
+      "EventsHolidaysActivity.java",
+      "FeeAdapter.java",
+      "FeeManagementActivity.java",
+      "FeeRecordAdapter.java",
+      "ManageUserAdapter.java",
+      "ManageUsersActivity.java",
+      "MessageAdapter.java",
+      "MyClassesActivity.java",
+      "NotificationActivity.java",
+      "NotificationAdapter.java",
+      "ScoreAdapter.java",
+      "StaffAttendanceActivity.java",
+      "StaffNotificationActivity.java",
+      "StaffNotificationAdapter.java",
+      "StudentAttendanceAdapter.java",
+      "StudyMaterialAdapter.java",
+      "StudyMaterialsActivity.java",
+      "SubjectAdapter.java",
+      "UploadMaterialActivity.java",
+      "UserAdapter.java"
+    ],
+    "has_glide_or_picasso": false,
+    "has_proguard_minify": false,
+    "has_debug_logging_body": true,
+    "has_chat_polling_4s": true
+  }
+}

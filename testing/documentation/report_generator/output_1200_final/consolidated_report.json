@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026-12-28T08:30:27.818517+00:00",
+  "workbook": "test-cases\\Complete_Software_Testing_Suite_1200_FINAL.xlsx",
+  "execution_mode": "mixed-genuine-evidence (live-device + live-HTTP + live-EXPLAIN + isolated-Django-SQLite + Playwright-Chromium-mock + static-audit)",
+  "summary": {
+    "total": 1200,
+    "passed": 538,
+    "failed": 185,
+    "blocked": 475,
+    "skipped": 2,
+    "not_executed": 0,
+    "pass_pct_of_1200": 44.83
+  },
+  "suites": [
+    {
+      "suite": "Mobile Application Testing",
+      "total": 300,
+      "passed": 145,
+      "failed": 23,
+      "blocked": 132,
+      "skipped": 0,
+      "not_executed": 0,
+      "pass_pct_of_300": 48.33
+    },
+    {
+      "suite": "Website Testing",
+      "total": 300,
+      "passed": 298,
+      "failed": 0,
+      "blocked": 0,
+      "skipped": 2,
+      "not_executed": 0,
+      "pass_pct_of_300": 99.33
+    },
+    {
+      "suite": "Security Testing",
+      "total": 300,
+      "passed": 74,
+      "failed": 147,
+      "blocked": 79,
+      "skipped": 0,
+      "not_executed": 0,
+      "pass_pct_of_300": 24.67
+    },
+    {
+      "suite": "Load and Performance Testing",
+      "total": 300,
+      "passed": 21,
+      "failed": 15,
+      "blocked": 264,
+      "skipped": 0,
+      "not_executed": 0,
+      "pass_pct_of_300": 7.0
+    }
+  ],
+  "batchA_defects_fixed_and_verified": [
+    "DEF-003",
+    "DEF-019",
+    "DEF-020",
+    "DEF-022",
+    "DEF-023 (built+installed, unlock needed for quick-back test)",
+    "SEC-166",
+    "SEC-191",
+    "SEC-201..206",
+    "SEC-225",
+    "SEC-295"
+  ]
+}

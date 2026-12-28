@@ -1,0 +1,18 @@
+{
+  "_note": "Explicitly excluded targets to protect live/production data and active tunnels.",
+  "blockedHostPatterns": [
+    "ngrok-free.dev",
+    "ngrok.io",
+    "prod.",
+    "production."
+  ],
+  "blockedPaths": [
+    "update_admin_password.php",
+    "test_add_user.php",
+    "delete_user.php",
+    "delete_study_material.php",
+    "submit_attendance.php",
+    "add_user.php",
+    "reset_password.php"
+  ]
+}

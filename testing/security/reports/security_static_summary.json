@@ -1,0 +1,523 @@
+{
+  "generated_at": "2026-12-27T18:40:22.110064+00:00",
+  "mode": "read-only-static",
+  "scanners": [
+    {
+      "scanner": "static_php_audit.py",
+      "status": "Executed",
+      "findings": 47
+    },
+    {
+      "scanner": "secret_pattern_scan.py",
+      "status": "Executed",
+      "findings": 5
+    },
+    {
+      "scanner": "android_manifest_audit.py",
+      "status": "Executed",
+      "findings": 3
+    },
+    {
+      "scanner": "header_cors_checker.py",
+      "status": "Not Executed",
+      "reason": "Requires approved staging URL and SECURITY_ALLOW_HTTP=true"
+    }
+  ],
+  "total_findings": 55,
+  "by_severity": {
+    "Medium": 21,
+    "High": 26,
+    "Critical": 8
+  },
+  "all_findings": [
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-013",
+      "severity": "Medium",
+      "file": "add_announcement.php",
+      "line": 52,
+      "title": "Raw DB error possibly returned to client",
+      "recommendation": "Return generic JSON error message; log technical details server-side."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-013",
+      "severity": "Medium",
+      "file": "add_event.php",
+      "line": 47,
+      "title": "Raw DB error possibly returned to client",
+      "recommendation": "Return generic JSON error message; log technical details server-side."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-013",
+      "severity": "Medium",
+      "file": "add_fee.php",
+      "line": 45,
+      "title": "Raw DB error possibly returned to client",
+      "recommendation": "Return generic JSON error message; log technical details server-side."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-013",
+      "severity": "Medium",
+      "file": "add_student_class_mapping.php",
+      "line": 31,
+      "title": "Raw DB error possibly returned to client",
+      "recommendation": "Return generic JSON error message; log technical details server-side."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-017",
+      "severity": "High",
+      "file": "add_student_class_mapping.php",
+      "line": 22,
+      "title": "HTTP GET state-mutating INSERT endpoint",
+      "recommendation": "Enforce POST + auth on mutating endpoints; never INSERT on HTTP GET."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-013",
+      "severity": "Medium",
+      "file": "add_user.php",
+      "line": 90,
+      "title": "Raw DB error possibly returned to client",
+      "recommendation": "Return generic JSON error message; log technical details server-side."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-004",
+      "severity": "High",
+      "file": "config.php",
+      "line": 6,
+      "title": "Wildcard CORS header (Access-Control-Allow-Origin: *)",
+      "recommendation": "Replace wildcard with an explicit allowlist of trusted origins."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-013",
+      "severity": "Medium",
+      "file": "config.php",
+      "line": 31,
+      "title": "Raw DB error possibly returned to client",
+      "recommendation": "Return generic JSON error message; log technical details server-side."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-013",
+      "severity": "Medium",
+      "file": "db_check.php",
+      "line": 12,
+      "title": "Raw DB error possibly returned to client",
+      "recommendation": "Return generic JSON error message; log technical details server-side."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-015",
+      "severity": "High",
+      "file": "db_check.php",
+      "line": 1,
+      "title": "Exposed DB connectivity check script",
+      "recommendation": "Remove or restrict db_check.php from HTTP access."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-010",
+      "severity": "Critical",
+      "file": "delete_study_material.php",
+      "line": 37,
+      "title": "Disk unlink() call (verify canonical path & auth)",
+      "recommendation": "Authenticate caller, verify realpath stays inside uploads/, reject non-POST."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-013",
+      "severity": "Medium",
+      "file": "delete_user.php",
+      "line": 17,
+      "title": "Raw DB error possibly returned to client",
+      "recommendation": "Return generic JSON error message; log technical details server-side."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-004",
+      "severity": "High",
+      "file": "get_messages.php",
+      "line": 4,
+      "title": "Wildcard CORS header (Access-Control-Allow-Origin: *)",
+      "recommendation": "Replace wildcard with an explicit allowlist of trusted origins."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-006",
+      "severity": "High",
+      "file": "get_messages.php",
+      "line": 14,
+      "title": "DDL ALTER TABLE inside request handler",
+      "recommendation": "Move schema changes to versioned DB migrations; remove from request paths."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-013",
+      "severity": "Medium",
+      "file": "get_messages.php",
+      "line": 49,
+      "title": "Raw DB error possibly returned to client",
+      "recommendation": "Return generic JSON error message; log technical details server-side."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-017",
+      "severity": "High",
+      "file": "get_my_class.php",
+      "line": 105,
+      "title": "HTTP GET state-mutating INSERT endpoint",
+      "recommendation": "Enforce POST + auth on mutating endpoints; never INSERT on HTTP GET."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-004",
+      "severity": "High",
+      "file": "get_my_subjects.php",
+      "line": 3,
+      "title": "Wildcard CORS header (Access-Control-Allow-Origin: *)",
+      "recommendation": "Replace wildcard with an explicit allowlist of trusted origins."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-005",
+      "severity": "High",
+      "file": "get_my_subjects.php",
+      "line": 6,
+      "title": "Runtime display_errors enabled",
+      "recommendation": "Set display_errors=0 in API endpoints and log server-side only."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-013",
+      "severity": "Medium",
+      "file": "get_my_subjects.php",
+      "line": 26,
+      "title": "Raw DB error possibly returned to client",
+      "recommendation": "Return generic JSON error message; log technical details server-side."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-016",
+      "severity": "High",
+      "file": "get_my_subjects.php",
+      "line": 93,
+      "title": "Commented-out conditional (known PHP syntax defect)",
+      "recommendation": "Inspect line for accidental commented-out control statement."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-007",
+      "severity": "High",
+      "file": "get_quiz.php",
+      "line": 29,
+      "title": "Command execution call detected",
+      "recommendation": "Avoid shell execution; use strict allowlist or HTTP/IPC service."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-004",
+      "severity": "High",
+      "file": "get_staff_notifications.php",
+      "line": 3,
+      "title": "Wildcard CORS header (Access-Control-Allow-Origin: *)",
+      "recommendation": "Replace wildcard with an explicit allowlist of trusted origins."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-013",
+      "severity": "Medium",
+      "file": "get_staff_notifications.php",
+      "line": 22,
+      "title": "Raw DB error possibly returned to client",
+      "recommendation": "Return generic JSON error message; log technical details server-side."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-013",
+      "severity": "Medium",
+      "file": "get_student_notifications.php",
+      "line": 53,
+      "title": "Raw DB error possibly returned to client",
+      "recommendation": "Return generic JSON error message; log technical details server-side."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-004",
+      "severity": "High",
+      "file": "get_student_subject_count.php",
+      "line": 3,
+      "title": "Wildcard CORS header (Access-Control-Allow-Origin: *)",
+      "recommendation": "Replace wildcard with an explicit allowlist of trusted origins."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-013",
+      "severity": "Medium",
+      "file": "get_student_subject_count.php",
+      "line": 27,
+      "title": "Raw DB error possibly returned to client",
+      "recommendation": "Return generic JSON error message; log technical details server-side."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-002",
+      "severity": "Critical",
+      "file": "list_users.php",
+      "line": 17,
+      "title": "Public full-table SELECT * FROM users dump",
+      "recommendation": "Remove list_users.php from webroot; never expose password hashes."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-013",
+      "severity": "Medium",
+      "file": "list_users.php",
+      "line": 12,
+      "title": "Raw DB error possibly returned to client",
+      "recommendation": "Return generic JSON error message; log technical details server-side."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-003",
+      "severity": "Critical",
+      "file": "login.php",
+      "line": 100,
+      "title": "Unauthenticated password reset without token/OTP",
+      "recommendation": "Require time-limited single-use reset token or OTP before password update."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-008",
+      "severity": "High",
+      "file": "login.php",
+      "line": 87,
+      "title": "Login debug enumeration / preview leak flag",
+      "recommendation": "Disable debug output in production login responses and logs."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-012",
+      "severity": "Medium",
+      "file": "login.php",
+      "line": 80,
+      "title": "Legacy MD5 password handling detected",
+      "recommendation": "Remove MD5 fallback once all accounts are migrated to bcrypt/Argon2id."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-003",
+      "severity": "Critical",
+      "file": "migrate_plain_passwords.php",
+      "line": 60,
+      "title": "Unauthenticated password reset without token/OTP",
+      "recommendation": "Require time-limited single-use reset token or OTP before password update."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-013",
+      "severity": "Medium",
+      "file": "migrate_plain_passwords.php",
+      "line": 32,
+      "title": "Raw DB error possibly returned to client",
+      "recommendation": "Return generic JSON error message; log technical details server-side."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-003",
+      "severity": "Critical",
+      "file": "reset_password.php",
+      "line": 45,
+      "title": "Unauthenticated password reset without token/OTP",
+      "recommendation": "Require time-limited single-use reset token or OTP before password update."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-004",
+      "severity": "High",
+      "file": "send_message.php",
+      "line": 4,
+      "title": "Wildcard CORS header (Access-Control-Allow-Origin: *)",
+      "recommendation": "Replace wildcard with an explicit allowlist of trusted origins."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-006",
+      "severity": "High",
+      "file": "send_message.php",
+      "line": 53,
+      "title": "DDL ALTER TABLE inside request handler",
+      "recommendation": "Move schema changes to versioned DB migrations; remove from request paths."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-013",
+      "severity": "Medium",
+      "file": "send_message.php",
+      "line": 82,
+      "title": "Raw DB error possibly returned to client",
+      "recommendation": "Return generic JSON error message; log technical details server-side."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-004",
+      "severity": "High",
+      "file": "start_quiz.php",
+      "line": 3,
+      "title": "Wildcard CORS header (Access-Control-Allow-Origin: *)",
+      "recommendation": "Replace wildcard with an explicit allowlist of trusted origins."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-004",
+      "severity": "High",
+      "file": "submit_quiz.php",
+      "line": 3,
+      "title": "Wildcard CORS header (Access-Control-Allow-Origin: *)",
+      "recommendation": "Replace wildcard with an explicit allowlist of trusted origins."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-011",
+      "severity": "High",
+      "file": "submit_quiz.php",
+      "line": 112,
+      "title": "Relative curl_init URL (fails silently / Host-header risk)",
+      "recommendation": "Use explicit internal URL or direct function call instead of relative cURL."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-013",
+      "severity": "Medium",
+      "file": "test_add_user.php",
+      "line": 94,
+      "title": "Raw DB error possibly returned to client",
+      "recommendation": "Return generic JSON error message; log technical details server-side."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-014",
+      "severity": "High",
+      "file": "test_add_user.php",
+      "line": 1,
+      "title": "Exposed test user insert script in webroot",
+      "recommendation": "Remove test fixture script from Apache webroot."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-001",
+      "severity": "Critical",
+      "file": "update_admin_password.php",
+      "line": 1,
+      "title": "Exposed admin password reset utility script",
+      "recommendation": "Remove from webroot or enforce CLI-only execution."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-003",
+      "severity": "Critical",
+      "file": "update_admin_password.php",
+      "line": 7,
+      "title": "Unauthenticated password reset without token/OTP",
+      "recommendation": "Require time-limited single-use reset token or OTP before password update."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-013",
+      "severity": "Medium",
+      "file": "update_admin_password.php",
+      "line": 23,
+      "title": "Raw DB error possibly returned to client",
+      "recommendation": "Return generic JSON error message; log technical details server-side."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-013",
+      "severity": "Medium",
+      "file": "update_user.php",
+      "line": 26,
+      "title": "Raw DB error possibly returned to client",
+      "recommendation": "Return generic JSON error message; log technical details server-side."
+    },
+    {
+      "scanner": "static_php_audit.py",
+      "rule_id": "SEC-RULE-009",
+      "severity": "High",
+      "file": "upload_study_material.php",
+      "line": 14,
+      "title": "File upload handler using extension check (verify magic bytes & size)",
+      "recommendation": "Validate MIME magic bytes (%PDF-), cap file size, and store outside webroot."
+    },
+    {
+      "scanner": "secret_pattern_scan.py",
+      "rule_id": "SECRET-004",
+      "severity": "High",
+      "file": "config.php",
+      "line": 20,
+      "title": "Hardcoded password assignment literal",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scanner": "secret_pattern_scan.py",
+      "rule_id": "SECRET-004",
+      "severity": "High",
+      "file": "db_check.php",
+      "line": 4,
+      "title": "Hardcoded password assignment literal",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scanner": "secret_pattern_scan.py",
+      "rule_id": "SECRET-004",
+      "severity": "High",
+      "file": "list_users.php",
+      "line": 4,
+      "title": "Hardcoded password assignment literal",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scanner": "secret_pattern_scan.py",
+      "rule_id": "SECRET-004",
+      "severity": "High",
+      "file": "update_admin_password.php",
+      "line": 4,
+      "title": "Hardcoded password assignment literal",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scanner": "secret_pattern_scan.py",
+      "rule_id": "SECRET-005",
+      "severity": "Medium",
+      "file": "update_admin_password.php",
+      "line": 17,
+      "title": "Hardcoded test_password JSON key",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scanner": "android_manifest_audit.py",
+      "rule_id": "MASVS-BACKUP-001",
+      "severity": "High",
+      "file": "AndroidManifest.xml",
+      "title": "android:allowBackup='true' exposes SharedPreferences/app data to backups"
+    },
+    {
+      "scanner": "android_manifest_audit.py",
+      "rule_id": "MASVS-NET-001",
+      "severity": "High",
+      "file": "AndroidManifest.xml",
+      "title": "android:usesCleartextTraffic='true' allows unencrypted HTTP traffic"
+    },
+    {
+      "scanner": "android_manifest_audit.py",
+      "rule_id": "APP-CRASH-001",
+      "severity": "Critical",
+      "file": "AndroidManifest.xml",
+      "title": "AdminProfileActivity launched by AdminDashboardActivity is missing from AndroidManifest.xml"
+    }
+  ]
+}

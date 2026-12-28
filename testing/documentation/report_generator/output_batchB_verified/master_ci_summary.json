@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-12-28T13:19:43.406168+00:00",
+  "title": "Learnify \u2014 Master Test Report (Batch B Verified Checkpoint)",
+  "total": 1200,
+  "executed": 741,
+  "passed": 581,
+  "failed": 160,
+  "blocked": 457,
+  "skipped": 2,
+  "pass_rate_of_executed": "78.41%",
+  "suites": [
+    {
+      "suite": "Mobile (Android)",
+      "total": 300,
+      "executed": 168,
+      "passed": 148,
+      "failed": 20,
+      "blocked": 132,
+      "skipped": 0,
+      "mode": "live-device + static"
+    },
+    {
+      "suite": "Website (Playwright)",
+      "total": 300,
+      "executed": 298,
+      "passed": 298,
+      "failed": 0,
+      "blocked": 0,
+      "skipped": 2,
+      "mode": "chromium-mock"
+    },
+    {
+      "suite": "Security",
+      "total": 300,
+      "executed": 230,
+      "passed": 102,
+      "failed": 128,
+      "blocked": 70,
+      "skipped": 0,
+      "mode": "static + live-HTTP + SQLi"
+    },
+    {
+      "suite": "Performance",
+      "total": 300,
+      "executed": 45,
+      "passed": 33,
+      "failed": 12,
+      "blocked": 255,
+      "skipped": 0,
+      "mode": "static + baselines + 10-VU"
+    }
+  ]
+}

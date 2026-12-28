@@ -1,0 +1,74 @@
+name: Learnify QA - Static, Excel & Security Audit
+
+# Template stored inside testing/ci/workflows/ (copy to .github/workflows/ only when approved).
+# Safe by design: zero live DB, zero HTTP attacks, zero secrets required.
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'testing/**'
+      - '*.php'
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  static-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up PHP 8.2
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          tools: none
+
+      - name: Lint all root PHP backend files
+        run: |
+          ERR=0
+          for f in *.php; do php -l "$f" || ERR=1; done
+          exit $ERR
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Compile-check all Python QA scripts
+        run: python -m compileall -q testing/
+
+      - name: Validate 1,200 test cases & strict OOXML Excel workbook
+        run: python testing/test-cases/validate_suite.py
+
+      - name: Run read-only static security audit
+        run: python testing/security/scanners/run_static_security_suite.py --repo-root . --output-dir testing/security/reports
+
+      - name: Run coverage audit
+        run: python testing/documentation/coverage_audit.py
+
+      - name: Generate consolidated sanitized QA reports
+        run: python testing/documentation/report_generator/generate_reports.py --from-suite --ingest
+
+      - name: Publish Step Summary
+        run: |
+          echo "## Learnify Static, Excel & Security Audit" >> "$GITHUB_STEP_SUMMARY"
+          echo "- PHP syntax lint: executed across all root *.php files" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Excel strict OOXML validation: 1,200 unique cases (5 sheets)" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Read-only static security audit: uploaded as artifact" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload QA reports artifact
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: learnify-qa-static-reports
+          path: |
+            testing/security/reports/
+            testing/documentation/report_generator/output/
+            testing/test-cases/Complete_Software_Testing_Suite.xlsx
+          retention-days: 14

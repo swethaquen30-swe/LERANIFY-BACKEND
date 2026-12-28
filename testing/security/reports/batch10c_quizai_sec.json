@@ -1,0 +1,44 @@
+{
+  "source": "batch10c-quizai-readonly-sec-and-def001-retest",
+  "generated_at": "2026-12-28T08:17:37.030481+00:00",
+  "formula_hits": 0,
+  "total_csv_cells": 15000,
+  "csv_file_count": 10,
+  "results": [
+    {
+      "test_case_id": "SEC-163",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE READ-ONLY CLI] quiz_ai.py rejected '--help' (exit=1, 54.24ms) and '-c' (exit=1, 72.91ms) with allowlist error 'Invalid subject selected'.",
+      "evidence_reference": "testing/security/reports/batch10c_quizai_sec.json",
+      "remarks": "Read-only local CLI check against C:\\learnify_ai\\quiz_ai.py (zero DB/file writes)."
+    },
+    {
+      "test_case_id": "SEC-164",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE READ-ONLY CLI] SUBJECT_MAP allowlist rejected '../../etc/passwd' (exit=1, 54.3ms) and 'physics;whoami' (exit=1, 51.97ms) with 'Invalid subject selected'.",
+      "evidence_reference": "testing/security/reports/batch10c_quizai_sec.json",
+      "remarks": "Read-only local CLI check against C:\\learnify_ai\\quiz_ai.py."
+    },
+    {
+      "test_case_id": "SEC-165",
+      "execution_status": "Failed",
+      "actual_result": "[STATIC + DATA CHECK] quiz_ai.py outputs raw CSV values as JSON with no formula-prefix sanitization; 0 of 15000 CSV cells across 10 datasets begin with =/+/-/@ (e.g., math expressions/negatives).",
+      "evidence_reference": "testing/security/reports/batch10c_quizai_sec.json",
+      "remarks": "Output format is JSON (not CSV export), mitigating direct Excel injection unless downstream consumer writes CSV."
+    },
+    {
+      "test_case_id": "SEC-166",
+      "execution_status": "Failed",
+      "actual_result": "[STATIC SOURCE DEFECT] C:\\learnify_ai\\quiz_ai.py:61 returns f\"Dataset not found: {dataset_file}\" \u2014 leaks absolute local filesystem path when CSV is missing.",
+      "evidence_reference": "testing/security/reports/batch10c_quizai_sec.json",
+      "remarks": "Static inspection of C:\\learnify_ai\\quiz_ai.py lines 57-62."
+    },
+    {
+      "test_case_id": "SEC-260",
+      "execution_status": "Passed",
+      "actual_result": "[RETEST LIVE DEVICE] DEF-001 fixed: .AdminProfileActivity declared (android:exported=\"false\") in AndroidManifest.xml. Rebuilt APK (10.37 MB) installed via adb install -r and live-verified 9/9 PASS on vivo V2141 (zero ActivityNotFoundException).",
+      "evidence_reference": "testing/documentation/Retest_Status_DEF001_MOB072_Phase1.md",
+      "remarks": "Updated from static Failed after approved DEF-001 fix and live-device retest."
+    }
+  ]
+}

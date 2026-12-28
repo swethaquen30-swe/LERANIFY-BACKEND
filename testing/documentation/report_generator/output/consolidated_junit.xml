@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Learnify Complete Software Testing Suite" tests="1200" failures="0" skipped="1200">
+  <testsuite name="Mobile Application Testing" tests="300" failures="0" errors="0" skipped="300" time="0.00">
+    <testcase classname="Mobile Application Testing" name="suite_summary" time="0.00"><skipped message="Master suite baseline: 300 cases Not Executed dynamically."/></testcase>
+  </testsuite>
+  <testsuite name="Website Testing" tests="300" failures="0" errors="0" skipped="300" time="0.00">
+    <testcase classname="Website Testing" name="suite_summary" time="0.00"><skipped message="Master suite baseline: 300 cases Not Executed dynamically."/></testcase>
+  </testsuite>
+  <testsuite name="Security Testing" tests="300" failures="0" errors="0" skipped="300" time="0.00">
+    <testcase classname="Security Testing" name="suite_summary" time="0.00"><skipped message="Master suite baseline: 300 cases Not Executed dynamically."/></testcase>
+  </testsuite>
+  <testsuite name="Load and Performance Testing" tests="300" failures="0" errors="0" skipped="300" time="0.00">
+    <testcase classname="Load and Performance Testing" name="suite_summary" time="0.00"><skipped message="Master suite baseline: 300 cases Not Executed dynamically."/></testcase>
+  </testsuite>
+</testsuites>

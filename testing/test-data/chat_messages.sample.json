@@ -1,0 +1,27 @@
+{
+  "_note": "Synthetic Community Chat fixtures aligned to get_messages.php and send_message.php.",
+  "polling_interval_ms": 4000,
+  "poll_failure_limit": 6,
+  "messages": [
+    {
+      "message_id": 5001,
+      "sender_id": 9201,
+      "sender_role": "STUDENT",
+      "recipient_role": "STAFF",
+      "recipient_id": null,
+      "message": "Synthetic question regarding Physics study material.",
+      "created_at": "2026-01-15 10:00:00"
+    },
+    {
+      "message_id": 5002,
+      "sender_id": 9101,
+      "sender_role": "STAFF",
+      "recipient_role": "STUDENT",
+      "recipient_id": null,
+      "message": "Synthetic staff reply visible in student community feed.",
+      "created_at": "2026-01-15 10:02:15"
+    }
+  ],
+  "xss_probe_string": "<img src=x onerror=alert(1)>",
+  "sql_probe_string": "' OR '1'='1"
+}

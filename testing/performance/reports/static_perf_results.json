@@ -1,0 +1,29 @@
+{
+  "source": "static-performance-bundle-audit",
+  "generated_at": "2026-12-27T18:15:33.921330+00:00",
+  "is_synthetic_fixture": false,
+  "count": 3,
+  "results": [
+    {
+      "test_case_id": "PERF-239",
+      "execution_status": "Failed",
+      "actual_result": "Static bundle audit executed: total dist=565.96 KB, largest JS chunk assets\\index-BfFvbgnf.js = 515.96 KB (exceeds 500.0 KB threshold); 0 secret hits.",
+      "evidence_reference": "testing/performance/reports/web_bundle_audit.json",
+      "remarks": "Static dist/ audit only; no live load test executed."
+    },
+    {
+      "test_case_id": "PERF-240",
+      "execution_status": "Failed",
+      "actual_result": "Static source check: App.tsx eagerly imports all page components (0 lazy() routes found), explaining the 515.96 KB single JS chunk.",
+      "evidence_reference": "testing/performance/reports/web_bundle_audit.json",
+      "remarks": "Read-only static check of learnify-web/src/App.tsx."
+    },
+    {
+      "test_case_id": "PERF-263",
+      "execution_status": "Passed",
+      "actual_result": "Static bundle audit: Tailwind CSS v4 asset assets\\index-DkAmCWjk.css = 49.5 KB (<= 100 KB target).",
+      "evidence_reference": "testing/performance/reports/web_bundle_audit.json",
+      "remarks": "Static dist/ audit only; no live browser CLS/LCP measurement."
+    }
+  ]
+}

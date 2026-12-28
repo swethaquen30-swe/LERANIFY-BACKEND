@@ -1,0 +1,231 @@
+{
+  "source": "live-apache-http-readonly-batch10a",
+  "generated_at": "2026-12-28T08:15:04.519992+00:00",
+  "target": "http://127.0.0.1/Learnify",
+  "method": "read-only GET/HEAD/OPTIONS only",
+  "probes": {
+    "SEC-081": {
+      "status": 403,
+      "url": "update_admin_password.php"
+    },
+    "SEC-102": {
+      "status": 403,
+      "url": "update_admin_password.php"
+    },
+    "SEC-082": {
+      "status": 403,
+      "url": "list_users.php"
+    },
+    "SEC-084": {
+      "status": 403,
+      "url": "db_check.php"
+    },
+    "SEC-085": {
+      "status": 403,
+      "url": "test_add_user.php"
+    },
+    "SEC-087": {
+      "status": 403,
+      "url": "debug_archive/"
+    },
+    "SEC-088": {
+      "status": 403,
+      "url": "php_errors.log"
+    },
+    "SEC-089": {
+      "status": 403,
+      "url": "payload.json"
+    },
+    "SEC-090": {
+      "status": 403,
+      "url": "Learnify.code-workspace"
+    },
+    "SEC-099": {
+      "status": 403,
+      "url": "uploads/"
+    },
+    "SEC-101": {
+      "status": 403,
+      "url": ".git/HEAD"
+    },
+    "SEC-189": {
+      "status": 403,
+      "url": "uploads/study_materials/shell.php"
+    },
+    "SEC-091": {
+      "status": 404
+    },
+    "SEC-198": {
+      "status": 405
+    },
+    "SEC-190_191": {
+      "status": 200,
+      "x_cto": "nosniff",
+      "content_disposition": ""
+    },
+    "SEC-206": {
+      "status": 200,
+      "acao": "*",
+      "acam": "GET, POST, PUT, DELETE, OPTIONS"
+    },
+    "SEC-212": {
+      "status": 200,
+      "server": "Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12",
+      "x_powered_by": "PHP/8.2.12"
+    },
+    "SEC-240": {
+      "status": 500,
+      "has_trace": false,
+      "body_len": 0
+    },
+    "SEC-241": {
+      "status": 403
+    },
+    "SEC-018": {
+      "status": 200,
+      "body_len": 56
+    }
+  },
+  "results": [
+    {
+      "test_case_id": "SEC-081",
+      "execution_status": "Passed",
+      "actual_result": "[RETEST LIVE HTTP] GET /update_admin_password.php returned HTTP 403 (blocked).",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    },
+    {
+      "test_case_id": "SEC-102",
+      "execution_status": "Passed",
+      "actual_result": "[RETEST LIVE HTTP] GET /update_admin_password.php returned HTTP 403 (blocked).",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    },
+    {
+      "test_case_id": "SEC-082",
+      "execution_status": "Passed",
+      "actual_result": "[RETEST LIVE HTTP] GET /list_users.php returned HTTP 403 (blocked).",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    },
+    {
+      "test_case_id": "SEC-084",
+      "execution_status": "Passed",
+      "actual_result": "[RETEST LIVE HTTP] GET /db_check.php returned HTTP 403 (blocked).",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    },
+    {
+      "test_case_id": "SEC-085",
+      "execution_status": "Passed",
+      "actual_result": "[RETEST LIVE HTTP] GET /test_add_user.php returned HTTP 403 (blocked).",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    },
+    {
+      "test_case_id": "SEC-087",
+      "execution_status": "Passed",
+      "actual_result": "[RETEST LIVE HTTP] GET /debug_archive/ returned HTTP 403 (blocked).",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    },
+    {
+      "test_case_id": "SEC-088",
+      "execution_status": "Passed",
+      "actual_result": "[RETEST LIVE HTTP] GET /php_errors.log returned HTTP 403 (blocked).",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    },
+    {
+      "test_case_id": "SEC-089",
+      "execution_status": "Passed",
+      "actual_result": "[RETEST LIVE HTTP] GET /payload.json returned HTTP 403 (blocked).",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    },
+    {
+      "test_case_id": "SEC-090",
+      "execution_status": "Passed",
+      "actual_result": "[RETEST LIVE HTTP] GET /Learnify.code-workspace returned HTTP 403 (blocked).",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    },
+    {
+      "test_case_id": "SEC-099",
+      "execution_status": "Passed",
+      "actual_result": "[RETEST LIVE HTTP] GET /uploads/ returned HTTP 403 (blocked).",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    },
+    {
+      "test_case_id": "SEC-101",
+      "execution_status": "Passed",
+      "actual_result": "[RETEST LIVE HTTP] GET /.git/HEAD returned HTTP 403 (blocked).",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    },
+    {
+      "test_case_id": "SEC-189",
+      "execution_status": "Passed",
+      "actual_result": "[RETEST LIVE HTTP] GET /uploads/study_materials/shell.php returned HTTP 403 (blocked).",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    },
+    {
+      "test_case_id": "SEC-091",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE HTTP] GET /.learnify-web-pre-migration.zip returned HTTP 404 (not served).",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    },
+    {
+      "test_case_id": "SEC-198",
+      "execution_status": "Passed",
+      "actual_result": "[RETEST LIVE HTTP] GET /delete_study_material.php returned HTTP 405 (expected 405 Method Not Allowed).",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    },
+    {
+      "test_case_id": "SEC-190",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE HTTP] HEAD PDF returned X-Content-Type-Options: 'nosniff' (HTTP 200).",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    },
+    {
+      "test_case_id": "SEC-191",
+      "execution_status": "Failed",
+      "actual_result": "[LIVE HTTP] HEAD PDF returned Content-Disposition: 'MISSING' (inline/absent; no forced attachment header).",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    },
+    {
+      "test_case_id": "SEC-206",
+      "execution_status": "Failed",
+      "actual_result": "[LIVE HTTP] OPTIONS /get_events.php returned HTTP 200, ACAO='*', ACAM='GET, POST, PUT, DELETE, OPTIONS' (wildcard origin permitted).",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    },
+    {
+      "test_case_id": "SEC-212",
+      "execution_status": "Failed",
+      "actual_result": "[LIVE HTTP] HEAD /ping.php exposed Server='Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12' and X-Powered-By='PHP/8.2.12'.",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    },
+    {
+      "test_case_id": "SEC-240",
+      "execution_status": "Passed",
+      "actual_result": "[LIVE HTTP] GET get_latest_quiz_result.php?student_id=999999 returned HTTP 500, trace_exposed=False.",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    },
+    {
+      "test_case_id": "SEC-241",
+      "execution_status": "Passed",
+      "actual_result": "[RETEST LIVE HTTP] GET /Learnify/ returned HTTP 403 (directory listing disabled via root .htaccess).",
+      "evidence_reference": "testing/security/reports/batch10_live_http_retest.json",
+      "remarks": "Live read-only Apache HTTP check (127.0.0.1/Learnify)."
+    }
+  ]
+}

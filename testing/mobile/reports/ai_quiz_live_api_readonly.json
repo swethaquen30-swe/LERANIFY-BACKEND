@@ -1,0 +1,62 @@
+{
+  "source": "ai-quiz-live-api-readonly",
+  "generated_at": "2026-12-28T08:39:40.784928+00:00",
+  "note": "Read-only checks against already-running Django (127.0.0.1:8000) and Apache PHP. Django NOT restarted or stopped. ZERO writes.",
+  "all_passed": true,
+  "checks": {
+    "django_subjects_all_10": {
+      "status": 200,
+      "count": 10,
+      "matches_expected_10": true,
+      "counts_by_subject": {
+        "maths": 151,
+        "accountancy": 150,
+        "biology": 150,
+        "chemistry": 150,
+        "computer science": 150,
+        "english": 150,
+        "history": 150,
+        "physics": 150,
+        "science": 150,
+        "zoology": 150
+      },
+      "total_questions": 1501,
+      "ai_ready": false,
+      "passed": true
+    },
+    "php_subjects_all_10": {
+      "status": 200,
+      "count": 10,
+      "matches_expected_10": true,
+      "ai_ready": false,
+      "passed": true
+    },
+    "django_min_count_5": {
+      "status": 200,
+      "count": 10,
+      "passed": true
+    },
+    "django_min_count_empty": {
+      "status": 200,
+      "count": 0,
+      "passed": true
+    },
+    "django_min_count_invalid_fallback": {
+      "status": 200,
+      "count": 10,
+      "passed": true
+    },
+    "django_nonexistent_route_404": {
+      "status": 404,
+      "passed": true
+    },
+    "django_start_empty_params_400_nowrite": {
+      "status": 400,
+      "passed": true
+    },
+    "django_start_invalid_subject_400_nowrite": {
+      "status": 400,
+      "passed": true
+    }
+  }
+}

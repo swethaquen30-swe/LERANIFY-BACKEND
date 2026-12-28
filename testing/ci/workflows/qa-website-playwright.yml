@@ -1,0 +1,64 @@
+name: Learnify QA - Website Playwright (Safe Mock Mode)
+
+# Template stored inside testing/ci/workflows/ (copy to .github/workflows/ only when approved).
+# Runs Playwright in safe mock mode (ALLOW_STAGING_WRITES=false) so no live DB is touched.
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'learnify-web/**'
+      - 'testing/website/**'
+
+permissions:
+  contents: read
+
+jobs:
+  playwright-web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: testing/website
+    env:
+      WEB_BASE_URL: http://127.0.0.1:4173
+      API_MOCK_MODE: 'true'
+      ALLOW_STAGING_WRITES: 'false'
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Playwright test runner in testing/website
+        run: npm install --no-audit --no-fund && npx playwright install --with-deps chromium
+
+      - name: Build learnify-web preview bundle
+        working-directory: learnify-web
+        run: npm ci && npm run build
+
+      - name: Run Playwright Chromium tests against preview with write guard
+        run: |
+          npm --prefix ../../learnify-web run preview -- --port 4173 &
+          SERVER_PID=$!
+          sleep 3
+          npx playwright test --config=config/playwright.config.ts --project=chromium
+          STATUS=$?
+          kill $SERVER_PID || true
+          exit $STATUS
+
+      - name: Publish Playwright Step Summary
+        if: always()
+        working-directory: .
+        run: |
+          python3 -c "import xml.etree.ElementTree as ET, pathlib, os; p=pathlib.Path('testing/website/reports/junit.xml'); s=os.environ.get('GITHUB_STEP_SUMMARY'); exec('if p.exists() and s:\n r=ET.parse(p).getroot(); ts=r.findall(\".//testsuite\") if r.tag==\"testsuites\" else [r]; t=sum(int(x.attrib.get(\"tests\",0)) for x in ts); f=sum(int(x.attrib.get(\"failures\",0))+int(x.attrib.get(\"errors\",0)) for x in ts); sk=sum(int(x.attrib.get(\"skipped\",0)) for x in ts); open(s,\"a\",encoding=\"utf-8\").write(f\"## Learnify Website Playwright Summary\\n\\n| Total | Passed | Failed | Skipped |\\n| ---: | ---: | ---: | ---: |\\n| {t} | {max(0,t-f-sk)} | {f} | {sk} |\\n\")')" || true
+
+      - name: Upload Playwright reports & failure screenshots
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: learnify-playwright-reports
+          path: testing/website/reports/
+          retention-days: 14

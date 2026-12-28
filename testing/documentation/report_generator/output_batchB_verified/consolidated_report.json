@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-28T13:19:43.223073+00:00",
+  "workbook": "test-cases/Complete_Software_Testing_Suite_1200_BATCHB_VERIFIED.xlsx",
+  "summary": {
+    "total": 1200,
+    "passed": 581,
+    "failed": 160,
+    "blocked": 457,
+    "skipped": 2,
+    "not_executed": 0,
+    "pass_pct_of_1200": 48.42
+  },
+  "suites": [
+    {
+      "suite": "Mobile Application Testing",
+      "total": 300,
+      "passed": 148,
+      "failed": 20,
+      "blocked": 132,
+      "skipped": 0,
+      "not_executed": 0,
+      "pass_pct_of_300": 49.33
+    },
+    {
+      "suite": "Website Testing",
+      "total": 300,
+      "passed": 298,
+      "failed": 0,
+      "blocked": 0,
+      "skipped": 2,
+      "not_executed": 0,
+      "pass_pct_of_300": 99.33
+    },
+    {
+      "suite": "Security Testing",
+      "total": 300,
+      "passed": 102,
+      "failed": 128,
+      "blocked": 70,
+      "skipped": 0,
+      "not_executed": 0,
+      "pass_pct_of_300": 34.0
+    },
+    {
+      "suite": "Load and Performance Testing",
+      "total": 300,
+      "passed": 33,
+      "failed": 12,
+      "blocked": 255,
+      "skipped": 0,
+      "not_executed": 0,
+      "pass_pct_of_300": 11.0
+    }
+  ]
+}
